@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-11-29T15:14:54.731097+00:00",
-  "kurallarAlindi": "2026-11-29T15:07:15.315003+00:00",
+  "guncellendi": "2026-11-29T18:46:34.955572+00:00",
+  "kurallarAlindi": "2026-11-29T18:38:18.227089+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -36,7 +36,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 21
+      "yazi": 22
     },
     {
       "key": "sabah",

@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-11-29T15:14:54.725219+00:00",
+  "fetchedAt": "2026-11-29T18:46:34.948476+00:00",
   "date": "2026-11-29",
-  "total": 1258,
+  "total": 1259,
   "papers": [
     {
       "key": "hurriyet",
@@ -1059,7 +1059,7 @@
     {
       "key": "milliyet",
       "name": "Milliyet",
-      "count": 21,
+      "count": 22,
       "writers": [
         {
           "name": "Özay Şendir",
@@ -1090,6 +1090,11 @@
           "name": "Çağdaş Ertuna",
           "url": "",
           "photo": "https://image.milimaj.com/i/milliyet/75/120x120/5f5f837355428103b0dcdcf3.jpg"
+        },
+        {
+          "name": "Metin Aktaşoğlu",
+          "url": "",
+          "photo": "https://image.milimaj.com/i/milliyet/75/120x120/6937e464e1251585a934c899.jpg"
         },
         {
           "name": "Prof. Dr. Nuran Yıldız",
@@ -1234,14 +1239,14 @@
           "photo": "https://iasbh.tmgrup.com.tr/b0ed20/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2016/02/16/500x250/c4df96a6-54c5-4770-80d0-7e78a0c5cdee.jpg"
         },
         {
-          "name": "MAHMUT ÖVÜR",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/cb8b06/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2023/07/12/1689163960549.jpg"
-        },
-        {
           "name": "MELİH ALTINOK",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/dce6cd/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2022/04/14/1649938838202.jpg"
+        },
+        {
+          "name": "MAHMUT ÖVÜR",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/cb8b06/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2023/07/12/1689163960549.jpg"
         },
         {
           "name": "BERCAN TUTAR",
@@ -5110,7 +5115,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 49,
+      "count": 48,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5338,17 +5343,12 @@
           "photo": ""
         },
         {
+          "name": "Rize'ye düşen İHA'nın hangi ülkeye ait olduğu ortaya çıktı!",
+          "url": "",
+          "photo": ""
+        },
+        {
           "name": "Antalya'da kadına yumruklu saldırı! Motokurye tutuklandı",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Alkollü sürücülere 25'er bin TL ceza",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Çay bahçesine İHA düştü! Çevredeki 4 ev hasar gördü",
           "url": "",
           "photo": ""
         },
@@ -6375,12 +6375,22 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 10,
+      "count": 11,
       "writers": [
+        {
+          "name": "Psk. Dr. Feyza Bayraktar",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-12-feyza-bayraktar-foto.png"
+        },
+        {
+          "name": "Ayhan Tinin",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-20251114-ayhan-tinin-kelle-500x500.jpeg"
+        },
         {
           "name": "Mehmet Aksel",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2020/12/cropped-mehmet-aksel-imza-e1619506759155-96x96.png"
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2020/12/cropped-mehmet-aksel-imza-e1619506759155.png"
         },
         {
           "name": "Zehra Çelenk",
@@ -6391,11 +6401,6 @@
           "name": "C. Hakkı Zariç",
           "url": "",
           "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-WhatsApp-Image-2025-11-12-at-14.55.58-96x96.jpg"
-        },
-        {
-          "name": "Sevgi Uçan Çubukçu",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2026/11/cropped-20261105-sevgi-kelle.jpeg"
         },
         {
           "name": "Mesude Demir",
