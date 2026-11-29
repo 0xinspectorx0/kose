@@ -1,23 +1,13 @@
 {
-  "fetchedAt": "2026-11-29T08:12:48.137124+00:00",
+  "fetchedAt": "2026-11-29T11:44:36.147364+00:00",
   "date": "2026-11-29",
-  "total": 1252,
+  "total": 1258,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
-      "count": 207,
+      "count": 208,
       "writers": [
-        {
-          "name": "Emir Topuk",
-          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
-          "photo": ""
-        },
-        {
-          "name": "Serenad Altan",
-          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
-          "photo": ""
-        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -1009,6 +999,16 @@
           "photo": ""
         },
         {
+          "name": "Dr. Erkan Aydın",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
+          "photo": ""
+        },
+        {
+          "name": "Dr. Gülden Dönmez",
+          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
+          "photo": ""
+        },
+        {
           "name": "Fatih ÇEKİRGE",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/562608b967b0a92cf88a2fa3.jpg"
@@ -1042,6 +1042,11 @@
           "name": "Yunus Paksoy",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6761a8c54c39255d0d8316c5.jpg"
+        },
+        {
+          "name": "Erdal Fernergiz",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5b9f69cd18c7730244347c25.jpg"
         }
       ]
     },
@@ -1219,14 +1224,14 @@
           "photo": ""
         },
         {
+          "name": "HAŞMET BABAOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/b0ed20/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2016/02/16/500x250/c4df96a6-54c5-4770-80d0-7e78a0c5cdee.jpg"
+        },
+        {
           "name": "MELİH ALTINOK",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/dce6cd/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2022/04/14/1649938838202.jpg"
-        },
-        {
-          "name": "ERHAN AFYONCU",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/357172/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2016/03/13/500x250/1457862856423.jpg"
         },
         {
           "name": "MAHMUT ÖVÜR",
@@ -1234,9 +1239,9 @@
           "photo": "https://iasbh.tmgrup.com.tr/cb8b06/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2023/07/12/1689163960549.jpg"
         },
         {
-          "name": "HAŞMET BABAOĞLU",
+          "name": "ERHAN AFYONCU",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/b0ed20/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2016/02/16/500x250/c4df96a6-54c5-4770-80d0-7e78a0c5cdee.jpg"
+          "photo": "https://iasbh.tmgrup.com.tr/357172/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2016/03/13/500x250/1457862856423.jpg"
         },
         {
           "name": "BERCAN TUTAR",
@@ -1715,7 +1720,7 @@
     {
       "key": "yenisafak",
       "name": "Yeni Şafak",
-      "count": 207,
+      "count": 208,
       "writers": [
         {
           "name": "Bugün Yazanlar",
@@ -2720,37 +2725,42 @@
         {
           "name": "Yusuf Kaplan",
           "url": "",
-          "photo": "https://img.piri.net/resim/imagecrop/2019/01/08/02/33/554x554resized_ecdc3-343306a2111.png"
+          "photo": "https://img.piri.net/resim/imagecrop/2022/02/04/08/10/554x554resized_f3fe3-84cf5056selman.png"
         },
         {
           "name": "Yaşar Süngü",
           "url": "",
-          "photo": "https://img.piri.net/resim/imagecrop/2019/01/08/02/33/554x554resized_ecdc3-343306a2111.png"
+          "photo": "https://img.piri.net/resim/imagecrop/2022/02/04/08/10/554x554resized_f3fe3-84cf5056selman.png"
         },
         {
           "name": "Yusuf Dinç",
+          "url": "",
+          "photo": "https://img.piri.net/resim/imagecrop/2022/02/04/08/10/554x554resized_f3fe3-84cf5056selman.png"
+        },
+        {
+          "name": "Selman Ağrıkan",
           "url": "",
           "photo": "https://img.piri.net/resim/imagecrop/2019/01/08/02/33/554x554resized_ecdc3-343306a2111.png"
         },
         {
           "name": "Nedret Ersanel",
           "url": "",
-          "photo": "https://img.piri.net/resim/imagecrop/2019/01/08/02/33/554x554resized_ecdc3-343306a2111.png"
+          "photo": "https://img.piri.net/resim/imagecrop/2022/02/04/08/10/554x554resized_f3fe3-84cf5056selman.png"
         },
         {
           "name": "Taha Kılınç",
           "url": "",
-          "photo": "https://img.piri.net/resim/imagecrop/2019/01/08/02/33/554x554resized_ecdc3-343306a2111.png"
+          "photo": "https://img.piri.net/resim/imagecrop/2022/02/04/08/10/554x554resized_f3fe3-84cf5056selman.png"
         },
         {
           "name": "Yasin Aktay",
           "url": "",
-          "photo": "https://img.piri.net/resim/imagecrop/2019/01/08/02/33/554x554resized_ecdc3-343306a2111.png"
+          "photo": "https://img.piri.net/resim/imagecrop/2022/02/04/08/10/554x554resized_f3fe3-84cf5056selman.png"
         },
         {
           "name": "Özgür Bayram Soylu",
           "url": "",
-          "photo": "https://img.piri.net/resim/imagecrop/2019/01/08/02/33/554x554resized_ecdc3-343306a2111.png"
+          "photo": "https://img.piri.net/resim/imagecrop/2022/02/04/08/10/554x554resized_f3fe3-84cf5056selman.png"
         }
       ]
     },
@@ -5100,7 +5110,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 47,
+      "count": 48,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5328,7 +5338,12 @@
           "photo": ""
         },
         {
-          "name": "Trabzonspor'da tarihi fırsat! 180 hafta sonra bir ilk",
+          "name": "Alkollü sürücülere 25'er bin TL ceza",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Çay bahçesine İHA düştü! Çevredeki 4 ev hasar gördü",
           "url": "",
           "photo": ""
         },
@@ -6355,8 +6370,18 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 8,
+      "count": 11,
       "writers": [
+        {
+          "name": "Mehmet Aksel",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2020/12/cropped-mehmet-aksel-imza-e1619506759155.png"
+        },
+        {
+          "name": "Zehra Çelenk",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-11-zehra-celenk-foto.jpeg"
+        },
         {
           "name": "C. Hakkı Zariç",
           "url": "",
@@ -6388,12 +6413,17 @@
           "photo": ""
         },
         {
+          "name": "Emre Zor",
+          "url": "",
+          "photo": ""
+        },
+        {
           "name": "Cihan Tekin",
           "url": "",
           "photo": ""
         },
         {
-          "name": "Emre Zor",
+          "name": "Ayşegül Kasap",
           "url": "",
           "photo": ""
         }
