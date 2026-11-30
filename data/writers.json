@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-11-30T11:50:58.520067+00:00",
+  "fetchedAt": "2026-11-30T15:22:19.873365+00:00",
   "date": "2026-11-30",
   "total": 1245,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
-      "count": 210,
+      "count": 211,
       "writers": [
         {
           "name": "Abdulkadir Özbek",
@@ -1052,6 +1052,11 @@
           "name": "Murat Yılmaz",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/65ba4d17925150967e8bbdc3.jpg"
+        },
+        {
+          "name": "Erdal Fernergiz",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5b9f69cd18c7730244347c25.jpg"
         },
         {
           "name": "Salim Uzun",
@@ -5284,7 +5289,7 @@
           "photo": ""
         },
         {
-          "name": "Ticaret Bakanlığı Ekim ayı izin ve iptal listesini açıkladı!",
+          "name": "Gürcistan'da yakalandılar: 8 kişi Türkiye'ye iade edildi",
           "url": "",
           "photo": ""
         },
@@ -6311,7 +6316,7 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 10,
+      "count": 9,
       "writers": [
         {
           "name": "Murat Sevinç",
@@ -6331,7 +6336,7 @@
         {
           "name": "Mehmet Aksel",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2020/12/cropped-mehmet-aksel-imza-e1619506759155.png"
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2020/12/cropped-mehmet-aksel-imza-e1619506759155-96x96.png"
         },
         {
           "name": "Zehra Çelenk",
@@ -6350,11 +6355,6 @@
         },
         {
           "name": "Cihan Tekin",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Fazlı Gök",
           "url": "",
           "photo": ""
         },
