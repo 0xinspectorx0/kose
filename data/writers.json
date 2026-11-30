@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-11-30T08:19:54.009896+00:00",
+  "fetchedAt": "2026-11-30T11:50:58.520067+00:00",
   "date": "2026-11-30",
-  "total": 1246,
+  "total": 1245,
   "papers": [
     {
       "key": "hurriyet",
@@ -1190,14 +1190,14 @@
           "photo": ""
         },
         {
-          "name": "MELİH ALTINOK",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/dce6cd/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2022/04/14/1649938838202.jpg"
-        },
-        {
           "name": "HAŞMET BABAOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/b0ed20/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2016/02/16/500x250/c4df96a6-54c5-4770-80d0-7e78a0c5cdee.jpg"
+        },
+        {
+          "name": "MELİH ALTINOK",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/dce6cd/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2022/04/14/1649938838202.jpg"
         },
         {
           "name": "YAVUZ DONAT",
@@ -5056,7 +5056,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 48,
+      "count": 47,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5284,12 +5284,7 @@
           "photo": ""
         },
         {
-          "name": "Başkentte kış sertleşiyor: Ankara'ya üç günlük kar alarmı!",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Libya'dan Brüksel'e net yanıt: \"AP'nin kararı hükümsüzdür!\"",
+          "name": "Ticaret Bakanlığı Ekim ayı izin ve iptal listesini açıkladı!",
           "url": "",
           "photo": ""
         },
