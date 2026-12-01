@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T08:28:36.999666+00:00",
+  "fetchedAt": "2026-12-01T11:59:36.733356+00:00",
   "date": "2026-12-01",
   "total": 1253,
   "papers": [
@@ -1175,9 +1175,9 @@
           "photo": "https://iasbh.tmgrup.com.tr/53c721/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2016/02/16/500x250/b28c1f2b-3bb8-4e03-9184-953a3d35a4e3.jpg"
         },
         {
-          "name": "OKAN MÜDERRİSOĞLU",
+          "name": "MAHMUT ÖVÜR",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/1ec198/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2022/12/08/1670520880841.jpg"
+          "photo": "https://iasbh.tmgrup.com.tr/cb8b06/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2023/07/12/1689163960549.jpg"
         },
         {
           "name": "HİLAL KAPLAN",
@@ -1190,14 +1190,14 @@
           "photo": "https://iasbh.tmgrup.com.tr/5eee78/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2017/06/28/500x250/1498650245078.jpg"
         },
         {
-          "name": "MAHMUT ÖVÜR",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/cb8b06/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2023/07/12/1689163960549.jpg"
-        },
-        {
           "name": "HAŞMET BABAOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/b0ed20/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2016/02/16/500x250/c4df96a6-54c5-4770-80d0-7e78a0c5cdee.jpg"
+        },
+        {
+          "name": "OKAN MÜDERRİSOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/1ec198/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2022/12/08/1670520880841.jpg"
         },
         {
           "name": "BERCAN TUTAR",
@@ -1676,7 +1676,7 @@
     {
       "key": "yenisafak",
       "name": "Yeni Şafak",
-      "count": 210,
+      "count": 211,
       "writers": [
         {
           "name": "Bugün Yazanlar",
@@ -2720,6 +2720,11 @@
         },
         {
           "name": "Selçuk Türkyılmaz",
+          "url": "",
+          "photo": "https://img.piri.net/resim/imagecrop/2015/06/07/resized_49400-5759mehmetseker2.png"
+        },
+        {
+          "name": "Selman Ağrıkan",
           "url": "",
           "photo": "https://img.piri.net/resim/imagecrop/2015/06/07/resized_49400-5759mehmetseker2.png"
         },
@@ -5086,7 +5091,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 48,
+      "count": 49,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5324,7 +5329,12 @@
           "photo": ""
         },
         {
-          "name": "TİGEM’den 9",
+          "name": "Amasya’da 4 jeotermal saha için ihale ilanı yayımlandı!",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Kasım enflasyonu belli oldu! İTO yeni rakamları açıkladı",
           "url": "",
           "photo": ""
         }
@@ -6346,7 +6356,7 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 11,
+      "count": 9,
       "writers": [
         {
           "name": "Murat Sevinç",
@@ -6356,22 +6366,12 @@
         {
           "name": "Psk. Dr. Feyza Bayraktar",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-12-feyza-bayraktar-foto.png"
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-12-feyza-bayraktar-foto-96x96.png"
         },
         {
           "name": "Ayhan Tinin",
           "url": "",
           "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-20251114-ayhan-tinin-kelle-500x500.jpeg"
-        },
-        {
-          "name": "Mehmet Aksel",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2020/12/cropped-mehmet-aksel-imza-e1619506759155.png"
-        },
-        {
-          "name": "Zehra Çelenk",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-11-zehra-celenk-foto.jpeg"
         },
         {
           "name": "Mesude Demir",
@@ -6384,12 +6384,12 @@
           "photo": ""
         },
         {
-          "name": "Cihan Tekin",
+          "name": "Bişar Arslan",
           "url": "",
           "photo": ""
         },
         {
-          "name": "Bişar Arslan",
+          "name": "Cihan Tekin",
           "url": "",
           "photo": ""
         },
