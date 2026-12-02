@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-02T12:09:09.706651+00:00",
-  "kurallarAlindi": "2026-12-02T12:00:23.360263+00:00",
+  "guncellendi": "2026-12-02T15:39:10.698355+00:00",
+  "kurallarAlindi": "2026-12-02T15:31:34.162452+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -36,7 +36,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 0
+      "yazi": 6
     },
     {
       "key": "sabah",
@@ -52,7 +52,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 11
+      "yazi": 12
     },
     {
       "key": "yenisafak",
@@ -92,7 +92,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 4
+      "yazi": 5
     },
     {
       "key": "takvim",
