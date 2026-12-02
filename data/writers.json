@@ -1,13 +1,23 @@
 {
-  "fetchedAt": "2026-12-02T07:06:08.512800+00:00",
+  "fetchedAt": "2026-12-02T08:36:30.863567+00:00",
   "date": "2026-12-02",
-  "total": 1236,
+  "total": 1234,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
       "count": 213,
       "writers": [
+        {
+          "name": "Emir Topuk",
+          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
+          "photo": ""
+        },
+        {
+          "name": "Serenad Altan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
+          "photo": ""
+        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -999,16 +1009,6 @@
           "photo": ""
         },
         {
-          "name": "Dr. Erkan Aydın",
-          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
-          "photo": ""
-        },
-        {
-          "name": "Dr. Gülden Dönmez",
-          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
-          "photo": ""
-        },
-        {
           "name": "Abdulkadir SELVİ",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5701682267b0a90bdc503454.jpg"
@@ -1078,13 +1078,8 @@
     {
       "key": "sozcu",
       "name": "Sözcü",
-      "count": 2,
+      "count": 1,
       "writers": [
-        {
-          "name": "İpek Özbey",
-          "url": "",
-          "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2025/10/agsrbhnnmjtrewqrfgdegfvdbgpng-Bd9CyYA1Z0eKPL5YM9rDdw.png"
-        },
         {
           "name": "Sonuç Sürmeli",
           "url": "",
@@ -1185,6 +1180,11 @@
           "photo": ""
         },
         {
+          "name": "SALİH TUNA",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/5eee78/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2017/06/28/500x250/1498650245078.jpg"
+        },
+        {
           "name": "HİLAL KAPLAN",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/65b786/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2021/04/07/1617774467225.jpg"
@@ -1198,11 +1198,6 @@
           "name": "DİLEK GÜNGÖR",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/c83425/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2020/01/24/1579876803088.jpg"
-        },
-        {
-          "name": "SALİH TUNA",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/5eee78/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2017/06/28/500x250/1498650245078.jpg"
         },
         {
           "name": "PROF. DR. OSMAN MÜFTÜOĞLU",
@@ -5289,7 +5284,7 @@
           "photo": ""
         },
         {
-          "name": "Mahmut Arıkan, Grup Toplantısı'nda konuşuyor",
+          "name": "Asgari ücrette ilk toplantı tarihi belli oldu",
           "url": "",
           "photo": ""
         }
@@ -6311,14 +6306,8 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 1,
-      "writers": [
-        {
-          "name": "Murat Sevinç",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2023/10/cropped-Murat-sevinc-renkli.jpg"
-        }
-      ]
+      "count": 0,
+      "writers": []
     }
   ]
 }
