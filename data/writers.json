@@ -1,17 +1,1012 @@
 {
-  "fetchedAt": "2026-12-03T15:16:56.252700+00:00",
+  "fetchedAt": "2026-12-03T18:48:37.732295+00:00",
   "date": "2026-12-03",
-  "total": 1048,
+  "total": 1245,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
-      "count": 9,
+      "count": 208,
       "writers": [
         {
-          "name": "Ahmet HAKAN",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/59bb9406c9de3d195c654070.jpg"
+          "name": "Emir Topuk",
+          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
+          "photo": ""
+        },
+        {
+          "name": "Serenad Altan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
+          "photo": ""
+        },
+        {
+          "name": "Abdulkadir Özbek",
+          "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
+          "photo": ""
+        },
+        {
+          "name": "Abdulkadir Selvi",
+          "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/",
+          "photo": ""
+        },
+        {
+          "name": "Abdülkadir Küşin",
+          "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-kusin/",
+          "photo": ""
+        },
+        {
+          "name": "Adam Adam",
+          "url": "https://www.hurriyet.com.tr/yazarlar/adam-adam/",
+          "photo": ""
+        },
+        {
+          "name": "Adnan Kaya",
+          "url": "https://www.hurriyet.com.tr/yazarlar/adnan-kaya/",
+          "photo": ""
+        },
+        {
+          "name": "Ahmet Ağaoğlu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ahmet-agaoglu/",
+          "photo": ""
+        },
+        {
+          "name": "Ahmet Altan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ahmet-altan/",
+          "photo": ""
+        },
+        {
+          "name": "Ahmet Arsan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ahmet-arsan/",
+          "photo": ""
+        },
+        {
+          "name": "Ahmet Can",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ahmet-can/",
+          "photo": ""
+        },
+        {
+          "name": "Ahmet Ercanlar",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ahmet-ercanlar/",
+          "photo": ""
+        },
+        {
+          "name": "Ahmet Hakan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ahmet-hakan/",
+          "photo": ""
+        },
+        {
+          "name": "Ahmet İnsel",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ahmet-insel/",
+          "photo": ""
+        },
+        {
+          "name": "Ahmet Karabıyık",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ahmet-karabiyik/",
+          "photo": ""
+        },
+        {
+          "name": "Ahmet Mümtaz Taylan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ahmet-mumtaz-taylan/",
+          "photo": ""
+        },
+        {
+          "name": "Ahmet Turan Altıner",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ahmet-turan-altiner/",
+          "photo": ""
+        },
+        {
+          "name": "Ajda Pekkan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ajda-pekkan/",
+          "photo": ""
+        },
+        {
+          "name": "Akif Beki",
+          "url": "https://www.hurriyet.com.tr/yazarlar/akif-beki/",
+          "photo": ""
+        },
+        {
+          "name": "Alev Akkoyunlu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/alev-akkoyunlu/",
+          "photo": ""
+        },
+        {
+          "name": "Alışveriş Cadısı",
+          "url": "https://www.hurriyet.com.tr/yazarlar/alisveris-cadisi/",
+          "photo": ""
+        },
+        {
+          "name": "Ali Atıf Bir",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ali-atif-bir/",
+          "photo": ""
+        },
+        {
+          "name": "Ali Can Yaycılı",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ali-can-yaycili/",
+          "photo": ""
+        },
+        {
+          "name": "Ali Ece",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ali-ece/",
+          "photo": ""
+        },
+        {
+          "name": "Ali Menoğlu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ali-menoglu/",
+          "photo": ""
+        },
+        {
+          "name": "Ali Miraç Aşık",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ali-mirac-asik/",
+          "photo": ""
+        },
+        {
+          "name": "Ali Naci Küçük",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ali-naci-kucuk/",
+          "photo": ""
+        },
+        {
+          "name": "Ali Sarp",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ali-sarp/",
+          "photo": ""
+        },
+        {
+          "name": "Alp Ulagay",
+          "url": "https://www.hurriyet.com.tr/yazarlar/alp-ulagay/",
+          "photo": ""
+        },
+        {
+          "name": "Alparslan Akkuş",
+          "url": "https://www.hurriyet.com.tr/yazarlar/alparslan-akkus/",
+          "photo": ""
+        },
+        {
+          "name": "Alper Beyaz",
+          "url": "https://www.hurriyet.com.tr/yazarlar/alper-beyaz/",
+          "photo": ""
+        },
+        {
+          "name": "Alper Dülgerci",
+          "url": "https://www.hurriyet.com.tr/yazarlar/alper-dulgerci/",
+          "photo": ""
+        },
+        {
+          "name": "Alper Hasanoğlu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/alper-hasanoglu/",
+          "photo": ""
+        },
+        {
+          "name": "Alper Karaağaç",
+          "url": "https://www.hurriyet.com.tr/yazarlar/alper-karaagac/",
+          "photo": ""
+        },
+        {
+          "name": "Altan Öymen",
+          "url": "https://www.hurriyet.com.tr/yazarlar/altan-oymen/",
+          "photo": ""
+        },
+        {
+          "name": "Altan Tanrıkulu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/altan-tanrikulu/",
+          "photo": ""
+        },
+        {
+          "name": "Anlatanadam",
+          "url": "https://www.hurriyet.com.tr/yazarlar/anlatanadam-yaziyor/",
+          "photo": ""
+        },
+        {
+          "name": "Arda Akın",
+          "url": "https://www.hurriyet.com.tr/yazarlar/arda-akin/",
+          "photo": ""
+        },
+        {
+          "name": "Arda Kutsal",
+          "url": "https://www.hurriyet.com.tr/yazarlar/arda-kutsal/",
+          "photo": ""
+        },
+        {
+          "name": "Arda Meriç",
+          "url": "https://www.hurriyet.com.tr/yazarlar/arda-meric/",
+          "photo": ""
+        },
+        {
+          "name": "Arda Sayıner",
+          "url": "https://www.hurriyet.com.tr/yazarlar/arda-sayiner/",
+          "photo": ""
+        },
+        {
+          "name": "Arda Türkmen",
+          "url": "https://www.hurriyet.com.tr/yazarlar/arda-turkmen/",
+          "photo": ""
+        },
+        {
+          "name": "Ariana Ferentinou",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ariana-ferentinou/",
+          "photo": ""
+        },
+        {
+          "name": "Arif Dizdaroğlu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/arif-dizdaroglu/",
+          "photo": ""
+        },
+        {
+          "name": "Armağan Çağlayan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/armagan-caglayan/",
+          "photo": ""
+        },
+        {
+          "name": "Arman Kırım",
+          "url": "https://www.hurriyet.com.tr/yazarlar/arman-kirim/",
+          "photo": ""
+        },
+        {
+          "name": "Arzu Akbaş",
+          "url": "https://www.hurriyet.com.tr/yazarlar/tum-yazarlar/",
+          "photo": ""
+        },
+        {
+          "name": "Arzu Çakır Morin",
+          "url": "https://www.hurriyet.com.tr/yazarlar/arzu-cakir-morin/",
+          "photo": ""
+        },
+        {
+          "name": "Aslı Elif Tanuğur Samancı",
+          "url": "https://www.hurriyet.com.tr/yazarlar/asli-elif-tanugur-samanci/",
+          "photo": ""
+        },
+        {
+          "name": "Aslıhan Hopaç",
+          "url": "https://www.hurriyet.com.tr/yazarlar/aslihan-hopac/",
+          "photo": ""
+        },
+        {
+          "name": "Ata Nirun",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ata-nirun/",
+          "photo": ""
+        },
+        {
+          "name": "Ateş Bakan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ates-bakan/",
+          "photo": ""
+        },
+        {
+          "name": "Ateş Yalazan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ates-yalazan/",
+          "photo": ""
+        },
+        {
+          "name": "Ateş Yalazan - Arşiv Balıkçısı",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ates-yalazan-arsiv-balikcisi/",
+          "photo": ""
+        },
+        {
+          "name": "Atilla Türker",
+          "url": "https://www.hurriyet.com.tr/yazarlar/atilla-turker/",
+          "photo": ""
+        },
+        {
+          "name": "Ayça Barut",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ayca-barut/",
+          "photo": ""
+        },
+        {
+          "name": "Ayça Çizer",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ayca-cizer/",
+          "photo": ""
+        },
+        {
+          "name": "Ayçe Bükülmeyen",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ayce-bukulmeyen/",
+          "photo": ""
+        },
+        {
+          "name": "Aydın Candabak",
+          "url": "https://www.hurriyet.com.tr/yazarlar/aydin-candabak/",
+          "photo": ""
+        },
+        {
+          "name": "Ayfer Aydın",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ayfer-aydin/",
+          "photo": ""
+        },
+        {
+          "name": "Aygül Aydın",
+          "url": "https://www.hurriyet.com.tr/yazarlar/aygul-aydin/",
+          "photo": ""
+        },
+        {
+          "name": "Ayhan Sicimoğlu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ayhan-sicimoglu/",
+          "photo": ""
+        },
+        {
+          "name": "Aykut Kocaman",
+          "url": "https://www.hurriyet.com.tr/yazarlar/aykut-kocaman/",
+          "photo": ""
+        },
+        {
+          "name": "Aylin Anne",
+          "url": "https://www.hurriyet.com.tr/yazarlar/aylin-anne/",
+          "photo": ""
+        },
+        {
+          "name": "Aylin Livaneli",
+          "url": "https://www.hurriyet.com.tr/yazarlar/aylin-livaneli/",
+          "photo": ""
+        },
+        {
+          "name": "Aynur Tartan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/aynur-tartan/",
+          "photo": ""
+        },
+        {
+          "name": "Aysun Kaba",
+          "url": "https://www.hurriyet.com.tr/yazarlar/aysun-kaba/",
+          "photo": ""
+        },
+        {
+          "name": "Ayşe Aral - Kelebek",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ayse-aral/",
+          "photo": ""
+        },
+        {
+          "name": "Ayşe Arman",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ayse-arman/",
+          "photo": ""
+        },
+        {
+          "name": "Ayşe Baykal",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ayse-baykal/",
+          "photo": ""
+        },
+        {
+          "name": "Ayşe Hür",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ayse-hur/",
+          "photo": ""
+        },
+        {
+          "name": "Ayşe Okumuş",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ayse-okumus/",
+          "photo": ""
+        },
+        {
+          "name": "Ayşe Özek Karasu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ayse-ozek-karasu/",
+          "photo": ""
+        },
+        {
+          "name": "Ayşegül Domaniç Yelçe",
+          "url": "https://www.hurriyet.com.tr/yazarlar/aysegul-domanic-yelce/",
+          "photo": ""
+        },
+        {
+          "name": "Ayşegül Ekinci",
+          "url": "https://www.hurriyet.com.tr/yazarlar/aysegul-ekinci/",
+          "photo": ""
+        },
+        {
+          "name": "Ayşen Gür",
+          "url": "https://www.hurriyet.com.tr/yazarlar/aysen-gur/",
+          "photo": ""
+        },
+        {
+          "name": "Ayten Tutkun",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ayten-tutkun/",
+          "photo": ""
+        },
+        {
+          "name": "Aziz Devrimci",
+          "url": "https://www.hurriyet.com.tr/yazarlar/aziz-devrimci/",
+          "photo": ""
+        },
+        {
+          "name": "Aziz Fidancı",
+          "url": "https://www.hurriyet.com.tr/yazarlar/aziz-fidanci/",
+          "photo": ""
+        },
+        {
+          "name": "Aziz Özen",
+          "url": "https://www.hurriyet.com.tr/yazarlar/aziz-ozen/",
+          "photo": ""
+        },
+        {
+          "name": "Bağış Erten",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bagis-erten/",
+          "photo": ""
+        },
+        {
+          "name": "Bahar Akıncı",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bahar-akinci/",
+          "photo": ""
+        },
+        {
+          "name": "Bahar Akıncı - Kelebek",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bahar-akinci-kelebek/",
+          "photo": ""
+        },
+        {
+          "name": "Bahar Çuhadar",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bahar-cuhadar/",
+          "photo": ""
+        },
+        {
+          "name": "Bahar Ekinci Akçaoğlu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bahar-ekinci-akcaoglu/",
+          "photo": ""
+        },
+        {
+          "name": "Bahar Korçan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bahar-korcan/",
+          "photo": ""
+        },
+        {
+          "name": "Banu Şen",
+          "url": "https://www.hurriyet.com.tr/yazarlar/banu-sen/",
+          "photo": ""
+        },
+        {
+          "name": "Banu Tuna",
+          "url": "https://www.hurriyet.com.tr/yazarlar/banu-tuna/",
+          "photo": ""
+        },
+        {
+          "name": "Banu Yelkovan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/banu-yelkovan/",
+          "photo": ""
+        },
+        {
+          "name": "Barbaros Tapan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/barbaros-tapan/",
+          "photo": ""
+        },
+        {
+          "name": "Barçın Yinanç",
+          "url": "https://www.hurriyet.com.tr/yazarlar/barcin-yinanc/",
+          "photo": ""
+        },
+        {
+          "name": "Barış Özkan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/baris-ozkan/",
+          "photo": ""
+        },
+        {
+          "name": "Başak Baksu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/basak-baksu/",
+          "photo": ""
+        },
+        {
+          "name": "Başak Dizer",
+          "url": "https://www.hurriyet.com.tr/yazarlar/basak-dizer/",
+          "photo": ""
+        },
+        {
+          "name": "Bayram Aydın",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bayram-aydin/",
+          "photo": ""
+        },
+        {
+          "name": "Bekir Coşkun",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bekir-coskun/",
+          "photo": ""
+        },
+        {
+          "name": "Belgin Ekmen Yenilmez",
+          "url": "https://www.hurriyet.com.tr/yazarlar/belgin-ekmen-yenilmez/",
+          "photo": ""
+        },
+        {
+          "name": "Bengü",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bengu/",
+          "photo": ""
+        },
+        {
+          "name": "Beril Papuççuer Ceylan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/beril-papuccuer-ceylan/",
+          "photo": ""
+        },
+        {
+          "name": "Berkay Ateş",
+          "url": "https://www.hurriyet.com.tr/yazarlar/berkay-ates/",
+          "photo": ""
+        },
+        {
+          "name": "Berrin Yiğit",
+          "url": "https://www.hurriyet.com.tr/yazarlar/berrin-yigit/",
+          "photo": ""
+        },
+        {
+          "name": "Beyza Bilgin",
+          "url": "https://www.hurriyet.com.tr/yazarlar/beyza-bilgin/",
+          "photo": ""
+        },
+        {
+          "name": "Bige Dalkılıç",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bige-dalkilic/",
+          "photo": ""
+        },
+        {
+          "name": "Bilge Egemen",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bilge-egemen/",
+          "photo": ""
+        },
+        {
+          "name": "Bilge Kobaş & Can Sucuoğlu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bilge-kobas-can-sucuoglu/",
+          "photo": ""
+        },
+        {
+          "name": "Bilgin Gökberk",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bilgin-gokberk/",
+          "photo": ""
+        },
+        {
+          "name": "Binnur Zaimler",
+          "url": "https://www.hurriyet.com.tr/yazarlar/binnur-zaimler/",
+          "photo": ""
+        },
+        {
+          "name": "Birce Bora",
+          "url": "https://www.hurriyet.com.tr/yazarlar/birce-bora/",
+          "photo": ""
+        },
+        {
+          "name": "Buğra Adil Buyrukcu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bugra-adil-buyrukcu/",
+          "photo": ""
+        },
+        {
+          "name": "Buket Bayındır",
+          "url": "https://www.hurriyet.com.tr/yazarlar/buket-bayindir/",
+          "photo": ""
+        },
+        {
+          "name": "Buket Çürük",
+          "url": "https://www.hurriyet.com.tr/yazarlar/buket-curuk/",
+          "photo": ""
+        },
+        {
+          "name": "Burak Akın",
+          "url": "https://www.hurriyet.com.tr/yazarlar/burak-akin/",
+          "photo": ""
+        },
+        {
+          "name": "Burak Bekdil",
+          "url": "https://www.hurriyet.com.tr/yazarlar/burak-bekdil/",
+          "photo": ""
+        },
+        {
+          "name": "Burak Kesayak",
+          "url": "https://www.hurriyet.com.tr/yazarlar/burak-kesayak/",
+          "photo": ""
+        },
+        {
+          "name": "Burcu Babaç",
+          "url": "https://www.hurriyet.com.tr/yazarlar/burcu-babac/",
+          "photo": ""
+        },
+        {
+          "name": "Burcu Eminoğlu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/burcu-eminoglu/",
+          "photo": ""
+        },
+        {
+          "name": "Burhan Uslu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/burhan-uslu/",
+          "photo": ""
+        },
+        {
+          "name": "Buse Akçil",
+          "url": "https://www.hurriyet.com.tr/yazarlar/buse-akcil/",
+          "photo": ""
+        },
+        {
+          "name": "Bülent Boğ",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bulent-bog/",
+          "photo": ""
+        },
+        {
+          "name": "Bülent Düzgit",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bulent-duzgit/",
+          "photo": ""
+        },
+        {
+          "name": "Bülent Katarcı",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bulent-katarci/",
+          "photo": ""
+        },
+        {
+          "name": "Bülent Mumay",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bulent-mumay/",
+          "photo": ""
+        },
+        {
+          "name": "Bülent Yavuz",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bulent-yavuz/",
+          "photo": ""
+        },
+        {
+          "name": "Bünyamin Gezer",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bunyamin-gezer/",
+          "photo": ""
+        },
+        {
+          "name": "Bünyamin Sürmeli",
+          "url": "https://www.hurriyet.com.tr/yazarlar/bunyamin-surmeli/",
+          "photo": ""
+        },
+        {
+          "name": "Büşra Taşpınar",
+          "url": "https://www.hurriyet.com.tr/yazarlar/busra-taspinar/",
+          "photo": ""
+        },
+        {
+          "name": "Can Aydoğmuş",
+          "url": "https://www.hurriyet.com.tr/yazarlar/can-aydogmus",
+          "photo": ""
+        },
+        {
+          "name": "Can Bartu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/can-bartu/",
+          "photo": ""
+        },
+        {
+          "name": "Can Erginkurban",
+          "url": "https://www.hurriyet.com.tr/yazarlar/can-erginkurban/",
+          "photo": ""
+        },
+        {
+          "name": "Can Mumay",
+          "url": "https://www.hurriyet.com.tr/yazarlar/can-mumay/",
+          "photo": ""
+        },
+        {
+          "name": "Cansel Oruç",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cansel-oruc/",
+          "photo": ""
+        },
+        {
+          "name": "Cansu Çamlıbel",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cansu-camlibel/",
+          "photo": ""
+        },
+        {
+          "name": "Cansu Özdemir",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cansu-ozdemir/",
+          "photo": ""
+        },
+        {
+          "name": "Celal Demirbilek",
+          "url": "https://www.hurriyet.com.tr/yazarlar/celal-demirbilek/",
+          "photo": ""
+        },
+        {
+          "name": "Celal Özcan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/celal-ozcan/",
+          "photo": ""
+        },
+        {
+          "name": "Cem Erciyes",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cem-erciyes/",
+          "photo": ""
+        },
+        {
+          "name": "Cem Keçe",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cem-kece/",
+          "photo": ""
+        },
+        {
+          "name": "Cem Oğuz",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cem-oguz/",
+          "photo": ""
+        },
+        {
+          "name": "Cem Öztürkler",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cem-ozturkler/",
+          "photo": ""
+        },
+        {
+          "name": "Cemal Erbaş",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cemal-erbas/",
+          "photo": ""
+        },
+        {
+          "name": "Cemal Tükel",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cemal-tukel/",
+          "photo": ""
+        },
+        {
+          "name": "Cengiz Aktar",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cengiz-aktar/",
+          "photo": ""
+        },
+        {
+          "name": "Cengiz Çandar",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cengiz-candar/",
+          "photo": ""
+        },
+        {
+          "name": "Cengiz Çandar - English",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cengiz-candar-english/",
+          "photo": ""
+        },
+        {
+          "name": "Cengiz Özdemir",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cengiz-ozdemir/",
+          "photo": ""
+        },
+        {
+          "name": "Cengiz Semercioğlu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cengiz-semercioglu/",
+          "photo": ""
+        },
+        {
+          "name": "Cenker Tezel",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cenker-tezel/",
+          "photo": ""
+        },
+        {
+          "name": "Ceren Arseven",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ceren-arseven/",
+          "photo": ""
+        },
+        {
+          "name": "Ceren Can",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ceren-can/",
+          "photo": ""
+        },
+        {
+          "name": "Ceren Şehirlioğlu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ceren-sehirlioglu/",
+          "photo": ""
+        },
+        {
+          "name": "Ceylan Sever",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ceylan-sever/",
+          "photo": ""
+        },
+        {
+          "name": "Ceylan Şekerci",
+          "url": "https://www.hurriyet.com.tr/yazarlar/ceylan-sekerci/",
+          "photo": ""
+        },
+        {
+          "name": "Cihan Şensözlü",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cihan-sensozlu/",
+          "photo": ""
+        },
+        {
+          "name": "Civan Er",
+          "url": "https://www.hurriyet.com.tr/yazarlar/civan-er/",
+          "photo": ""
+        },
+        {
+          "name": "Cüneyt Ülsever",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cuneyt-ulsever/",
+          "photo": ""
+        },
+        {
+          "name": "Cüneyt Ülsever - English",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cuneyt-ulsever-english/",
+          "photo": ""
+        },
+        {
+          "name": "Çağlayan Çevik",
+          "url": "https://www.hurriyet.com.tr/yazarlar/caglayan-cevik/",
+          "photo": ""
+        },
+        {
+          "name": "Çağlayan Kent",
+          "url": "https://www.hurriyet.com.tr/yazarlar/caglayan-kent/",
+          "photo": ""
+        },
+        {
+          "name": "Çağrı Develioğlu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cagri-develioglu/",
+          "photo": ""
+        },
+        {
+          "name": "Çetin Yılmaz",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cetin-yilmaz/",
+          "photo": ""
+        },
+        {
+          "name": "Çiğdem Toker",
+          "url": "https://www.hurriyet.com.tr/yazarlar/cigdem-toker/",
+          "photo": ""
+        },
+        {
+          "name": "Damla Güler",
+          "url": "https://www.hurriyet.com.tr/yazarlar/damla-guler/",
+          "photo": ""
+        },
+        {
+          "name": "Danilo Zanna",
+          "url": "https://www.hurriyet.com.tr/yazarlar/danilo-zanna/",
+          "photo": ""
+        },
+        {
+          "name": "Defne Barak",
+          "url": "https://www.hurriyet.com.tr/yazarlar/defne-barak/",
+          "photo": ""
+        },
+        {
+          "name": "Demet Baykal",
+          "url": "https://www.hurriyet.com.tr/yazarlar/demet-baykal/",
+          "photo": ""
+        },
+        {
+          "name": "Demir Karahan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/demir-karahan/",
+          "photo": ""
+        },
+        {
+          "name": "Deniz Bayramoğlu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/deniz-bayramoglu/",
+          "photo": ""
+        },
+        {
+          "name": "Deniz Beykont",
+          "url": "https://www.hurriyet.com.tr/yazarlar/deniz-beykont/",
+          "photo": ""
+        },
+        {
+          "name": "Deniz Gök",
+          "url": "https://www.hurriyet.com.tr/yazarlar/deniz-gok/",
+          "photo": ""
+        },
+        {
+          "name": "Deniz Gürel",
+          "url": "https://www.hurriyet.com.tr/yazarlar/deniz-gurel/",
+          "photo": ""
+        },
+        {
+          "name": "Deniz Sipahi",
+          "url": "https://www.hurriyet.com.tr/yazarlar/deniz-sipahi/",
+          "photo": ""
+        },
+        {
+          "name": "Deniz Tutkun",
+          "url": "https://www.hurriyet.com.tr/yazarlar/deniz-tutkun/",
+          "photo": ""
+        },
+        {
+          "name": "Deniz Yoldaç",
+          "url": "https://www.hurriyet.com.tr/yazarlar/deniz-yoldac/",
+          "photo": ""
+        },
+        {
+          "name": "Deniz Zeyrek",
+          "url": "https://www.hurriyet.com.tr/yazarlar/deniz-zeyrek/",
+          "photo": ""
+        },
+        {
+          "name": "Dennis Redmont",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dennis-redmont/",
+          "photo": ""
+        },
+        {
+          "name": "Dermatolog Dr. Neslihan Dolar",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dermatolog-dr-neslihan-dolar/",
+          "photo": ""
+        },
+        {
+          "name": "Derya Fidan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/derya-fidan/",
+          "photo": ""
+        },
+        {
+          "name": "Derya Jerdev",
+          "url": "https://www.hurriyet.com.tr/yazarlar/derya-jerdev/",
+          "photo": ""
+        },
+        {
+          "name": "Derya Korkmaz",
+          "url": "https://www.hurriyet.com.tr/yazarlar/derya-korkmaz/",
+          "photo": ""
+        },
+        {
+          "name": "Devrim Mumcuoğulları",
+          "url": "https://www.hurriyet.com.tr/yazarlar/devrim-mumcuogullari/",
+          "photo": ""
+        },
+        {
+          "name": "Devrim Sağıroğlu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/devrim-sagiroglu/",
+          "photo": ""
+        },
+        {
+          "name": "Didem Şenol",
+          "url": "https://www.hurriyet.com.tr/yazarlar/didem-senol/",
+          "photo": ""
+        },
+        {
+          "name": "Dilek Avşar",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dilek-avsar/",
+          "photo": ""
+        },
+        {
+          "name": "Dilek Çiftçi",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dilek-ciftci/",
+          "photo": ""
+        },
+        {
+          "name": "Dilek Dayınlarlı",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dilek-dayinlarli/",
+          "photo": ""
+        },
+        {
+          "name": "Dinçer Güner",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dincer-guner/",
+          "photo": ""
+        },
+        {
+          "name": "Doç. Dr. Gülay Ergin Okay",
+          "url": "https://www.hurriyet.com.tr/yazarlar/gulay-ergin-okay/",
+          "photo": ""
+        },
+        {
+          "name": "Doç. Dr. İlker Kahramanoğlu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/doc-dr-ilker-kahramanoglu/",
+          "photo": ""
+        },
+        {
+          "name": "Doç. Dr. Nermin Köşüş",
+          "url": "https://www.hurriyet.com.tr/yazarlar/doc-dr-nermin-kosus/",
+          "photo": ""
+        },
+        {
+          "name": "Doç. Dr. Serkan Özel",
+          "url": "https://www.hurriyet.com.tr/yazarlar/doc-dr-serkan-ozel/",
+          "photo": ""
+        },
+        {
+          "name": "Doç. Dr. Zekayi Kutlubay",
+          "url": "https://www.hurriyet.com.tr/yazarlar/zekayi-kutlubay/",
+          "photo": ""
+        },
+        {
+          "name": "Doç.Dr. Efsun Dindar",
+          "url": "https://www.hurriyet.com.tr/yazarlar/doc-dr-efsun-dindar/",
+          "photo": ""
+        },
+        {
+          "name": "Dodo",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dodo/",
+          "photo": ""
+        },
+        {
+          "name": "Doğa Huriye Özkaya",
+          "url": "https://www.hurriyet.com.tr/yazarlar/doga-huriye-ozkaya/",
+          "photo": ""
+        },
+        {
+          "name": "Doğahan Giritlioğlu",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dogahan-giritlioglu/",
+          "photo": ""
+        },
+        {
+          "name": "Doğan Hakyemez",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dogan-hakyemez/",
+          "photo": ""
+        },
+        {
+          "name": "Doğan Hızlan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dogan-hizlan/",
+          "photo": ""
+        },
+        {
+          "name": "Doğan Satmış",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dogan-satmis/",
+          "photo": ""
+        },
+        {
+          "name": "Doğan Uluç",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dogan-uluc/",
+          "photo": ""
+        },
+        {
+          "name": "Dr. Ecz. Metin Uyar",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dr-ecz-metin-uyar/",
+          "photo": ""
         },
         {
           "name": "Abdulkadir SELVİ",
@@ -169,9 +1164,9 @@
           "photo": ""
         },
         {
-          "name": "HAŞMET BABAOĞLU",
+          "name": "MAHMUT ÖVÜR",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/b0ed20/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2016/02/16/500x250/c4df96a6-54c5-4770-80d0-7e78a0c5cdee.jpg"
+          "photo": "https://iasbh.tmgrup.com.tr/cb8b06/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2023/07/12/1689163960549.jpg"
         },
         {
           "name": "YAVUZ DONAT",
@@ -179,19 +1174,19 @@
           "photo": "https://iasbh.tmgrup.com.tr/53c721/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2016/02/16/500x250/b28c1f2b-3bb8-4e03-9184-953a3d35a4e3.jpg"
         },
         {
-          "name": "SALİH TUNA",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/5eee78/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2017/06/28/500x250/1498650245078.jpg"
-        },
-        {
-          "name": "MAHMUT ÖVÜR",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/cb8b06/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2023/07/12/1689163960549.jpg"
-        },
-        {
           "name": "OKAN MÜDERRİSOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/1ec198/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2022/12/08/1670520880841.jpg"
+        },
+        {
+          "name": "HAŞMET BABAOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/b0ed20/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2016/02/16/500x250/c4df96a6-54c5-4770-80d0-7e78a0c5cdee.jpg"
+        },
+        {
+          "name": "SALİH TUNA",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/5eee78/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2017/06/28/500x250/1498650245078.jpg"
         },
         {
           "name": "BERCAN TUTAR",
@@ -4085,7 +5080,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 49,
+      "count": 47,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -4319,16 +5314,6 @@
         },
         {
           "name": "Kırmızı bültenle aranıyordu! Türkiye'ye iade edildi",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Şehidimiz var! Askeri araç ile minibüs çarpıştı",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Çorum'da deprem: Ankara'da da hissedildi",
           "url": "",
           "photo": ""
         }
