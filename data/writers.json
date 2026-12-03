@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T06:45:00.061972+00:00",
+  "fetchedAt": "2026-12-03T08:14:36.066722+00:00",
   "date": "2026-12-03",
   "total": 1246,
   "papers": [
@@ -1164,9 +1164,9 @@
           "photo": ""
         },
         {
-          "name": "MAHMUT ÖVÜR",
+          "name": "SALİH TUNA",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/cb8b06/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2023/07/12/1689163960549.jpg"
+          "photo": "https://iasbh.tmgrup.com.tr/5eee78/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2017/06/28/500x250/1498650245078.jpg"
         },
         {
           "name": "HAŞMET BABAOĞLU",
@@ -1174,9 +1174,9 @@
           "photo": "https://iasbh.tmgrup.com.tr/b0ed20/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2016/02/16/500x250/c4df96a6-54c5-4770-80d0-7e78a0c5cdee.jpg"
         },
         {
-          "name": "SALİH TUNA",
+          "name": "MAHMUT ÖVÜR",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/5eee78/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2017/06/28/500x250/1498650245078.jpg"
+          "photo": "https://iasbh.tmgrup.com.tr/cb8b06/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2023/07/12/1689163960549.jpg"
         },
         {
           "name": "OKAN MÜDERRİSOĞLU",
@@ -5080,7 +5080,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 47,
+      "count": 48,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5313,7 +5313,12 @@
           "photo": ""
         },
         {
-          "name": "Döviz fiyatları belli oldu! Dolar yükseldi",
+          "name": "KGM’den sınavsız personel alımı: Başvurular başladı!",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "TÜİK duyurdu! Kasım ayı enflasyonu belli oldu!",
           "url": "",
           "photo": ""
         }
@@ -6335,12 +6340,12 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 6,
+      "count": 5,
       "writers": [
         {
           "name": "Mesude Demir",
           "url": "",
-          "photo": ""
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/10/cropped-kelle-mesude-demir-75x75.jpg"
         },
         {
           "name": "Cihan Tekin",
@@ -6359,11 +6364,6 @@
         },
         {
           "name": "Emre Zor",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Ayşegül Kasap",
           "url": "",
           "photo": ""
         }

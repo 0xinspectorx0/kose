@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-03T06:45:00.068496+00:00",
-  "kurallarAlindi": "2026-12-03T06:36:42.395514+00:00",
+  "guncellendi": "2026-12-03T08:14:36.072363+00:00",
+  "kurallarAlindi": "2026-12-03T08:07:13.153176+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -84,7 +84,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 5
+      "yazi": 6
     },
     {
       "key": "aksam",
@@ -216,7 +216,7 @@
       "tur": "akis",
       "category": "Ekonomi",
       "aktif": true,
-      "yazi": 2,
+      "yazi": 1,
       "author": "Mahfi Eğilmez"
     },
     {
@@ -225,7 +225,7 @@
       "tur": "akis",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 1,
+      "yazi": 0,
       "author": "Murat Yetkin"
     },
     {
