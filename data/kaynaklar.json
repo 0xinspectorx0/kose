@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-03T00:40:52.517409+00:00",
-  "kurallarAlindi": "2026-12-03T00:34:53.010138+00:00",
+  "guncellendi": "2026-12-03T02:12:17.009570+00:00",
+  "kurallarAlindi": "2026-12-03T02:05:17.411265+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -44,7 +44,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 0
+      "yazi": 5
     },
     {
       "key": "cumhuriyet",
@@ -52,7 +52,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 12
+      "yazi": 15
     },
     {
       "key": "yenisafak",
@@ -100,7 +100,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 0
+      "yazi": 5
     },
     {
       "key": "posta",
@@ -116,7 +116,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 0
+      "yazi": 1
     },
     {
       "key": "star",
@@ -172,7 +172,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 0
+      "yazi": 19
     },
     {
       "key": "altayli",
