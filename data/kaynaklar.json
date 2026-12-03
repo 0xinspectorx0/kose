@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-03T05:13:39.921438+00:00",
-  "kurallarAlindi": "2026-12-03T05:06:10.822244+00:00",
+  "guncellendi": "2026-12-03T06:45:00.068496+00:00",
+  "kurallarAlindi": "2026-12-03T06:36:42.395514+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -28,7 +28,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 1
+      "yazi": 0
     },
     {
       "key": "milliyet",
