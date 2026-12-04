@@ -1,13 +1,23 @@
 {
-  "fetchedAt": "2026-12-04T08:23:29.169691+00:00",
+  "fetchedAt": "2026-12-04T11:54:42.728630+00:00",
   "date": "2026-12-04",
-  "total": 1236,
+  "total": 1237,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
       "count": 210,
       "writers": [
+        {
+          "name": "Emir Topuk",
+          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
+          "photo": ""
+        },
+        {
+          "name": "Serenad Altan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
+          "photo": ""
+        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -999,16 +1009,6 @@
           "photo": ""
         },
         {
-          "name": "Dr. Erkan Aydın",
-          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
-          "photo": ""
-        },
-        {
-          "name": "Dr. Gülden Dönmez",
-          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
-          "photo": ""
-        },
-        {
           "name": "Abdulkadir SELVİ",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5701682267b0a90bdc503454.jpg"
@@ -1164,16 +1164,6 @@
           "photo": ""
         },
         {
-          "name": "DİLEK GÜNGÖR",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/a36193/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364527536.png"
-        },
-        {
-          "name": "MAHMUT ÖVÜR",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
-        },
-        {
           "name": "YAVUZ DONAT",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
@@ -1182,6 +1172,16 @@
           "name": "NİHAT HATİPOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/c3171c/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2022/11/11/1668163320494.jpg"
+        },
+        {
+          "name": "MAHMUT ÖVÜR",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
+        },
+        {
+          "name": "DİLEK GÜNGÖR",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/a36193/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364527536.png"
         },
         {
           "name": "HİLAL KAPLAN",
@@ -1193,7 +1193,7 @@
     {
       "key": "cumhuriyet",
       "name": "Cumhuriyet",
-      "count": 92,
+      "count": 93,
       "writers": [
         {
           "name": "Spor",
@@ -1216,23 +1216,23 @@
           "photo": ""
         },
         {
-          "name": "Mine Esen",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/mine-esen",
-          "photo": ""
-        },
-        {
           "name": "Altan Öymen",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/altan-oymen",
           "photo": ""
         },
         {
-          "name": "Cumhuriyet",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/cumhuriyet",
+          "name": "Mine Esen",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/mine-esen",
           "photo": ""
         },
         {
           "name": "Cumhuriyet Dosyaları",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/cumhuriyet-dosyalari",
+          "photo": ""
+        },
+        {
+          "name": "Cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/cumhuriyet",
           "photo": ""
         },
         {
@@ -1273,6 +1273,11 @@
         {
           "name": "Zülal Kalkandelen",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/zulal-kalkandelen",
+          "photo": ""
+        },
+        {
+          "name": "Melih Yıldız",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/melih-yildiz",
           "photo": ""
         },
         {
@@ -1546,13 +1551,13 @@
           "photo": ""
         },
         {
-          "name": "Çiğdem Bayraktar Ör",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/cigdem-bayraktar-or",
+          "name": "Olaylar Ve Görüşler",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler",
           "photo": ""
         },
         {
-          "name": "Olaylar Ve Görüşler",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler",
+          "name": "Çiğdem Bayraktar Ör",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/cigdem-bayraktar-or",
           "photo": ""
         },
         {
