@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-04T11:54:42.728630+00:00",
+  "fetchedAt": "2026-12-04T15:25:20.467384+00:00",
   "date": "2026-12-04",
-  "total": 1237,
+  "total": 1236,
   "papers": [
     {
       "key": "hurriyet",
@@ -1169,9 +1169,9 @@
           "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
         },
         {
-          "name": "NİHAT HATİPOĞLU",
+          "name": "DİLEK GÜNGÖR",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/c3171c/1200/675/0/0/500/250?u=https://isbh.tmgrup.com.tr/sbh/2022/11/11/1668163320494.jpg"
+          "photo": "https://iasbh.tmgrup.com.tr/a36193/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364527536.png"
         },
         {
           "name": "MAHMUT ÖVÜR",
@@ -1179,9 +1179,9 @@
           "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
         },
         {
-          "name": "DİLEK GÜNGÖR",
+          "name": "NİHAT HATİPOĞLU",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/a36193/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364527536.png"
+          "photo": "https://iasbh.tmgrup.com.tr/e2efeb/1200/675/0/161/1024/737?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366836457.png"
         },
         {
           "name": "HİLAL KAPLAN",
@@ -1216,13 +1216,13 @@
           "photo": ""
         },
         {
-          "name": "Altan Öymen",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/altan-oymen",
+          "name": "Mine Esen",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/mine-esen",
           "photo": ""
         },
         {
-          "name": "Mine Esen",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/mine-esen",
+          "name": "Altan Öymen",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/altan-oymen",
           "photo": ""
         },
         {
@@ -1276,11 +1276,6 @@
           "photo": ""
         },
         {
-          "name": "Melih Yıldız",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/melih-yildiz",
-          "photo": ""
-        },
-        {
           "name": "Işık Kansu",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/isik-kansu",
           "photo": ""
@@ -1321,13 +1316,13 @@
           "photo": ""
         },
         {
-          "name": "Oktay Ekşi",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/oktay-eksi",
+          "name": "Miyase İlknur",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/miyase-ilknur",
           "photo": ""
         },
         {
-          "name": "Miyase İlknur",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/miyase-ilknur",
+          "name": "Oktay Ekşi",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/oktay-eksi",
           "photo": ""
         },
         {
@@ -1501,6 +1496,11 @@
           "photo": ""
         },
         {
+          "name": "Melih Yıldız",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/melih-yildiz",
+          "photo": ""
+        },
+        {
           "name": "Feridun Andaç",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/feridun-andac",
           "photo": ""
@@ -1536,18 +1536,13 @@
           "photo": ""
         },
         {
-          "name": "Mehmet Şakir Örs",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/mehmet-sakir-ors",
-          "photo": ""
-        },
-        {
           "name": "Ahmet Süha Umar",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-suha-umar",
           "photo": ""
         },
         {
-          "name": "Uğur Mumcu",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/ugur-mumcu",
+          "name": "Mehmet Şakir Örs",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/mehmet-sakir-ors",
           "photo": ""
         },
         {
@@ -1556,8 +1551,8 @@
           "photo": ""
         },
         {
-          "name": "Çiğdem Bayraktar Ör",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/cigdem-bayraktar-or",
+          "name": "Deniz Berktay",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/deniz-berktay",
           "photo": ""
         },
         {
@@ -1566,8 +1561,13 @@
           "photo": ""
         },
         {
-          "name": "Deniz Berktay",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/deniz-berktay",
+          "name": "Uğur Mumcu",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/ugur-mumcu",
+          "photo": ""
+        },
+        {
+          "name": "Çiğdem Bayraktar Ör",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/cigdem-bayraktar-or",
           "photo": ""
         },
         {
@@ -5025,7 +5025,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 48,
+      "count": 47,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5254,11 +5254,6 @@
         },
         {
           "name": "Video Galeri",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Hatay'da korkutan deprem! AFAD büyüklüğünü açıkladı",
           "url": "",
           "photo": ""
         },
@@ -6308,17 +6303,17 @@
           "photo": "https://www.diken.com.tr/wp-content/uploads/2025/10/cropped-kelle-cihan-tekin-75x75.jpg"
         },
         {
+          "name": "Bişar Arslan",
+          "url": "",
+          "photo": ""
+        },
+        {
           "name": "Fazlı Gök",
           "url": "",
           "photo": ""
         },
         {
           "name": "Emre Zor",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Bişar Arslan",
           "url": "",
           "photo": ""
         }
