@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-05T06:59:44.076319+00:00",
+  "fetchedAt": "2026-12-05T08:31:19.573678+00:00",
   "date": "2026-12-05",
-  "total": 1229,
+  "total": 1232,
   "papers": [
     {
       "key": "hurriyet",
@@ -1159,11 +1159,6 @@
           "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
         },
         {
-          "name": "OKAN MÜDERRİSOĞLU",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
-        },
-        {
           "name": "HAŞMET BABAOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
@@ -1172,6 +1167,11 @@
           "name": "MAHMUT ÖVÜR",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
+        },
+        {
+          "name": "OKAN MÜDERRİSOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
         },
         {
           "name": "BERCAN TUTAR",
@@ -5248,12 +5248,12 @@
           "photo": ""
         },
         {
-          "name": "Öğretmenlerin yüzde 97",
+          "name": "İran açıkladı: Hürmüz'de ABD F-16'sını düşürdük",
           "url": "",
           "photo": ""
         },
         {
-          "name": "Vize şirketi VFS Global'den soruşturma sonrası açıklama",
+          "name": "Öğretmenlerin yüzde 97",
           "url": "",
           "photo": ""
         },
@@ -6280,8 +6280,24 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 0,
-      "writers": []
+      "count": 3,
+      "writers": [
+        {
+          "name": "Sevgi Uçan Çubukçu",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2026/11/cropped-20261105-sevgi-kelle.jpeg"
+        },
+        {
+          "name": "Elvan Uysal Bottoni",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2023/11/cropped-20231110-elvan-uysal-bottoni.jpg"
+        },
+        {
+          "name": "Murat Sevinç",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2023/10/cropped-Murat-sevinc-renkli.jpg"
+        }
+      ]
     }
   ]
 }
