@@ -1,13 +1,23 @@
 {
-  "fetchedAt": "2026-12-05T19:01:30.988010+00:00",
-  "date": "2026-12-05",
-  "total": 1237,
+  "fetchedAt": "2026-12-05T21:35:31.288825+00:00",
+  "date": "2026-12-06",
+  "total": 1221,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
-      "count": 208,
+      "count": 200,
       "writers": [
+        {
+          "name": "Emir Topuk",
+          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
+          "photo": ""
+        },
+        {
+          "name": "Serenad Altan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
+          "photo": ""
+        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -997,56 +1007,6 @@
           "name": "Dr. Ecz. Metin Uyar",
           "url": "https://www.hurriyet.com.tr/yazarlar/dr-ecz-metin-uyar/",
           "photo": ""
-        },
-        {
-          "name": "Dr. Erkan Aydın",
-          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
-          "photo": ""
-        },
-        {
-          "name": "Dr. Gülden Dönmez",
-          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
-          "photo": ""
-        },
-        {
-          "name": "Fatih ÇEKİRGE",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/562608b967b0a92cf88a2fa3.jpg"
-        },
-        {
-          "name": "Gökçe Aytulu",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/685255091f20a2984e66017c.jpg"
-        },
-        {
-          "name": "Serhat DEMİREL",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5e18697d7af5070b94b9b97b.jpg"
-        },
-        {
-          "name": "Güzin Abla",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/55ea09f3f018fbaf4494213e.jpg"
-        },
-        {
-          "name": "Müge AKGÜN",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5735c1e618c7732e687f966a.jpg"
-        },
-        {
-          "name": "Uğur VARDAN",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/770x0/6b12a19a9a7be0d9c9fa6efa.jpg"
-        },
-        {
-          "name": "Ebru Erke",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/770x0/6b1306909a7be0d9c9fa729c.jpg"
-        },
-        {
-          "name": "Yasemin SALİH",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6b0e6e44bb1c24f618127d57.jpg"
         }
       ]
     },
@@ -1059,7 +1019,7 @@
     {
       "key": "milliyet",
       "name": "Milliyet",
-      "count": 7,
+      "count": 6,
       "writers": [
         {
           "name": "Tunca Bengin",
@@ -1090,11 +1050,6 @@
           "name": "Sinan Genim",
           "url": "",
           "photo": "https://image.milimaj.com/i/milliyet/75/120x120/5fe32b5b5542872ca4ac258f.jpg"
-        },
-        {
-          "name": "Aslı Öktener",
-          "url": "",
-          "photo": "https://image.milimaj.com/i/milliyet/75/120x120/668aa3c5420a3aacdd687e78.jpg"
         }
       ]
     },
@@ -1164,14 +1119,14 @@
           "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
         },
         {
-          "name": "OKAN MÜDERRİSOĞLU",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
-        },
-        {
           "name": "MAHMUT ÖVÜR",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
+        },
+        {
+          "name": "OKAN MÜDERRİSOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
         },
         {
           "name": "BERCAN TUTAR",
@@ -3488,7 +3443,7 @@
       "count": 1,
       "writers": [
         {
-          "name": "Yazar Arşivi",
+          "name": "YAZARLAR",
           "url": "https://www.haberturk.com/htyazarlar/arsiv",
           "photo": ""
         }
@@ -3656,7 +3611,7 @@
     {
       "key": "posta",
       "name": "Posta",
-      "count": 17,
+      "count": 12,
       "writers": [
         {
           "name": "İlke Gürsoy",
@@ -3716,31 +3671,6 @@
         {
           "name": "Erdoğan Arıpınar",
           "url": "https://www.posta.com.tr/yazarlar/erdogan-aripinar/",
-          "photo": ""
-        },
-        {
-          "name": "Hakan Çelik",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Ekrem Sarısu",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Tamer Heper",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Filiz Özkol",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Doç. Dr. Gökçen Erdoğan",
-          "url": "",
           "photo": ""
         }
       ]
@@ -5005,7 +4935,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 51,
+      "count": 50,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5243,17 +5173,12 @@
           "photo": ""
         },
         {
+          "name": "Fenerbahçe zirveden daha uzaklaştı: Puan farkı 11'e çıktı!",
+          "url": "",
+          "photo": ""
+        },
+        {
           "name": "Seri devam ediyor Volkan Demirel adeta çılgına döndü",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Avrupa'ya gidecek Türkler dikkat: 36 saat dönemi başlıyor",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Kiracılara iyi haber: O para artık cebinizde kalacak!",
           "url": "",
           "photo": ""
         },
@@ -6280,7 +6205,7 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 8,
+      "count": 7,
       "writers": [
         {
           "name": "Sevgi Uçan Çubukçu",
@@ -6296,11 +6221,6 @@
           "name": "Murat Sevinç",
           "url": "",
           "photo": "https://www.diken.com.tr/wp-content/uploads/2023/10/cropped-Murat-sevinc-renkli.jpg"
-        },
-        {
-          "name": "Mesude Demir",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/10/cropped-kelle-mesude-demir-75x75.jpg"
         },
         {
           "name": "Bişar Arslan",
