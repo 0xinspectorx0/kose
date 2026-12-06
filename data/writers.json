@@ -1,23 +1,13 @@
 {
-  "fetchedAt": "2026-12-06T01:00:30.278094+00:00",
+  "fetchedAt": "2026-12-06T02:36:16.715902+00:00",
   "date": "2026-12-06",
-  "total": 1217,
+  "total": 1219,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
       "count": 202,
       "writers": [
-        {
-          "name": "Emir Topuk",
-          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
-          "photo": ""
-        },
-        {
-          "name": "Serenad Altan",
-          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
-          "photo": ""
-        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -1009,6 +999,16 @@
           "photo": ""
         },
         {
+          "name": "Dr. Erkan Aydın",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
+          "photo": ""
+        },
+        {
+          "name": "Dr. Gülden Dönmez",
+          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
+          "photo": ""
+        },
+        {
           "name": "Zeynel Balcı",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/591985c32269a229c841711c.jpg"
@@ -1119,9 +1119,9 @@
           "photo": ""
         },
         {
-          "name": "MAHMUT ÖVÜR",
+          "name": "SALİH TUNA",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
+          "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
         },
         {
           "name": "OKAN MÜDERRİSOĞLU",
@@ -1129,14 +1129,14 @@
           "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
         },
         {
+          "name": "MAHMUT ÖVÜR",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
+        },
+        {
           "name": "HAŞMET BABAOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
-        },
-        {
-          "name": "SALİH TUNA",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
         },
         {
           "name": "BERCAN TUTAR",
@@ -1620,7 +1620,7 @@
     {
       "key": "yenisafak",
       "name": "Yeni Şafak",
-      "count": 205,
+      "count": 208,
       "writers": [
         {
           "name": "Bugün Yazanlar",
@@ -2623,29 +2623,44 @@
           "photo": "https://img.piri.net/mnresize/120/-/resim/imagecrop/2015/06/07/resized_6501c-9e38mufityuksel2.png"
         },
         {
+          "name": "Yusuf Kaplan",
+          "url": "",
+          "photo": "https://img.piri.net/resim/imagecrop/2015/06/06/resized_3ffb3-8c15ismailkilicarslan2.png"
+        },
+        {
+          "name": "Yaşar Süngü",
+          "url": "",
+          "photo": "https://img.piri.net/resim/imagecrop/2015/06/06/resized_3ffb3-8c15ismailkilicarslan2.png"
+        },
+        {
+          "name": "Yusuf Dinç",
+          "url": "",
+          "photo": "https://img.piri.net/resim/imagecrop/2015/06/06/resized_3ffb3-8c15ismailkilicarslan2.png"
+        },
+        {
           "name": "Nedret Ersanel",
           "url": "",
-          "photo": "https://img.piri.net/piri/upload/3/2024/5/27/6cf58034-8a8evoyplip88xdt8zwjgq.png"
+          "photo": "https://img.piri.net/resim/imagecrop/2015/06/06/resized_3ffb3-8c15ismailkilicarslan2.png"
         },
         {
           "name": "Taha Kılınç",
           "url": "",
-          "photo": "https://img.piri.net/piri/upload/3/2024/5/27/6cf58034-8a8evoyplip88xdt8zwjgq.png"
+          "photo": "https://img.piri.net/resim/imagecrop/2015/06/06/resized_3ffb3-8c15ismailkilicarslan2.png"
         },
         {
           "name": "Yasin Aktay",
           "url": "",
-          "photo": "https://img.piri.net/piri/upload/3/2024/5/27/6cf58034-8a8evoyplip88xdt8zwjgq.png"
+          "photo": "https://img.piri.net/resim/imagecrop/2015/06/06/resized_3ffb3-8c15ismailkilicarslan2.png"
         },
         {
           "name": "Ömer Lekesiz",
           "url": "",
-          "photo": "https://img.piri.net/piri/upload/3/2024/5/27/6cf58034-8a8evoyplip88xdt8zwjgq.png"
+          "photo": "https://img.piri.net/resim/imagecrop/2015/06/06/resized_3ffb3-8c15ismailkilicarslan2.png"
         },
         {
           "name": "Özgür Bayram Soylu",
           "url": "",
-          "photo": "https://img.piri.net/piri/upload/3/2024/5/27/6cf58034-8a8evoyplip88xdt8zwjgq.png"
+          "photo": "https://img.piri.net/resim/imagecrop/2015/06/06/resized_3ffb3-8c15ismailkilicarslan2.png"
         }
       ]
     },
@@ -3678,7 +3693,7 @@
     {
       "key": "yeniasir",
       "name": "Yeni Asır",
-      "count": 41,
+      "count": 40,
       "writers": [
         {
           "name": "BİLAL DOĞAN",
@@ -3878,11 +3893,6 @@
         {
           "name": "ZEKİ HOZER",
           "url": "https://www.yeniasir.com.tr/yazar-tum-yazilar/zeki-hozer",
-          "photo": "https://iaysr.tmgrup.com.tr/435464/170/170/0/0/500/499?u=https://iysr.tmgrup.com.tr/2020/01/04/1578146593504.png"
-        },
-        {
-          "name": "Banka kartları!",
-          "url": "",
           "photo": "https://iaysr.tmgrup.com.tr/435464/170/170/0/0/500/499?u=https://iysr.tmgrup.com.tr/2020/01/04/1578146593504.png"
         }
       ]
@@ -4988,9 +4998,49 @@
           "photo": ""
         },
         {
+          "name": "İnsan kalarak var olmak",
+          "url": "https://www.milligazete.com.tr/insan-kalarak-var-olmak",
+          "photo": ""
+        },
+        {
+          "name": "Mehmet Biten",
+          "url": "https://www.milligazete.com.tr/mehmet-biten",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/628-avatar.jpg"
+        },
+        {
           "name": "Reşat Nuri Erol",
           "url": "https://www.milligazete.com.tr/resat-nuri-erol",
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/664-avatar.jpg"
+        },
+        {
+          "name": "Mustafa Kaya",
+          "url": "https://www.milligazete.com.tr/mustafa-kaya",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/643-avatar.jpg"
+        },
+        {
+          "name": "Fahrettin Gün",
+          "url": "https://www.milligazete.com.tr/fahrettin-gun",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/uploads/2026/10/fahrettin-gun4dsu.png"
+        },
+        {
+          "name": "Medyanın zifirî karanlığı",
+          "url": "https://www.milligazete.com.tr/medyanin-zifiri-karanligi",
+          "photo": ""
+        },
+        {
+          "name": "Mine Alpay Gün",
+          "url": "https://www.milligazete.com.tr/mine-alpay-gun",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/uploads/2025/11/yazar-ikon.jpg"
+        },
+        {
+          "name": "Şaban Turhal",
+          "url": "https://www.milligazete.com.tr/saban-turhal",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/71410-avatar.jpg"
+        },
+        {
+          "name": "Dr. Abdülaziz Kıranşal",
+          "url": "https://www.milligazete.com.tr/abdulaziz-kiransal",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/556-avatar.jpg"
         },
         {
           "name": "İktidar olmak için",
@@ -5041,51 +5091,6 @@
           "name": "Cafer Keklikçi",
           "url": "https://www.milligazete.com.tr/cafer-keklikci",
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/576-avatar.jpg"
-        },
-        {
-          "name": "Siyami Akyel",
-          "url": "https://www.milligazete.com.tr/siyami-akyel",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/670-avatar.jpg"
-        },
-        {
-          "name": "Önce namaz çünkü...",
-          "url": "https://www.milligazete.com.tr/once-namaz-cunku",
-          "photo": ""
-        },
-        {
-          "name": "Ömer Arif",
-          "url": "https://www.milligazete.com.tr/omer-arif",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/uploads/2025/11/omer-arif-1.png"
-        },
-        {
-          "name": "Emeklilere ÖTV’siz araç ne zaman?",
-          "url": "https://www.milligazete.com.tr/emeklilere-otvsiz-arac-ne-zaman-1",
-          "photo": ""
-        },
-        {
-          "name": "Adnan Öksüz",
-          "url": "https://www.milligazete.com.tr/adnan-oksuz",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/560-avatar.jpg"
-        },
-        {
-          "name": "Şaban Turhal",
-          "url": "https://www.milligazete.com.tr/saban-turhal",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/71410-avatar.jpg"
-        },
-        {
-          "name": "Prof. Dr. M. Cevat Akşit",
-          "url": "https://www.milligazete.com.tr/cevat-aksit",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/658-avatar.jpg"
-        },
-        {
-          "name": "Ateşin içinden konuşan çocuk",
-          "url": "https://www.milligazete.com.tr/atesin-icinden-konusan-cocuk",
-          "photo": ""
-        },
-        {
-          "name": "Mahmut Toptaş",
-          "url": "https://www.milligazete.com.tr/mahmut-toptas",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/626-avatar.jpg"
         },
         {
           "name": "Nöbetçi Eczaneler",
@@ -5183,7 +5188,12 @@
           "photo": ""
         },
         {
-          "name": "Medeniyet: Yeni dünya düzeni nasıl olmalı?",
+          "name": "Medeniyet: Yeni Küresel Adil Barış Düzeni",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Gazze’nin Hangi Barış Gücüne İhtiyacı Var?",
           "url": "",
           "photo": ""
         }
