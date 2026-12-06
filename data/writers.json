@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-06T05:38:24.478264+00:00",
+  "fetchedAt": "2026-12-06T07:08:49.065696+00:00",
   "date": "2026-12-06",
-  "total": 1258,
+  "total": 1257,
   "papers": [
     {
       "key": "hurriyet",
@@ -1117,11 +1117,6 @@
           "photo": "https://image.milimaj.com/i/milliyet/75/120x120/67f7efb9e24ef2ba86bb6998.jpg"
         },
         {
-          "name": "Hasan Mert Kaya",
-          "url": "",
-          "photo": "https://image.milimaj.com/i/milliyet/75/120x120/67d04f168376c6574dcdb820.jpg"
-        },
-        {
           "name": "Zeynep İşman",
           "url": "",
           "photo": "https://image.milimaj.com/i/milliyet/75/120x120/693c6943e1251585a934dd79.jpg"
@@ -1145,6 +1140,11 @@
           "name": "Mehmet Tez",
           "url": "",
           "photo": "https://image.milimaj.com/i/milliyet/75/120x120/6523df0186b2442ca816e997.jpg"
+        },
+        {
+          "name": "Hasan Mert Kaya",
+          "url": "",
+          "photo": "https://image.milimaj.com/i/milliyet/75/120x120/67d04f168376c6574dcdb820.jpg"
         },
         {
           "name": "Osman Gençer",
@@ -1224,14 +1224,14 @@
           "photo": "https://iasbh.tmgrup.com.tr/a36193/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364527536.png"
         },
         {
-          "name": "MAHMUT ÖVÜR",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
-        },
-        {
           "name": "ERHAN AFYONCU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/24194d/1200/675/0/65/1024/641?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365765075.png"
+        },
+        {
+          "name": "MAHMUT ÖVÜR",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
         },
         {
           "name": "BERCAN TUTAR",
@@ -6385,7 +6385,7 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 8,
+      "count": 7,
       "writers": [
         {
           "name": "Mehmet Aksel",
@@ -6419,11 +6419,6 @@
         },
         {
           "name": "Emre Zor",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Ayşegül Kasap",
           "url": "",
           "photo": ""
         }
