@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-06T07:08:49.065696+00:00",
+  "fetchedAt": "2026-12-06T08:38:49.465232+00:00",
   "date": "2026-12-06",
-  "total": 1257,
+  "total": 1256,
   "papers": [
     {
       "key": "hurriyet",
@@ -1219,14 +1219,14 @@
           "photo": ""
         },
         {
-          "name": "DİLEK GÜNGÖR",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/a36193/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364527536.png"
-        },
-        {
           "name": "ERHAN AFYONCU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/24194d/1200/675/0/65/1024/641?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365765075.png"
+        },
+        {
+          "name": "DİLEK GÜNGÖR",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/a36193/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364527536.png"
         },
         {
           "name": "MAHMUT ÖVÜR",
@@ -3553,7 +3553,7 @@
       "count": 1,
       "writers": [
         {
-          "name": "YAZARLAR",
+          "name": "Yazar Arşivi",
           "url": "https://www.haberturk.com/htyazarlar/arsiv",
           "photo": ""
         }
@@ -3694,8 +3694,13 @@
     {
       "key": "takvim",
       "name": "Takvim",
-      "count": 6,
+      "count": 7,
       "writers": [
+        {
+          "name": "Ekrem Kızıltaş",
+          "url": "",
+          "photo": "https://iatkv.tmgrup.com.tr/5709cc/1200/675/0/0/1672/941?u=https%3a%2f%2fitkv.tmgrup.com.tr%2f2026%2f11%2f10%2f1794327569138.jpg"
+        },
         {
           "name": "BÜLENT ERANDAÇ",
           "url": "",
@@ -5115,7 +5120,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 50,
+      "count": 49,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5348,12 +5353,7 @@
           "photo": ""
         },
         {
-          "name": "Fenerbahçe zirveden daha uzaklaştı: Puan farkı 11'e çıktı!",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Seri devam ediyor Volkan Demirel adeta çılgına döndü",
+          "name": "Venezuela'da muhalif lider Machado'nun konvoyuna saldırı",
           "url": "",
           "photo": ""
         },
@@ -6385,7 +6385,7 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 7,
+      "count": 6,
       "writers": [
         {
           "name": "Mehmet Aksel",
@@ -6396,11 +6396,6 @@
           "name": "Sevgi Uçan Çubukçu",
           "url": "",
           "photo": "https://www.diken.com.tr/wp-content/uploads/2026/11/cropped-20261105-sevgi-kelle.jpeg"
-        },
-        {
-          "name": "Elvan Uysal Bottoni",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2023/11/cropped-20231110-elvan-uysal-bottoni.jpg"
         },
         {
           "name": "Mesude Demir",
