@@ -1,13 +1,23 @@
 {
-  "fetchedAt": "2026-12-07T06:45:27.557937+00:00",
+  "fetchedAt": "2026-12-07T07:59:40.784150+00:00",
   "date": "2026-12-07",
-  "total": 1244,
+  "total": 1245,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
-      "count": 207,
+      "count": 208,
       "writers": [
+        {
+          "name": "Emir Topuk",
+          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
+          "photo": ""
+        },
+        {
+          "name": "Serenad Altan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
+          "photo": ""
+        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -999,16 +1009,6 @@
           "photo": ""
         },
         {
-          "name": "Dr. Erkan Aydın",
-          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
-          "photo": ""
-        },
-        {
-          "name": "Dr. Gülden Dönmez",
-          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
-          "photo": ""
-        },
-        {
           "name": "Fatih ÇEKİRGE",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/562608b967b0a92cf88a2fa3.jpg"
@@ -1042,6 +1042,11 @@
           "name": "Murat Yılmaz",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/65ba4d17925150967e8bbdc3.jpg"
+        },
+        {
+          "name": "İlker Topdemir",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6b03f1e29a30875a04579001.jpg"
         }
       ]
     },
@@ -3991,7 +3996,7 @@
     {
       "key": "star",
       "name": "Star",
-      "count": 144,
+      "count": 145,
       "writers": [
         {
           "name": "Abdelbari ATWAN",
@@ -4669,6 +4674,11 @@
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/108.png?v=1907.99"
         },
         {
+          "name": "Yakup KÖSE",
+          "url": "",
+          "photo": "https://www.star.com.tr/_imgs/yazarlar2/161.png?v=1907.99"
+        },
+        {
           "name": "M. Yalçın YILMAZ",
           "url": "",
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/186.png?v=1907.99"
@@ -5036,7 +5046,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 50,
+      "count": 49,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5087,6 +5097,16 @@
           "name": "Resmi İlanlar",
           "url": "https://www.milligazete.com.tr/resmi-ilanlar",
           "photo": ""
+        },
+        {
+          "name": "Külli Kâide: 26",
+          "url": "https://www.milligazete.com.tr/kulli-kaide-26",
+          "photo": ""
+        },
+        {
+          "name": "Doç. Dr. Hacı Murat Kumbasar",
+          "url": "https://www.milligazete.com.tr/haci-murat-kumbasar",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/uploads/2026/06/doc-dr-haci-murat-kumbasar.png"
         },
         {
           "name": "Fatih Yüksektepe",
@@ -5179,11 +5199,6 @@
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/71410-avatar.jpg"
         },
         {
-          "name": "Mustafa Uzun",
-          "url": "https://www.milligazete.com.tr/mustafa-uzun",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/56386-avatar.jpg"
-        },
-        {
           "name": "Nöbetçi Eczaneler",
           "url": "https://www.milligazete.com.tr/istanbul-nobetci-eczaneler",
           "photo": ""
@@ -5269,22 +5284,12 @@
           "photo": ""
         },
         {
-          "name": "Adana'da kaybolan 36 dağcı sağ salim bulundu!",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Altın sahiplerini şaşırtan rakamlar açıklandı",
+          "name": "Dolar ve Euro bugün ne kadar? 7 Aralık 2026 döviz fiyatları",
           "url": "",
           "photo": ""
         },
         {
           "name": "Siyasetin Yalanla İmtihanı: Şekerlemeci İle Hekim Örneği!",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Sayın Erdoğan’ın adaylığı meziyet mi, eziyet mi?",
           "url": "",
           "photo": ""
         }
