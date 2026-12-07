@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-07T14:48:49.552186+00:00",
-  "kurallarAlindi": "2026-12-07T14:40:59.682142+00:00",
+  "guncellendi": "2026-12-07T18:20:44.228134+00:00",
+  "kurallarAlindi": "2026-12-07T18:12:29.916883+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -92,7 +92,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 8
+      "yazi": 7
     },
     {
       "key": "takvim",
