@@ -1,13 +1,23 @@
 {
-  "fetchedAt": "2026-12-09T08:32:18.942371+00:00",
+  "fetchedAt": "2026-12-09T12:04:06.173364+00:00",
   "date": "2026-12-09",
-  "total": 1242,
+  "total": 1248,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
-      "count": 211,
+      "count": 212,
       "writers": [
+        {
+          "name": "Emir Topuk",
+          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
+          "photo": ""
+        },
+        {
+          "name": "Serenad Altan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
+          "photo": ""
+        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -999,16 +1009,6 @@
           "photo": ""
         },
         {
-          "name": "Dr. Erkan Aydın",
-          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
-          "photo": ""
-        },
-        {
-          "name": "Dr. Gülden Dönmez",
-          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
-          "photo": ""
-        },
-        {
           "name": "Abdulkadir SELVİ",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5701682267b0a90bdc503454.jpg"
@@ -1044,6 +1044,11 @@
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5a86c78418c7731c281986fd.jpg"
         },
         {
+          "name": "Orkun Ün",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/63328fae4e3fe019b4db225d.jpg"
+        },
+        {
           "name": "Elif Zorlu Tapan",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6628b83ead18366012bbe678.jpg"
@@ -1068,13 +1073,8 @@
     {
       "key": "sozcu",
       "name": "Sözcü",
-      "count": 2,
+      "count": 1,
       "writers": [
-        {
-          "name": "Burak Özcan",
-          "url": "",
-          "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/4/whatsappimage20260422at120733removebgpreviewpng-hwgTC_8OnkeDv-Ar_acSuA.png"
-        },
         {
           "name": "Hüseyin Şuekinci",
           "url": "",
@@ -1175,11 +1175,6 @@
           "photo": ""
         },
         {
-          "name": "DİLEK GÜNGÖR",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/a36193/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364527536.png"
-        },
-        {
           "name": "YAVUZ DONAT",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
@@ -1188,6 +1183,11 @@
           "name": "SALİH TUNA",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
+        },
+        {
+          "name": "DİLEK GÜNGÖR",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/a36193/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364527536.png"
         },
         {
           "name": "HİLAL KAPLAN",
@@ -1537,11 +1537,6 @@
           "photo": ""
         },
         {
-          "name": "Deniz Tansi",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/deniz-tansi",
-          "photo": ""
-        },
-        {
           "name": "Güven Baykan",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/guven-baykan",
           "photo": ""
@@ -1557,18 +1552,8 @@
           "photo": ""
         },
         {
-          "name": "Olaylar Ve Görüşler",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler",
-          "photo": ""
-        },
-        {
-          "name": "Deniz Berktay",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/deniz-berktay",
-          "photo": ""
-        },
-        {
-          "name": "Tolga Aydoğan",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/tolga-aydogan",
+          "name": "Çiğdem Bayraktar Ör",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/cigdem-bayraktar-or",
           "photo": ""
         },
         {
@@ -1577,8 +1562,23 @@
           "photo": ""
         },
         {
-          "name": "Çiğdem Bayraktar Ör",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/cigdem-bayraktar-or",
+          "name": "Tolga Aydoğan",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/tolga-aydogan",
+          "photo": ""
+        },
+        {
+          "name": "Deniz Berktay",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/deniz-berktay",
+          "photo": ""
+        },
+        {
+          "name": "Olaylar Ve Görüşler",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler",
+          "photo": ""
+        },
+        {
+          "name": "Deniz Tansi",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/deniz-tansi",
           "photo": ""
         },
         {
@@ -5129,6 +5129,16 @@
           "photo": ""
         },
         {
+          "name": "İsrail’de Hükümet Oyunları…",
+          "url": "https://www.milligazete.com.tr/israilde-hukumet-oyunlari",
+          "photo": ""
+        },
+        {
+          "name": "Prof. Dr. Abdullah Aydın",
+          "url": "https://www.milligazete.com.tr/abdullah-aydin",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/70279-avatar.jpg"
+        },
+        {
           "name": "İşsizlik gerilerken!",
           "url": "https://www.milligazete.com.tr/issizlik-gerilerken",
           "photo": ""
@@ -5147,16 +5157,6 @@
           "name": "İsmail Kıllıoğlu",
           "url": "https://www.milligazete.com.tr/ismail-killioglu",
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/619-avatar.jpg"
-        },
-        {
-          "name": "İsrail’de Hükümet Oyunları…",
-          "url": "https://www.milligazete.com.tr/israilde-hukumet-oyunlari",
-          "photo": ""
-        },
-        {
-          "name": "Prof. Dr. Abdullah Aydın",
-          "url": "https://www.milligazete.com.tr/abdullah-aydin",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/70279-avatar.jpg"
         },
         {
           "name": "Bizler eğer…",
@@ -5319,12 +5319,12 @@
           "photo": ""
         },
         {
-          "name": "Anayasa Mahkemesinin yeni başkanı Muhterem İnce oldu",
+          "name": "Asgari ücrete zam lafı bile yetti zamma “ekmek” çıktı!",
           "url": "",
           "photo": ""
         },
         {
-          "name": "TÜRK-İŞ asgari ücret toplantısına katılmayacak!",
+          "name": "Cumhurbaşkanı Erdoğan",
           "url": "",
           "photo": ""
         }
@@ -6346,8 +6346,39 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 0,
-      "writers": []
+      "count": 6,
+      "writers": [
+        {
+          "name": "Mete Hatay",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-20251125-mete-hatay-kelle-500x500.jpg"
+        },
+        {
+          "name": "Diken",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Mesude Demir",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/10/cropped-kelle-mesude-demir-75x75.jpg"
+        },
+        {
+          "name": "Cihan Tekin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Bişar Arslan",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Emre Zor",
+          "url": "",
+          "photo": ""
+        }
+      ]
     }
   ]
 }
