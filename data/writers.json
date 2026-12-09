@@ -1,23 +1,13 @@
 {
-  "fetchedAt": "2026-12-09T15:35:43.613866+00:00",
+  "fetchedAt": "2026-12-09T18:55:07.323970+00:00",
   "date": "2026-12-09",
-  "total": 1250,
+  "total": 1247,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
       "count": 212,
       "writers": [
-        {
-          "name": "Emir Topuk",
-          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
-          "photo": ""
-        },
-        {
-          "name": "Serenad Altan",
-          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
-          "photo": ""
-        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -1009,6 +999,16 @@
           "photo": ""
         },
         {
+          "name": "Dr. Erkan Aydın",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
+          "photo": ""
+        },
+        {
+          "name": "Dr. Gülden Dönmez",
+          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
+          "photo": ""
+        },
+        {
           "name": "Abdulkadir SELVİ",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5701682267b0a90bdc503454.jpg"
@@ -1175,9 +1175,9 @@
           "photo": ""
         },
         {
-          "name": "YAVUZ DONAT",
+          "name": "SALİH TUNA",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
+          "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
         },
         {
           "name": "DİLEK GÜNGÖR",
@@ -1185,9 +1185,9 @@
           "photo": "https://iasbh.tmgrup.com.tr/a36193/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364527536.png"
         },
         {
-          "name": "SALİH TUNA",
+          "name": "YAVUZ DONAT",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
+          "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
         },
         {
           "name": "HİLAL KAPLAN",
@@ -5071,7 +5071,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 53,
+      "count": 50,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5314,27 +5314,12 @@
           "photo": ""
         },
         {
+          "name": "Kiralara 3 sene zam yapılamayacak: Aranan tek şart açıklandı",
+          "url": "",
+          "photo": ""
+        },
+        {
           "name": "Altında toparlanma dönemi: Yeni rakamlar açıklandı",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Milyonlarca izlenen kanal için yasak karar geldi!",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "MHP'de yeni fesih kararı! Cizre İlçe Teşkilatı feshedildi",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Kırmızı bültenle aranan İsmail Harek İstanbul'da yakalandı",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Asgari ücrete zam lafı bile yetti zamma “ekmek” çıktı!",
           "url": "",
           "photo": ""
         }
