@@ -1,13 +1,23 @@
 {
-  "fetchedAt": "2026-12-11T15:20:32.011489+00:00",
+  "fetchedAt": "2026-12-11T18:52:37.670824+00:00",
   "date": "2026-12-11",
-  "total": 1241,
+  "total": 1245,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
       "count": 211,
       "writers": [
+        {
+          "name": "Emir Topuk",
+          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
+          "photo": ""
+        },
+        {
+          "name": "Serenad Altan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
+          "photo": ""
+        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -999,16 +1009,6 @@
           "photo": ""
         },
         {
-          "name": "Dr. Erkan Aydın",
-          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
-          "photo": ""
-        },
-        {
-          "name": "Dr. Gülden Dönmez",
-          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
-          "photo": ""
-        },
-        {
           "name": "Abdulkadir SELVİ",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5701682267b0a90bdc503454.jpg"
@@ -1174,19 +1174,9 @@
           "photo": ""
         },
         {
-          "name": "YAVUZ DONAT",
+          "name": "MELİH ALTINOK",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
-        },
-        {
-          "name": "NİHAT HATİPOĞLU",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/e2efeb/1200/675/0/161/1024/737?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366836457.png"
-        },
-        {
-          "name": "HAŞMET BABAOĞLU",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
+          "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
         },
         {
           "name": "HİLAL KAPLAN",
@@ -1194,9 +1184,19 @@
           "photo": "https://iasbh.tmgrup.com.tr/3904b2/1200/675/0/49/1024/624?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364583069.png"
         },
         {
-          "name": "MELİH ALTINOK",
+          "name": "NİHAT HATİPOĞLU",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
+          "photo": "https://iasbh.tmgrup.com.tr/e2efeb/1200/675/0/161/1024/737?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366836457.png"
+        },
+        {
+          "name": "YAVUZ DONAT",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
+        },
+        {
+          "name": "HAŞMET BABAOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
         },
         {
           "name": "MAHMUT ÖVÜR",
@@ -1206,7 +1206,7 @@
         {
           "name": "PROF. DR. OSMAN MÜFTÜOĞLU",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/4f823b/1200/675/0/23/744/442?u=https://isbh.tmgrup.com.tr/sbh/2026/02/11/1770765350668.jpg"
+          "photo": "https://iasbh.tmgrup.com.tr/eec394/1200/675/0/34/1024/610?u=https://isbh.tmgrup.com.tr/sbh/2026/12/11/1796997419121.png"
         }
       ]
     },
@@ -2727,7 +2727,7 @@
     {
       "key": "karar",
       "name": "Karar",
-      "count": 155,
+      "count": 156,
       "writers": [
         {
           "name": "İbrahim Kiras",
@@ -3468,6 +3468,11 @@
           "name": "S. Alex Yang - Angela Huyue Zhang",
           "url": "https://www.karar.com/yazarlar/s-alex-yang-angela-huyue-zhang",
           "photo": "https://cdn.karar.com/author/568_s.jpg"
+        },
+        {
+          "name": "Ian Buruma",
+          "url": "https://www.karar.com/yazarlar/lan-buruma",
+          "photo": "https://cdn.karar.com/author/572_s.jpg"
         },
         {
           "name": "Oğuz Demir",
@@ -5075,7 +5080,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 49,
+      "count": 47,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5309,16 +5314,6 @@
         },
         {
           "name": "Ümraniye-Göztepe metrosu açılıyor! 3 ilçede ulaşım değişecek",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "En mutlu günlerinde katledildiler! Saadet düşmanı İsrail",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Ekonomide beklentiler kötüleşiyor: 2027, cepleri zorlayacak!",
           "url": "",
           "photo": ""
         }
@@ -6340,8 +6335,34 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 0,
-      "writers": []
+      "count": 5,
+      "writers": [
+        {
+          "name": "Zehra Çelenk",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-11-zehra-celenk-foto.jpeg"
+        },
+        {
+          "name": "Fazlı Gök",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Bişar Arslan",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Cihan Tekin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Emre Zor",
+          "url": "",
+          "photo": ""
+        }
+      ]
     }
   ]
 }
