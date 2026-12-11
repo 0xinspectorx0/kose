@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-11T05:17:59.104445+00:00",
-  "kurallarAlindi": "2026-12-11T05:10:54.589383+00:00",
+  "guncellendi": "2026-12-11T06:48:18.021501+00:00",
+  "kurallarAlindi": "2026-12-11T06:41:15.977276+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -44,7 +44,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 6
+      "yazi": 7
     },
     {
       "key": "cumhuriyet",
