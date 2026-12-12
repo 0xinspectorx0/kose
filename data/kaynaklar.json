@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-12T05:25:52.357716+00:00",
-  "kurallarAlindi": "2026-12-12T05:18:52.767254+00:00",
+  "guncellendi": "2026-12-12T06:56:52.725341+00:00",
+  "kurallarAlindi": "2026-12-12T06:49:27.188209+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -44,7 +44,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 4
+      "yazi": 5
     },
     {
       "key": "cumhuriyet",
@@ -225,7 +225,7 @@
       "tur": "akis",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 1,
+      "yazi": 2,
       "author": "Murat Yetkin"
     },
     {

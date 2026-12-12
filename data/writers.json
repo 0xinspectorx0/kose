@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-12T05:25:52.351195+00:00",
+  "fetchedAt": "2026-12-12T06:56:52.720641+00:00",
   "date": "2026-12-12",
-  "total": 1236,
+  "total": 1237,
   "papers": [
     {
       "key": "hurriyet",
@@ -1106,7 +1106,7 @@
     {
       "key": "sabah",
       "name": "Sabah",
-      "count": 14,
+      "count": 15,
       "writers": [
         {
           "name": "SABAH",
@@ -1164,19 +1164,24 @@
           "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
         },
         {
-          "name": "SALİH TUNA",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
-        },
-        {
           "name": "HAŞMET BABAOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
         },
         {
+          "name": "SALİH TUNA",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
+        },
+        {
           "name": "OKAN MÜDERRİSOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
+        },
+        {
+          "name": "PROF. DR. OSMAN MÜFTÜOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/eec394/1200/675/0/34/1024/610?u=https://isbh.tmgrup.com.tr/sbh/2026/12/11/1796997419121.png"
         }
       ]
     },
