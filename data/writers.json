@@ -1,13 +1,23 @@
 {
-  "fetchedAt": "2026-12-12T02:24:10.619498+00:00",
+  "fetchedAt": "2026-12-12T03:55:28.199532+00:00",
   "date": "2026-12-12",
-  "total": 1222,
+  "total": 1231,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
-      "count": 201,
+      "count": 203,
       "writers": [
+        {
+          "name": "Emir Topuk",
+          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
+          "photo": ""
+        },
+        {
+          "name": "Serenad Altan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
+          "photo": ""
+        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -999,19 +1009,19 @@
           "photo": ""
         },
         {
-          "name": "Dr. Erkan Aydın",
-          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
-          "photo": ""
-        },
-        {
-          "name": "Dr. Gülden Dönmez",
-          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
-          "photo": ""
-        },
-        {
-          "name": "Erdal Fernergiz",
+          "name": "Fatih ÇEKİRGE",
           "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5b9f69cd18c7730244347c25.jpg"
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/562608b967b0a92cf88a2fa3.jpg"
+        },
+        {
+          "name": "Nuran ÇAKMAKÇI",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6542467867b0a91628c60c7f.jpg"
+        },
+        {
+          "name": "Gökçe Aytulu",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/685255091f20a2984e66017c.jpg"
         }
       ]
     },
@@ -1119,19 +1129,14 @@
           "photo": ""
         },
         {
-          "name": "HİLAL KAPLAN",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/3904b2/1200/675/0/49/1024/624?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364583069.png"
-        },
-        {
-          "name": "MELİH ALTINOK",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
-        },
-        {
           "name": "HAŞMET BABAOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
+        },
+        {
+          "name": "NİHAT HATİPOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/e2efeb/1200/675/0/161/1024/737?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366836457.png"
         },
         {
           "name": "MAHMUT ÖVÜR",
@@ -1139,14 +1144,19 @@
           "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
         },
         {
+          "name": "MELİH ALTINOK",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
+        },
+        {
           "name": "YAVUZ DONAT",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
         },
         {
-          "name": "NİHAT HATİPOĞLU",
+          "name": "HİLAL KAPLAN",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/e2efeb/1200/675/0/161/1024/737?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366836457.png"
+          "photo": "https://iasbh.tmgrup.com.tr/3904b2/1200/675/0/49/1024/624?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364583069.png"
         },
         {
           "name": "PROF. DR. OSMAN MÜFTÜOĞLU",
@@ -3718,7 +3728,7 @@
     {
       "key": "yeniasir",
       "name": "Yeni Asır",
-      "count": 40,
+      "count": 41,
       "writers": [
         {
           "name": "BİLAL DOĞAN",
@@ -3918,6 +3928,11 @@
         {
           "name": "ZEKİ HOZER",
           "url": "https://www.yeniasir.com.tr/yazar-tum-yazilar/zeki-hozer",
+          "photo": "https://iaysr.tmgrup.com.tr/435464/170/170/0/0/500/499?u=https://iysr.tmgrup.com.tr/2020/01/04/1578146593504.png"
+        },
+        {
+          "name": "Michelin Yıldızları ve boza zamanı!",
+          "url": "",
           "photo": "https://iaysr.tmgrup.com.tr/435464/170/170/0/0/500/499?u=https://iysr.tmgrup.com.tr/2020/01/04/1578146593504.png"
         }
       ]
@@ -6245,8 +6260,39 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 0,
-      "writers": []
+      "count": 6,
+      "writers": [
+        {
+          "name": "Zehra Çelenk",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-11-zehra-celenk-foto.jpeg"
+        },
+        {
+          "name": "Mesude Demir",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/10/cropped-kelle-mesude-demir-75x75.jpg"
+        },
+        {
+          "name": "Fazlı Gök",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Bişar Arslan",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Cihan Tekin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Emre Zor",
+          "url": "",
+          "photo": ""
+        }
+      ]
     }
   ]
 }
