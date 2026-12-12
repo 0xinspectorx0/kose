@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-12T15:28:53.203547+00:00",
-  "kurallarAlindi": "2026-12-12T15:21:51.396551+00:00",
+  "guncellendi": "2026-12-12T19:00:21.807596+00:00",
+  "kurallarAlindi": "2026-12-12T18:52:57.638808+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -84,7 +84,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 1
+      "yazi": 4
     },
     {
       "key": "aksam",
@@ -172,7 +172,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 20
+      "yazi": 19
     },
     {
       "key": "altayli",
