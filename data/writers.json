@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-12T08:27:23.500549+00:00",
+  "fetchedAt": "2026-12-12T11:58:15.372246+00:00",
   "date": "2026-12-12",
-  "total": 1230,
+  "total": 1228,
   "papers": [
     {
       "key": "hurriyet",
@@ -1159,24 +1159,24 @@
           "photo": ""
         },
         {
-          "name": "OKAN MÜDERRİSOĞLU",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
-        },
-        {
           "name": "MELİH ALTINOK",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
         },
         {
-          "name": "SALİH TUNA",
+          "name": "OKAN MÜDERRİSOĞLU",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
+          "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
         },
         {
           "name": "HAŞMET BABAOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
+        },
+        {
+          "name": "SALİH TUNA",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
         },
         {
           "name": "PROF. DR. OSMAN MÜFTÜOĞLU",
@@ -1211,13 +1211,13 @@
           "photo": ""
         },
         {
-          "name": "Altan Öymen",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/altan-oymen",
+          "name": "Mine Esen",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/mine-esen",
           "photo": ""
         },
         {
-          "name": "Mine Esen",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/mine-esen",
+          "name": "Altan Öymen",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/altan-oymen",
           "photo": ""
         },
         {
@@ -1311,13 +1311,13 @@
           "photo": ""
         },
         {
-          "name": "Oktay Ekşi",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/oktay-eksi",
+          "name": "Miyase İlknur",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/miyase-ilknur",
           "photo": ""
         },
         {
-          "name": "Miyase İlknur",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/miyase-ilknur",
+          "name": "Oktay Ekşi",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/oktay-eksi",
           "photo": ""
         },
         {
@@ -1331,13 +1331,13 @@
           "photo": ""
         },
         {
-          "name": "Ahmet Saltık",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-saltik",
+          "name": "Örsan K. Öymen",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/orsan-k-oymen",
           "photo": ""
         },
         {
-          "name": "Örsan K. Öymen",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/orsan-k-oymen",
+          "name": "Ahmet Saltık",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-saltik",
           "photo": ""
         },
         {
@@ -1536,18 +1536,13 @@
           "photo": ""
         },
         {
-          "name": "Deniz Tansi",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/deniz-tansi",
+          "name": "Çiğdem Bayraktar Ör",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/cigdem-bayraktar-or",
           "photo": ""
         },
         {
           "name": "Uğur Mumcu",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/ugur-mumcu",
-          "photo": ""
-        },
-        {
-          "name": "Çiğdem Bayraktar Ör",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/cigdem-bayraktar-or",
           "photo": ""
         },
         {
@@ -1563,6 +1558,11 @@
         {
           "name": "Olaylar Ve Görüşler",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler",
+          "photo": ""
+        },
+        {
+          "name": "Deniz Tansi",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/deniz-tansi",
           "photo": ""
         },
         {
@@ -1611,11 +1611,6 @@
           "photo": ""
         },
         {
-          "name": "Orhan Can",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/orhan-can",
-          "photo": ""
-        },
-        {
           "name": "Ahmet Kurt",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-kurt",
           "photo": ""
@@ -1631,13 +1626,18 @@
           "photo": ""
         },
         {
-          "name": "Ebru Kılıçoğlu",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/ebru-kilicoglu",
+          "name": "Ceylan Adanalı",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/ceylan-adanali-kabadayioglu",
           "photo": ""
         },
         {
-          "name": "Ceylan Adanalı",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/ceylan-adanali-kabadayioglu",
+          "name": "Orhan Can",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/orhan-can",
+          "photo": ""
+        },
+        {
+          "name": "Ebru Kılıçoğlu",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/ebru-kilicoglu",
           "photo": ""
         },
         {
@@ -5020,7 +5020,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 48,
+      "count": 46,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5071,6 +5071,11 @@
           "name": "Resmi İlanlar",
           "url": "https://www.milligazete.com.tr/resmi-ilanlar",
           "photo": ""
+        },
+        {
+          "name": "Müstafi Tümamiral Prof. Dr. Cihat Yaycı",
+          "url": "https://www.milligazete.com.tr/cihat-yayci",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/75399-avatar.jpg"
         },
         {
           "name": "Şaban Turhal",
@@ -5163,16 +5168,6 @@
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/670-avatar.jpg"
         },
         {
-          "name": "Bu kadar da ikiyüzlülük fazla değil mi?",
-          "url": "https://www.milligazete.com.tr/bu-kadar-da-ikiyuzluluk-fazla-degil-mi",
-          "photo": ""
-        },
-        {
-          "name": "Adnan Öksüz",
-          "url": "https://www.milligazete.com.tr/adnan-oksuz",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/560-avatar.jpg"
-        },
-        {
           "name": "Nöbetçi Eczaneler",
           "url": "https://www.milligazete.com.tr/istanbul-nobetci-eczaneler",
           "photo": ""
@@ -5254,11 +5249,6 @@
         },
         {
           "name": "Video Galeri",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Prof. Dr. Yusuf Ziya Kavakçı’nın ardından…",
           "url": "",
           "photo": ""
         }
