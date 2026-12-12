@@ -1,13 +1,23 @@
 {
-  "fetchedAt": "2026-12-11T21:23:05.121106+00:00",
+  "fetchedAt": "2026-12-12T00:54:39.506971+00:00",
   "date": "2026-12-12",
-  "total": 1225,
+  "total": 1224,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
       "count": 201,
       "writers": [
+        {
+          "name": "Emir Topuk",
+          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
+          "photo": ""
+        },
+        {
+          "name": "Serenad Altan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
+          "photo": ""
+        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -999,16 +1009,6 @@
           "photo": ""
         },
         {
-          "name": "Dr. Erkan Aydın",
-          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
-          "photo": ""
-        },
-        {
-          "name": "Dr. Gülden Dönmez",
-          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
-          "photo": ""
-        },
-        {
           "name": "Erdal Fernergiz",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5b9f69cd18c7730244347c25.jpg"
@@ -1119,19 +1119,9 @@
           "photo": ""
         },
         {
-          "name": "MAHMUT ÖVÜR",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
-        },
-        {
           "name": "NİHAT HATİPOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/e2efeb/1200/675/0/161/1024/737?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366836457.png"
-        },
-        {
-          "name": "HAŞMET BABAOĞLU",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
         },
         {
           "name": "MELİH ALTINOK",
@@ -1139,14 +1129,24 @@
           "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
         },
         {
-          "name": "HİLAL KAPLAN",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/3904b2/1200/675/0/49/1024/624?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364583069.png"
-        },
-        {
           "name": "YAVUZ DONAT",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
+        },
+        {
+          "name": "MAHMUT ÖVÜR",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
+        },
+        {
+          "name": "HAŞMET BABAOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
+        },
+        {
+          "name": "HİLAL KAPLAN",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/3904b2/1200/675/0/49/1024/624?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364583069.png"
         },
         {
           "name": "PROF. DR. OSMAN MÜFTÜOĞLU",
@@ -2745,94 +2745,9 @@
           "photo": "https://cdn.karar.com/author/95_s.jpg"
         },
         {
-          "name": "Carl Bildt",
-          "url": "https://www.karar.com/yazarlar/carl-bildt",
-          "photo": "https://cdn.karar.com/author/362_s.jpg"
-        },
-        {
-          "name": "Sigmar Gabriel",
-          "url": "https://www.karar.com/yazarlar/sigmar-gabriel",
-          "photo": "https://cdn.karar.com/author/375_s.jpg"
-        },
-        {
           "name": "Mark Leonard",
           "url": "https://www.karar.com/yazarlar/mark-leonard",
           "photo": "https://cdn.karar.com/author/380_s.jpg"
-        },
-        {
-          "name": "Muhammad Al Jasser",
-          "url": "https://www.karar.com/yazarlar/muhammad-al-jasser",
-          "photo": "https://cdn.karar.com/author/527_s.jpg"
-        },
-        {
-          "name": "Anne O. Krueger",
-          "url": "https://www.karar.com/yazarlar/anne-o-krueger",
-          "photo": "https://cdn.karar.com/author/529_s.jpg"
-        },
-        {
-          "name": "Josep Borrell",
-          "url": "https://www.karar.com/yazarlar/josep-borrell",
-          "photo": "https://cdn.karar.com/author/530_s.jpg"
-        },
-        {
-          "name": "Joschka Fischer",
-          "url": "https://www.karar.com/yazarlar/joschka-fischer",
-          "photo": "https://cdn.karar.com/author/531_s.jpg"
-        },
-        {
-          "name": "Emmanuel Guerin",
-          "url": "https://www.karar.com/yazarlar/emmanuel-guerin",
-          "photo": "https://cdn.karar.com/author/534_s.jpg"
-        },
-        {
-          "name": "Ilona Sologoub",
-          "url": "https://www.karar.com/yazarlar/ilona-sologoub",
-          "photo": "https://cdn.karar.com/author/542_s.jpg"
-        },
-        {
-          "name": "Agnia Grigas",
-          "url": "https://www.karar.com/yazarlar/agnia-grigas",
-          "photo": "https://cdn.karar.com/author/556_s.jpg"
-        },
-        {
-          "name": "Jan-Werner Mueller",
-          "url": "https://www.karar.com/yazarlar/jan-werner-mueller1",
-          "photo": "https://cdn.karar.com/author/558_s.jpg"
-        },
-        {
-          "name": "Jonathan Levy",
-          "url": "https://www.karar.com/yazarlar/jonathan-levy1",
-          "photo": "https://cdn.karar.com/author/560_s.jpg"
-        },
-        {
-          "name": "John Palfrey",
-          "url": "https://www.karar.com/yazarlar/john-palfrey",
-          "photo": "https://cdn.karar.com/author/562_s.jpg"
-        },
-        {
-          "name": "Peter Thomson",
-          "url": "https://www.karar.com/yazarlar/peter-thomson",
-          "photo": "https://cdn.karar.com/author/563_s.jpg"
-        },
-        {
-          "name": "Andrew Kosenko",
-          "url": "https://www.karar.com/yazarlar/andrew-kosenko",
-          "photo": "https://cdn.karar.com/author/564_s.jpg"
-        },
-        {
-          "name": "Dambisa Moyo",
-          "url": "https://www.karar.com/yazarlar/dambisa-moyo",
-          "photo": "https://cdn.karar.com/author/565_s.jpg"
-        },
-        {
-          "name": "Yi Fuxian",
-          "url": "https://www.karar.com/yazarlar/yi-fuxian",
-          "photo": "https://cdn.karar.com/author/570_s.jpg"
-        },
-        {
-          "name": "Laura Tyson",
-          "url": "https://www.karar.com/yazarlar/laura-tyson",
-          "photo": "https://cdn.karar.com/author/571_s.jpg"
         },
         {
           "name": "Helmut Anheier",
@@ -2848,11 +2763,6 @@
           "name": "İbrahim Kahveci",
           "url": "https://www.karar.com/yazarlar/ibrahim-kahveci",
           "photo": "https://cdn.karar.com/author/20_s.jpg"
-        },
-        {
-          "name": "Anders Åslund",
-          "url": "https://www.karar.com/yazarlar/anders-aslund",
-          "photo": "https://cdn.karar.com/author/540_s.jpg"
         },
         {
           "name": "Hakan Temiztürk",
@@ -3085,11 +2995,6 @@
           "photo": "https://cdn.karar.com/author/484_s.jpg"
         },
         {
-          "name": "Marco Buti",
-          "url": "https://www.karar.com/yazarlar/marco-buti",
-          "photo": "https://cdn.karar.com/author/480_s.jpg"
-        },
-        {
           "name": "Reed Galen",
           "url": "https://www.karar.com/yazarlar/reed-galen",
           "photo": "https://cdn.karar.com/author/371_s.jpg"
@@ -3108,11 +3013,6 @@
           "name": "Nina L. Khrushcheva",
           "url": "https://www.karar.com/yazarlar/nina-l-khrushcheva",
           "photo": "https://cdn.karar.com/author/470_s.jpg"
-        },
-        {
-          "name": "Helen Clark",
-          "url": "https://www.karar.com/yazarlar/helen-clark",
-          "photo": "https://cdn.karar.com/author/499_s.jpg"
         },
         {
           "name": "Binaifer Nowrojee",
@@ -3250,6 +3150,16 @@
           "photo": "https://cdn.karar.com/author/469_s.jpg"
         },
         {
+          "name": "Carl Bildt",
+          "url": "https://www.karar.com/yazarlar/carl-bildt",
+          "photo": "https://cdn.karar.com/author/362_s.jpg"
+        },
+        {
+          "name": "Sigmar Gabriel",
+          "url": "https://www.karar.com/yazarlar/sigmar-gabriel",
+          "photo": "https://cdn.karar.com/author/375_s.jpg"
+        },
+        {
           "name": "László Bruszt",
           "url": "https://www.karar.com/yazarlar/laszlo-bruszt",
           "photo": "https://cdn.karar.com/author/504_s.jpg"
@@ -3265,6 +3175,11 @@
           "photo": "https://cdn.karar.com/author/369_s.jpg"
         },
         {
+          "name": "Marco Buti",
+          "url": "https://www.karar.com/yazarlar/marco-buti",
+          "photo": "https://cdn.karar.com/author/480_s.jpg"
+        },
+        {
           "name": "Fabrizio Tassinari",
           "url": "https://www.karar.com/yazarlar/fabrizio-tassinari",
           "photo": "https://cdn.karar.com/author/522_s.jpg"
@@ -3275,9 +3190,19 @@
           "photo": "https://cdn.karar.com/author/524_s.jpg"
         },
         {
+          "name": "Muhammad Al Jasser",
+          "url": "https://www.karar.com/yazarlar/muhammad-al-jasser",
+          "photo": "https://cdn.karar.com/author/527_s.jpg"
+        },
+        {
           "name": "Jamal Ibrahim Haidar",
           "url": "https://www.karar.com/yazarlar/jamal-ibrahim-haidar",
           "photo": "https://cdn.karar.com/author/525_s.jpg"
+        },
+        {
+          "name": "Anne O. Krueger",
+          "url": "https://www.karar.com/yazarlar/anne-o-krueger",
+          "photo": "https://cdn.karar.com/author/529_s.jpg"
         },
         {
           "name": "Don Aviv",
@@ -3285,9 +3210,84 @@
           "photo": "https://cdn.karar.com/author/521_s.jpg"
         },
         {
+          "name": "Josep Borrell",
+          "url": "https://www.karar.com/yazarlar/josep-borrell",
+          "photo": "https://cdn.karar.com/author/530_s.jpg"
+        },
+        {
+          "name": "Joschka Fischer",
+          "url": "https://www.karar.com/yazarlar/joschka-fischer",
+          "photo": "https://cdn.karar.com/author/531_s.jpg"
+        },
+        {
+          "name": "Emmanuel Guerin",
+          "url": "https://www.karar.com/yazarlar/emmanuel-guerin",
+          "photo": "https://cdn.karar.com/author/534_s.jpg"
+        },
+        {
+          "name": "Ilona Sologoub",
+          "url": "https://www.karar.com/yazarlar/ilona-sologoub",
+          "photo": "https://cdn.karar.com/author/542_s.jpg"
+        },
+        {
+          "name": "Agnia Grigas",
+          "url": "https://www.karar.com/yazarlar/agnia-grigas",
+          "photo": "https://cdn.karar.com/author/556_s.jpg"
+        },
+        {
+          "name": "Jan-Werner Mueller",
+          "url": "https://www.karar.com/yazarlar/jan-werner-mueller1",
+          "photo": "https://cdn.karar.com/author/558_s.jpg"
+        },
+        {
+          "name": "Jonathan Levy",
+          "url": "https://www.karar.com/yazarlar/jonathan-levy1",
+          "photo": "https://cdn.karar.com/author/560_s.jpg"
+        },
+        {
+          "name": "John Palfrey",
+          "url": "https://www.karar.com/yazarlar/john-palfrey",
+          "photo": "https://cdn.karar.com/author/562_s.jpg"
+        },
+        {
+          "name": "Peter Thomson",
+          "url": "https://www.karar.com/yazarlar/peter-thomson",
+          "photo": "https://cdn.karar.com/author/563_s.jpg"
+        },
+        {
+          "name": "Andrew Kosenko",
+          "url": "https://www.karar.com/yazarlar/andrew-kosenko",
+          "photo": "https://cdn.karar.com/author/564_s.jpg"
+        },
+        {
+          "name": "Dambisa Moyo",
+          "url": "https://www.karar.com/yazarlar/dambisa-moyo",
+          "photo": "https://cdn.karar.com/author/565_s.jpg"
+        },
+        {
+          "name": "Yi Fuxian",
+          "url": "https://www.karar.com/yazarlar/yi-fuxian",
+          "photo": "https://cdn.karar.com/author/570_s.jpg"
+        },
+        {
           "name": "Esra Cömert",
           "url": "https://www.karar.com/yazarlar/esra-comert",
           "photo": "https://cdn.karar.com/author/559_s.jpg"
+        },
+        {
+          "name": "Laura Tyson",
+          "url": "https://www.karar.com/yazarlar/laura-tyson",
+          "photo": "https://cdn.karar.com/author/571_s.jpg"
+        },
+        {
+          "name": "Helen Clark",
+          "url": "https://www.karar.com/yazarlar/helen-clark",
+          "photo": "https://cdn.karar.com/author/499_s.jpg"
+        },
+        {
+          "name": "Anders Åslund",
+          "url": "https://www.karar.com/yazarlar/anders-aslund",
+          "photo": "https://cdn.karar.com/author/540_s.jpg"
         },
         {
           "name": "İlker Yıldız",
@@ -3713,7 +3713,7 @@
     {
       "key": "yeniasir",
       "name": "Yeni Asır",
-      "count": 41,
+      "count": 40,
       "writers": [
         {
           "name": "BİLAL DOĞAN",
@@ -3914,11 +3914,6 @@
           "name": "ZEKİ HOZER",
           "url": "https://www.yeniasir.com.tr/yazar-tum-yazilar/zeki-hozer",
           "photo": "https://iaysr.tmgrup.com.tr/435464/170/170/0/0/500/499?u=https://iysr.tmgrup.com.tr/2020/01/04/1578146593504.png"
-        },
-        {
-          "name": "SON MEVLEVİLERDEN SÜLEYMAN HAYATİ DEDE",
-          "url": "",
-          "photo": "https://iaysr.tmgrup.com.tr/6039d8/170/170/0/0/170/170?u=https://iysr.tmgrup.com.tr/2018/02/06/1517926253052.png"
         }
       ]
     },
@@ -4598,9 +4593,19 @@
           "photo": ""
         },
         {
+          "name": "Fadime ÖZKAN",
+          "url": "",
+          "photo": "https://www.star.com.tr/_imgs/yazarlar2/37.png?v=1907.99"
+        },
+        {
           "name": "Selahaddin E. ÇAKIRGİL",
           "url": "",
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/162.png?v=1907.99"
+        },
+        {
+          "name": "Halime KÖKCE",
+          "url": "",
+          "photo": "https://www.star.com.tr/_imgs/yazarlar2/108.png?v=1907.99"
         },
         {
           "name": "Yakup KÖSE",
@@ -4613,6 +4618,11 @@
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/185.png?v=1907.99"
         },
         {
+          "name": "M. Yalçın YILMAZ",
+          "url": "",
+          "photo": "https://www.star.com.tr/_imgs/yazarlar2/186.png?v=1907.99"
+        },
+        {
           "name": "Esra ELÖNÜ",
           "url": "",
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/184.png?v=1907.99"
@@ -4623,26 +4633,6 @@
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/38.png?v=1907.99"
         },
         {
-          "name": "Filiz Katman",
-          "url": "",
-          "photo": "https://www.star.com.tr/_imgs/yazarlar2/194.png?v=1907.99"
-        },
-        {
-          "name": "Fadime ÖZKAN",
-          "url": "",
-          "photo": "https://www.star.com.tr/_imgs/yazarlar2/37.png?v=1907.99"
-        },
-        {
-          "name": "Halime KÖKCE",
-          "url": "",
-          "photo": "https://www.star.com.tr/_imgs/yazarlar2/108.png?v=1907.99"
-        },
-        {
-          "name": "M. Yalçın YILMAZ",
-          "url": "",
-          "photo": "https://www.star.com.tr/_imgs/yazarlar2/186.png?v=1907.99"
-        },
-        {
           "name": "Hasan Hüseyin ÖZ",
           "url": "",
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/190.png?v=1907.99"
@@ -4651,6 +4641,11 @@
           "name": "İbrahim Güneş",
           "url": "",
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/192.png?v=1907.99"
+        },
+        {
+          "name": "Filiz Katman",
+          "url": "",
+          "photo": "https://www.star.com.tr/_imgs/yazarlar2/194.png?v=1907.99"
         },
         {
           "name": "Faik Tanrıkulu",
