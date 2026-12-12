@@ -1,23 +1,13 @@
 {
-  "fetchedAt": "2026-12-12T06:56:52.720641+00:00",
+  "fetchedAt": "2026-12-12T08:27:23.500549+00:00",
   "date": "2026-12-12",
-  "total": 1237,
+  "total": 1230,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
       "count": 211,
       "writers": [
-        {
-          "name": "Emir Topuk",
-          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
-          "photo": ""
-        },
-        {
-          "name": "Serenad Altan",
-          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
-          "photo": ""
-        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -1009,6 +999,16 @@
           "photo": ""
         },
         {
+          "name": "Dr. Erkan Aydın",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
+          "photo": ""
+        },
+        {
+          "name": "Dr. Gülden Dönmez",
+          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
+          "photo": ""
+        },
+        {
           "name": "Fatih ÇEKİRGE",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/562608b967b0a92cf88a2fa3.jpg"
@@ -1159,14 +1159,14 @@
           "photo": ""
         },
         {
+          "name": "OKAN MÜDERRİSOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
+        },
+        {
           "name": "MELİH ALTINOK",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
-        },
-        {
-          "name": "HAŞMET BABAOĞLU",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
         },
         {
           "name": "SALİH TUNA",
@@ -1174,9 +1174,9 @@
           "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
         },
         {
-          "name": "OKAN MÜDERRİSOĞLU",
+          "name": "HAŞMET BABAOĞLU",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
+          "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
         },
         {
           "name": "PROF. DR. OSMAN MÜFTÜOĞLU",
@@ -1211,13 +1211,13 @@
           "photo": ""
         },
         {
-          "name": "Mine Esen",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/mine-esen",
+          "name": "Altan Öymen",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/altan-oymen",
           "photo": ""
         },
         {
-          "name": "Altan Öymen",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/altan-oymen",
+          "name": "Mine Esen",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/mine-esen",
           "photo": ""
         },
         {
@@ -1311,13 +1311,13 @@
           "photo": ""
         },
         {
-          "name": "Miyase İlknur",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/miyase-ilknur",
+          "name": "Oktay Ekşi",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/oktay-eksi",
           "photo": ""
         },
         {
-          "name": "Oktay Ekşi",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/oktay-eksi",
+          "name": "Miyase İlknur",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/miyase-ilknur",
           "photo": ""
         },
         {
@@ -1331,13 +1331,13 @@
           "photo": ""
         },
         {
-          "name": "Örsan K. Öymen",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/orsan-k-oymen",
+          "name": "Ahmet Saltık",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-saltik",
           "photo": ""
         },
         {
-          "name": "Ahmet Saltık",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-saltik",
+          "name": "Örsan K. Öymen",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/orsan-k-oymen",
           "photo": ""
         },
         {
@@ -1536,13 +1536,18 @@
           "photo": ""
         },
         {
-          "name": "Çiğdem Bayraktar Ör",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/cigdem-bayraktar-or",
+          "name": "Deniz Tansi",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/deniz-tansi",
           "photo": ""
         },
         {
           "name": "Uğur Mumcu",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/ugur-mumcu",
+          "photo": ""
+        },
+        {
+          "name": "Çiğdem Bayraktar Ör",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/cigdem-bayraktar-or",
           "photo": ""
         },
         {
@@ -1558,11 +1563,6 @@
         {
           "name": "Olaylar Ve Görüşler",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler",
-          "photo": ""
-        },
-        {
-          "name": "Deniz Tansi",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/deniz-tansi",
           "photo": ""
         },
         {
@@ -1611,6 +1611,11 @@
           "photo": ""
         },
         {
+          "name": "Orhan Can",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/orhan-can",
+          "photo": ""
+        },
+        {
           "name": "Ahmet Kurt",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-kurt",
           "photo": ""
@@ -1626,18 +1631,13 @@
           "photo": ""
         },
         {
-          "name": "Ceylan Adanalı",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/ceylan-adanali-kabadayioglu",
-          "photo": ""
-        },
-        {
-          "name": "Orhan Can",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/orhan-can",
-          "photo": ""
-        },
-        {
           "name": "Ebru Kılıçoğlu",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/ebru-kilicoglu",
+          "photo": ""
+        },
+        {
+          "name": "Ceylan Adanalı",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/ceylan-adanali-kabadayioglu",
           "photo": ""
         },
         {
@@ -3503,7 +3503,7 @@
       "count": 1,
       "writers": [
         {
-          "name": "YAZARLAR",
+          "name": "Yazar Arşivi",
           "url": "https://www.haberturk.com/htyazarlar/arsiv",
           "photo": ""
         }
@@ -5020,7 +5020,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 50,
+      "count": 48,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5254,16 +5254,6 @@
         },
         {
           "name": "Video Galeri",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Hepinizin çok şaşıracağı bir sağlık gelişmesi! ''Aaa",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Koltuk değişti",
           "url": "",
           "photo": ""
         },
@@ -6290,37 +6280,12 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 6,
+      "count": 1,
       "writers": [
         {
           "name": "Zehra Çelenk",
           "url": "",
           "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-11-zehra-celenk-foto.jpeg"
-        },
-        {
-          "name": "Mesude Demir",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/10/cropped-kelle-mesude-demir-75x75.jpg"
-        },
-        {
-          "name": "Fazlı Gök",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Bişar Arslan",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Cihan Tekin",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Emre Zor",
-          "url": "",
-          "photo": ""
         }
       ]
     }
