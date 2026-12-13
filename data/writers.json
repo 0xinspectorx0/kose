@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-13T05:33:30.941328+00:00",
+  "fetchedAt": "2026-12-13T07:03:49.507698+00:00",
   "date": "2026-12-13",
-  "total": 1253,
+  "total": 1252,
   "papers": [
     {
       "key": "hurriyet",
@@ -4055,7 +4055,7 @@
     {
       "key": "star",
       "name": "Star",
-      "count": 146,
+      "count": 145,
       "writers": [
         {
           "name": "Abdelbari ATWAN",
@@ -4761,11 +4761,6 @@
           "name": "Hüseyin GÜLERCE",
           "url": "",
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/163.png?v=1907.99"
-        },
-        {
-          "name": "Selahaddin E. ÇAKIRGİL",
-          "url": "",
-          "photo": "https://www.star.com.tr/_imgs/yazarlar2/162.png?v=1907.99"
         },
         {
           "name": "Coşkun BAŞBUĞ",
@@ -6393,12 +6388,12 @@
           "photo": ""
         },
         {
-          "name": "Cihan Tekin",
+          "name": "Emre Zor",
           "url": "",
           "photo": ""
         },
         {
-          "name": "Emre Zor",
+          "name": "Cihan Tekin",
           "url": "",
           "photo": ""
         }
