@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-13T08:34:33.126386+00:00",
+  "fetchedAt": "2026-12-13T12:05:39.064990+00:00",
   "date": "2026-12-13",
-  "total": 1253,
+  "total": 1251,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
-      "count": 206,
+      "count": 207,
       "writers": [
         {
           "name": "Emir Topuk",
@@ -1037,6 +1037,11 @@
           "name": "Yunus Paksoy",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6761a8c54c39255d0d8316c5.jpg"
+        },
+        {
+          "name": "Erdal Fernergiz",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5b9f69cd18c7730244347c25.jpg"
         }
       ]
     },
@@ -1214,14 +1219,14 @@
           "photo": "https://iasbh.tmgrup.com.tr/24194d/1200/675/0/65/1024/641?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365765075.png"
         },
         {
-          "name": "MAHMUT ÖVÜR",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
-        },
-        {
           "name": "HAŞMET BABAOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
+        },
+        {
+          "name": "MAHMUT ÖVÜR",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
         },
         {
           "name": "BERCAN TUTAR",
@@ -1256,13 +1261,13 @@
           "photo": ""
         },
         {
-          "name": "Altan Öymen",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/altan-oymen",
+          "name": "Mine Esen",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/mine-esen",
           "photo": ""
         },
         {
-          "name": "Mine Esen",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/mine-esen",
+          "name": "Altan Öymen",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/altan-oymen",
           "photo": ""
         },
         {
@@ -1356,13 +1361,13 @@
           "photo": ""
         },
         {
-          "name": "Oktay Ekşi",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/oktay-eksi",
+          "name": "Miyase İlknur",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/miyase-ilknur",
           "photo": ""
         },
         {
-          "name": "Miyase İlknur",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/miyase-ilknur",
+          "name": "Oktay Ekşi",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/oktay-eksi",
           "photo": ""
         },
         {
@@ -1376,13 +1381,13 @@
           "photo": ""
         },
         {
-          "name": "Ahmet Saltık",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-saltik",
+          "name": "Örsan K. Öymen",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/orsan-k-oymen",
           "photo": ""
         },
         {
-          "name": "Örsan K. Öymen",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/orsan-k-oymen",
+          "name": "Ahmet Saltık",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-saltik",
           "photo": ""
         },
         {
@@ -1581,18 +1586,13 @@
           "photo": ""
         },
         {
-          "name": "Deniz Tansi",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/deniz-tansi",
+          "name": "Çiğdem Bayraktar Ör",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/cigdem-bayraktar-or",
           "photo": ""
         },
         {
           "name": "Uğur Mumcu",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/ugur-mumcu",
-          "photo": ""
-        },
-        {
-          "name": "Çiğdem Bayraktar Ör",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/cigdem-bayraktar-or",
           "photo": ""
         },
         {
@@ -1608,6 +1608,11 @@
         {
           "name": "Olaylar Ve Görüşler",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler",
+          "photo": ""
+        },
+        {
+          "name": "Deniz Tansi",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/deniz-tansi",
           "photo": ""
         },
         {
@@ -1656,11 +1661,6 @@
           "photo": ""
         },
         {
-          "name": "Orhan Can",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/orhan-can",
-          "photo": ""
-        },
-        {
           "name": "Ahmet Kurt",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-kurt",
           "photo": ""
@@ -1676,13 +1676,18 @@
           "photo": ""
         },
         {
-          "name": "Ebru Kılıçoğlu",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/ebru-kilicoglu",
+          "name": "Ceylan Adanalı",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/ceylan-adanali-kabadayioglu",
           "photo": ""
         },
         {
-          "name": "Ceylan Adanalı",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/ceylan-adanali-kabadayioglu",
+          "name": "Orhan Can",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/orhan-can",
+          "photo": ""
+        },
+        {
+          "name": "Ebru Kılıçoğlu",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/ebru-kilicoglu",
           "photo": ""
         },
         {
@@ -3553,7 +3558,7 @@
       "count": 1,
       "writers": [
         {
-          "name": "Yazar Arşivi",
+          "name": "YAZARLAR",
           "url": "https://www.haberturk.com/htyazarlar/arsiv",
           "photo": ""
         }
@@ -5110,7 +5115,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 47,
+      "count": 48,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5329,6 +5334,11 @@
         },
         {
           "name": "Video Galeri",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Rize'de kereste fabrikasında patlama! Can kaybı var",
           "url": "",
           "photo": ""
         },
@@ -6365,42 +6375,22 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 7,
+      "count": 3,
       "writers": [
+        {
+          "name": "C. Hakkı Zariç",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-WhatsApp-Image-2025-11-12-at-14.55.58-500x500.jpg"
+        },
+        {
+          "name": "Sevgi Uçan Çubukçu",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2026/11/cropped-20261105-sevgi-kelle.jpeg"
+        },
         {
           "name": "Zehra Çelenk",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-11-zehra-celenk-foto.jpeg"
-        },
-        {
-          "name": "Mesude Demir",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Arda Ekşigil",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/03/cropped-2025-03-28-arda-eksigil-kelle-75x75.jpg"
-        },
-        {
-          "name": "Bişar Arslan",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Fazlı Gök",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Emre Zor",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Cihan Tekin",
-          "url": "",
-          "photo": ""
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-11-zehra-celenk-foto-96x96.jpeg"
         }
       ]
     }
