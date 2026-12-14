@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-14T05:09:36.192037+00:00",
+  "fetchedAt": "2026-12-14T06:40:19.637411+00:00",
   "date": "2026-12-14",
-  "total": 1253,
+  "total": 1257,
   "papers": [
     {
       "key": "hurriyet",
@@ -1073,8 +1073,23 @@
     {
       "key": "sozcu",
       "name": "Sözcü",
-      "count": 1,
+      "count": 4,
       "writers": [
+        {
+          "name": "İpek Özbey",
+          "url": "",
+          "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2025/10/agsrbhnnmjtrewqrfgdegfvdbgpng-Bd9CyYA1Z0eKPL5YM9rDdw.png"
+        },
+        {
+          "name": "Sercan C. Güler",
+          "url": "",
+          "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/4/whatsappimage20260420at092526removebgpreviewpng-pkfAAPP-4k27es32T5Aylg.png"
+        },
+        {
+          "name": "Ozan Kılıç",
+          "url": "",
+          "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/3/whatsappimage20260331at110227removebgpreviewpng-T0vwG5pdtkOtly6i81CmFg.png"
+        },
         {
           "name": "Oğulcan Çoksayar",
           "url": "",
@@ -1190,6 +1205,11 @@
           "photo": ""
         },
         {
+          "name": "YAVUZ DONAT",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
+        },
+        {
           "name": "MELİH ALTINOK",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
@@ -1198,11 +1218,6 @@
           "name": "HAŞMET BABAOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
-        },
-        {
-          "name": "YAVUZ DONAT",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
         },
         {
           "name": "ÖZLEM DOĞANER",
@@ -4041,7 +4056,7 @@
     {
       "key": "star",
       "name": "Star",
-      "count": 145,
+      "count": 146,
       "writers": [
         {
           "name": "Abdelbari ATWAN",
@@ -4714,9 +4729,19 @@
           "photo": ""
         },
         {
+          "name": "Selahaddin E. ÇAKIRGİL",
+          "url": "",
+          "photo": "https://www.star.com.tr/_imgs/yazarlar2/162.png?v=1907.99"
+        },
+        {
           "name": "Halime KÖKCE",
           "url": "",
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/108.png?v=1907.99"
+        },
+        {
+          "name": "Yakup KÖSE",
+          "url": "",
+          "photo": "https://www.star.com.tr/_imgs/yazarlar2/161.png?v=1907.99"
         },
         {
           "name": "M. Yalçın YILMAZ",
@@ -4737,11 +4762,6 @@
           "name": "Sibel ERASLAN",
           "url": "",
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/23.png?v=1907.99"
-        },
-        {
-          "name": "Selahaddin E. ÇAKIRGİL",
-          "url": "",
-          "photo": "https://www.star.com.tr/_imgs/yazarlar2/162.png?v=1907.99"
         },
         {
           "name": "Resul TOSUN",
@@ -6371,7 +6391,7 @@
         {
           "name": "Sevgi Uçan Çubukçu",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2026/11/cropped-20261105-sevgi-kelle-96x96.jpeg"
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2026/11/cropped-20261105-sevgi-kelle.jpeg"
         },
         {
           "name": "Mesude Demir",
