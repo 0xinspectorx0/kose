@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-14T06:40:19.637411+00:00",
+  "fetchedAt": "2026-12-14T08:11:11.306465+00:00",
   "date": "2026-12-14",
-  "total": 1257,
+  "total": 1258,
   "papers": [
     {
       "key": "hurriyet",
@@ -1205,14 +1205,14 @@
           "photo": ""
         },
         {
-          "name": "YAVUZ DONAT",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
-        },
-        {
           "name": "MELİH ALTINOK",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
+        },
+        {
+          "name": "YAVUZ DONAT",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
         },
         {
           "name": "HAŞMET BABAOĞLU",
@@ -2734,7 +2734,7 @@
           "photo": ""
         },
         {
-          "name": "Yusuf Dinç",
+          "name": "Ömer Çelikbaşlı",
           "url": "",
           "photo": ""
         }
@@ -5111,7 +5111,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 48,
+      "count": 49,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5162,6 +5162,11 @@
           "name": "Resmi İlanlar",
           "url": "https://www.milligazete.com.tr/resmi-ilanlar",
           "photo": ""
+        },
+        {
+          "name": "Doç. Dr. Hacı Murat Kumbasar",
+          "url": "https://www.milligazete.com.tr/haci-murat-kumbasar",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/uploads/2026/06/doc-dr-haci-murat-kumbasar.png"
         },
         {
           "name": "Yorulduk!",
@@ -5264,11 +5269,6 @@
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/585-avatar.jpg"
         },
         {
-          "name": "Adnan Öksüz",
-          "url": "https://www.milligazete.com.tr/adnan-oksuz",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/560-avatar.jpg"
-        },
-        {
           "name": "Nöbetçi Eczaneler",
           "url": "https://www.milligazete.com.tr/istanbul-nobetci-eczaneler",
           "photo": ""
@@ -5350,6 +5350,11 @@
         },
         {
           "name": "Video Galeri",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "KÂİDE: 27 Zarar-ı Eşed,Zarar-ı Ehaf ile izâle olunur",
           "url": "",
           "photo": ""
         }
@@ -6391,7 +6396,7 @@
         {
           "name": "Sevgi Uçan Çubukçu",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2026/11/cropped-20261105-sevgi-kelle.jpeg"
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2026/11/cropped-20261105-sevgi-kelle-96x96.jpeg"
         },
         {
           "name": "Mesude Demir",
@@ -6401,7 +6406,12 @@
         {
           "name": "Arda Ekşigil",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/03/cropped-2025-03-28-arda-eksigil-kelle-75x75.jpg"
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/03/cropped-2025-03-28-arda-eksigil-kelle-96x96.jpg"
+        },
+        {
+          "name": "Cihan Tekin",
+          "url": "",
+          "photo": ""
         },
         {
           "name": "Bişar Arslan",
@@ -6410,11 +6420,6 @@
         },
         {
           "name": "Fazlı Gök",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Cihan Tekin",
           "url": "",
           "photo": ""
         },
