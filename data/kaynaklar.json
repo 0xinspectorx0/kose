@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-14T21:45:24.348132+00:00",
-  "kurallarAlindi": "2026-12-14T21:38:27.613668+00:00",
+  "guncellendi": "2026-12-15T01:17:01.126417+00:00",
+  "kurallarAlindi": "2026-12-15T01:09:56.650164+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -84,7 +84,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 10
+      "yazi": 9
     },
     {
       "key": "aksam",
