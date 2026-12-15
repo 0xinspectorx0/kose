@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-15T01:17:01.119254+00:00",
+  "fetchedAt": "2026-12-15T02:46:56.652496+00:00",
   "date": "2026-12-15",
-  "total": 1241,
+  "total": 1232,
   "papers": [
     {
       "key": "hurriyet",
@@ -5079,6 +5079,51 @@
           "photo": ""
         },
         {
+          "name": "Toplumsal batış!",
+          "url": "https://www.milligazete.com.tr/toplumsal-batis",
+          "photo": ""
+        },
+        {
+          "name": "Burak Kıllıoğlu",
+          "url": "https://www.milligazete.com.tr/burak-killioglu",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/574-avatar.jpg"
+        },
+        {
+          "name": "Mehmet Biten",
+          "url": "https://www.milligazete.com.tr/mehmet-biten",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/628-avatar.jpg"
+        },
+        {
+          "name": "İktidarın yeni sorunu!",
+          "url": "https://www.milligazete.com.tr/iktidarin-yeni-sorunu",
+          "photo": ""
+        },
+        {
+          "name": "Zeki Ceyhan",
+          "url": "https://www.milligazete.com.tr/zeki-ceyhan",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/682-avatar.jpg"
+        },
+        {
+          "name": "Saadet yılı, iktidar yılı",
+          "url": "https://www.milligazete.com.tr/saadet-yili-iktidar-yili",
+          "photo": ""
+        },
+        {
+          "name": "Şakir Tarım",
+          "url": "https://www.milligazete.com.tr/sakir-tarim",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/667-avatar.jpg"
+        },
+        {
+          "name": "Asrın nedameti",
+          "url": "https://www.milligazete.com.tr/asrin-nedameti",
+          "photo": ""
+        },
+        {
+          "name": "İshak Koç",
+          "url": "https://www.milligazete.com.tr/ishak-koc",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/615-avatar.jpg"
+        },
+        {
           "name": "Mustafa Uzun",
           "url": "https://www.milligazete.com.tr/mustafa-uzun",
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/56386-avatar.jpg"
@@ -5132,51 +5177,6 @@
           "name": "Bülent Acun",
           "url": "https://www.milligazete.com.tr/bulent-acun",
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/uploads/2026/10/acun-bulent.png"
-        },
-        {
-          "name": "Erbakan Hoca’nın söylediği ne çıkmadı?",
-          "url": "https://www.milligazete.com.tr/erbakan-hocanin-soyledigi-ne-cikmadi",
-          "photo": ""
-        },
-        {
-          "name": "İbrahim Halil Yetim",
-          "url": "https://www.milligazete.com.tr/ibrahim-halil-yetim",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/19420-avatar.jpg"
-        },
-        {
-          "name": "Reşat Nuri Erol",
-          "url": "https://www.milligazete.com.tr/resat-nuri-erol",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/664-avatar.jpg"
-        },
-        {
-          "name": "Nitelikli dolandırıcılar ne olacak!",
-          "url": "https://www.milligazete.com.tr/nitelikli-dolandiricilar-ne-olacak",
-          "photo": ""
-        },
-        {
-          "name": "Zeki Ceyhan",
-          "url": "https://www.milligazete.com.tr/zeki-ceyhan",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/682-avatar.jpg"
-        },
-        {
-          "name": "Şeytan neden lanetlendi?",
-          "url": "https://www.milligazete.com.tr/seytan-neden-lanetlendi",
-          "photo": ""
-        },
-        {
-          "name": "Siyami Akyel",
-          "url": "https://www.milligazete.com.tr/siyami-akyel",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/670-avatar.jpg"
-        },
-        {
-          "name": "Siyasette ahlakı hakim kılmak",
-          "url": "https://www.milligazete.com.tr/siyasette-ahlaki-hakim-kilmak",
-          "photo": ""
-        },
-        {
-          "name": "Doç. Dr. Bekir Gündoğmuş",
-          "url": "https://www.milligazete.com.tr/bekir-gundogmus",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/8297-avatar.jpg"
         },
         {
           "name": "Nöbetçi Eczaneler",
@@ -5274,7 +5274,7 @@
           "photo": ""
         },
         {
-          "name": "KÂİDE: 27 Zarar-ı Eşed,Zarar-ı Ehaf ile izâle olunur",
+          "name": "Siyasetin, sermayenin ve insanın yeni tabiyeti",
           "url": "",
           "photo": ""
         }
@@ -6296,54 +6296,8 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 9,
-      "writers": [
-        {
-          "name": "Psk. Dr. Feyza Bayraktar",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-12-feyza-bayraktar-foto.png"
-        },
-        {
-          "name": "Ayhan Tinin",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-20251114-ayhan-tinin-kelle-500x500.jpeg"
-        },
-        {
-          "name": "Sevgi Uçan Çubukçu",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2026/11/cropped-20261105-sevgi-kelle.jpeg"
-        },
-        {
-          "name": "C. Hakkı Zariç",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-WhatsApp-Image-2025-11-12-at-14.55.58-500x500.jpg"
-        },
-        {
-          "name": "Mesude Demir",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/10/cropped-kelle-mesude-demir-75x75.jpg"
-        },
-        {
-          "name": "Fazlı Gök",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Bişar Arslan",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Cihan Tekin",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Emre Zor",
-          "url": "",
-          "photo": ""
-        }
-      ]
+      "count": 0,
+      "writers": []
     }
   ]
 }
