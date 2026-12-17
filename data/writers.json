@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-17T08:35:30.214074+00:00",
+  "fetchedAt": "2026-12-17T12:06:53.184753+00:00",
   "date": "2026-12-17",
-  "total": 1249,
+  "total": 1243,
   "papers": [
     {
       "key": "hurriyet",
@@ -1169,24 +1169,24 @@
           "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
         },
         {
-          "name": "HAŞMET BABAOĞLU",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
-        },
-        {
-          "name": "SALİH TUNA",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
-        },
-        {
           "name": "YAVUZ DONAT",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
         },
         {
+          "name": "HAŞMET BABAOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
+        },
+        {
           "name": "OKAN MÜDERRİSOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
+        },
+        {
+          "name": "SALİH TUNA",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
         }
       ]
     },
@@ -1665,7 +1665,7 @@
     {
       "key": "yenisafak",
       "name": "Yeni Şafak",
-      "count": 210,
+      "count": 211,
       "writers": [
         {
           "name": "Bugün Yazanlar",
@@ -2683,6 +2683,11 @@
           "photo": ""
         },
         {
+          "name": "Selçuk Türkyılmaz",
+          "url": "",
+          "photo": ""
+        },
+        {
           "name": "Nur Özkan Erbay",
           "url": "",
           "photo": ""
@@ -3523,7 +3528,7 @@
       "count": 1,
       "writers": [
         {
-          "name": "YAZARLAR",
+          "name": "Yazar Arşivi",
           "url": "https://www.haberturk.com/htyazarlar/arsiv",
           "photo": ""
         }
@@ -5085,7 +5090,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 49,
+      "count": 48,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5151,11 +5156,6 @@
           "name": "Reşat Nuri Erol",
           "url": "https://www.milligazete.com.tr/resat-nuri-erol",
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/664-avatar.jpg"
-        },
-        {
-          "name": "İbrahim Halil Yetim",
-          "url": "https://www.milligazete.com.tr/ibrahim-halil-yetim",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/19420-avatar.jpg"
         },
         {
           "name": "Ağabey diyor ki; arif isen bir gül yeter",
@@ -5226,6 +5226,16 @@
           "name": "İsmail Kıllıoğlu",
           "url": "https://www.milligazete.com.tr/ismail-killioglu",
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/619-avatar.jpg"
+        },
+        {
+          "name": "Ekonomist soygun",
+          "url": "https://www.milligazete.com.tr/ekonomist-soygun-vurgun-mu-desem-acaba",
+          "photo": ""
+        },
+        {
+          "name": "Atilla Mehdigil",
+          "url": "https://www.milligazete.com.tr/atilla-mehdigil",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/69667-avatar.jpg"
         },
         {
           "name": "Nöbetçi Eczaneler",
@@ -5313,17 +5323,7 @@
           "photo": ""
         },
         {
-          "name": "Irak'ta gerilim tırmanıyor! Zeydi'den orduya hareket emri",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Konut satışlarında sert düşüş! İkinci el piyasası daralıyor",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Süper Lig'in yıldızları vergi listesinde! Borçlar milyonluk",
+          "name": "Hisseli tapusu olanları ilgilendiriyor! AYM iptal etti",
           "url": "",
           "photo": ""
         },
@@ -6350,39 +6350,8 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 6,
-      "writers": [
-        {
-          "name": "Diken",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Mesude Demir",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/10/cropped-kelle-mesude-demir-75x75.jpg"
-        },
-        {
-          "name": "Bişar Arslan",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Cihan Tekin",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Emre Zor",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Fazlı Gök",
-          "url": "",
-          "photo": ""
-        }
-      ]
+      "count": 0,
+      "writers": []
     }
   ]
 }
