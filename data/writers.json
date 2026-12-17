@@ -1,23 +1,13 @@
 {
-  "fetchedAt": "2026-12-17T00:58:45.586953+00:00",
+  "fetchedAt": "2026-12-17T02:33:03.351358+00:00",
   "date": "2026-12-17",
-  "total": 1223,
+  "total": 1221,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
       "count": 203,
       "writers": [
-        {
-          "name": "Emir Topuk",
-          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
-          "photo": ""
-        },
-        {
-          "name": "Serenad Altan",
-          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
-          "photo": ""
-        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -1006,6 +996,16 @@
         {
           "name": "Dr. Ecz. Metin Uyar",
           "url": "https://www.hurriyet.com.tr/yazarlar/dr-ecz-metin-uyar/",
+          "photo": ""
+        },
+        {
+          "name": "Dr. Erkan Aydın",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
+          "photo": ""
+        },
+        {
+          "name": "Dr. Gülden Dönmez",
+          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
           "photo": ""
         },
         {
@@ -2633,6 +2633,26 @@
           "photo": "https://img.piri.net/mnresize/120/-/resim/imagecrop/2015/06/07/resized_6501c-9e38mufityuksel2.png"
         },
         {
+          "name": "Süleyman Seyfi Öğün",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Ömer Lekesiz",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Turgay Yerlikaya",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Nur Özkan Erbay",
+          "url": "",
+          "photo": ""
+        },
+        {
           "name": "Nedret Ersanel",
           "url": "",
           "photo": ""
@@ -2659,26 +2679,6 @@
         },
         {
           "name": "Samed Karagöz",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Yahya Bostan",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Ömer Lekesiz",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Yusuf Dinç",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Serdar Tuncer",
           "url": "",
           "photo": ""
         }
@@ -4990,7 +4990,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 48,
+      "count": 46,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5043,6 +5043,41 @@
           "photo": ""
         },
         {
+          "name": "İsrafil Bayrakçı",
+          "url": "https://www.milligazete.com.tr/israfil-bayrakci",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/621-avatar.jpg"
+        },
+        {
+          "name": "Zeki Ceyhan",
+          "url": "https://www.milligazete.com.tr/zeki-ceyhan",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/682-avatar.jpg"
+        },
+        {
+          "name": "Reşat Nuri Erol",
+          "url": "https://www.milligazete.com.tr/resat-nuri-erol",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/664-avatar.jpg"
+        },
+        {
+          "name": "İbrahim Halil Yetim",
+          "url": "https://www.milligazete.com.tr/ibrahim-halil-yetim",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/19420-avatar.jpg"
+        },
+        {
+          "name": "Ağabey diyor ki; arif isen bir gül yeter",
+          "url": "https://www.milligazete.com.tr/agabey-diyor-ki-arif-isen-bir-gul-yeter",
+          "photo": ""
+        },
+        {
+          "name": "İsmail Müftüoğlu",
+          "url": "https://www.milligazete.com.tr/ismail-muftuoglu",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/51782-avatar.jpg"
+        },
+        {
+          "name": "Dr. Abdülaziz Kıranşal",
+          "url": "https://www.milligazete.com.tr/abdulaziz-kiransal",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/556-avatar.jpg"
+        },
+        {
           "name": "Bozuk düzeni değiştirmek",
           "url": "https://www.milligazete.com.tr/bozuk-duzeni-degistirmek-1",
           "photo": ""
@@ -5061,16 +5096,6 @@
           "name": "Adnan Öksüz",
           "url": "https://www.milligazete.com.tr/adnan-oksuz",
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/560-avatar.jpg"
-        },
-        {
-          "name": "Hangisi asıl mesele?",
-          "url": "https://www.milligazete.com.tr/hangisi-asil-mesele",
-          "photo": ""
-        },
-        {
-          "name": "Zeki Ceyhan",
-          "url": "https://www.milligazete.com.tr/zeki-ceyhan",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/682-avatar.jpg"
         },
         {
           "name": "G20 Zirvesi Üzerine Değerlendirmeler",
@@ -5106,46 +5131,6 @@
           "name": "İsmail Kıllıoğlu",
           "url": "https://www.milligazete.com.tr/ismail-killioglu",
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/619-avatar.jpg"
-        },
-        {
-          "name": "Reşat Nuri Erol",
-          "url": "https://www.milligazete.com.tr/resat-nuri-erol",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/664-avatar.jpg"
-        },
-        {
-          "name": "Ekonomist soygun",
-          "url": "https://www.milligazete.com.tr/ekonomist-soygun-vurgun-mu-desem-acaba",
-          "photo": ""
-        },
-        {
-          "name": "Atilla Mehdigil",
-          "url": "https://www.milligazete.com.tr/atilla-mehdigil",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/69667-avatar.jpg"
-        },
-        {
-          "name": "Toplumsal batış!",
-          "url": "https://www.milligazete.com.tr/toplumsal-batis",
-          "photo": ""
-        },
-        {
-          "name": "Burak Kıllıoğlu",
-          "url": "https://www.milligazete.com.tr/burak-killioglu",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/574-avatar.jpg"
-        },
-        {
-          "name": "Mehmet Biten",
-          "url": "https://www.milligazete.com.tr/mehmet-biten",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/628-avatar.jpg"
-        },
-        {
-          "name": "Saadet yılı, iktidar yılı",
-          "url": "https://www.milligazete.com.tr/saadet-yili-iktidar-yili",
-          "photo": ""
-        },
-        {
-          "name": "Şakir Tarım",
-          "url": "https://www.milligazete.com.tr/sakir-tarim",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/667-avatar.jpg"
         },
         {
           "name": "Nöbetçi Eczaneler",
@@ -5229,6 +5214,11 @@
         },
         {
           "name": "Video Galeri",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Prof. Dr. Yusuf Ziya Kavakçı’nın ardından…",
           "url": "",
           "photo": ""
         }

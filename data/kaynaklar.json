@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-17T00:58:45.592161+00:00",
-  "kurallarAlindi": "2026-12-17T00:52:20.431154+00:00",
+  "guncellendi": "2026-12-17T02:33:03.357982+00:00",
+  "kurallarAlindi": "2026-12-17T02:26:36.589682+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -52,7 +52,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 11
+      "yazi": 13
     },
     {
       "key": "yenisafak",
@@ -60,7 +60,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 20
+      "yazi": 18
     },
     {
       "key": "karar",
