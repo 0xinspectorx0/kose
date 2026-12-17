@@ -1,13 +1,23 @@
 {
-  "fetchedAt": "2026-12-17T07:05:07.121807+00:00",
+  "fetchedAt": "2026-12-17T08:35:30.214074+00:00",
   "date": "2026-12-17",
-  "total": 1247,
+  "total": 1249,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
       "count": 208,
       "writers": [
+        {
+          "name": "Emir Topuk",
+          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
+          "photo": ""
+        },
+        {
+          "name": "Serenad Altan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
+          "photo": ""
+        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -996,16 +1006,6 @@
         {
           "name": "Dr. Ecz. Metin Uyar",
           "url": "https://www.hurriyet.com.tr/yazarlar/dr-ecz-metin-uyar/",
-          "photo": ""
-        },
-        {
-          "name": "Dr. Erkan Aydın",
-          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
-          "photo": ""
-        },
-        {
-          "name": "Dr. Gülden Dönmez",
-          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
           "photo": ""
         },
         {
@@ -5085,7 +5085,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 47,
+      "count": 49,
       "writers": [
         {
           "name": "Foto Galeri",
@@ -5309,6 +5309,16 @@
         },
         {
           "name": "Video Galeri",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Irak'ta gerilim tırmanıyor! Zeydi'den orduya hareket emri",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Konut satışlarında sert düşüş! İkinci el piyasası daralıyor",
           "url": "",
           "photo": ""
         },
