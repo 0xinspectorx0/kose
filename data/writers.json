@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-17T19:10:35.936426+00:00",
-  "date": "2026-12-17",
-  "total": 1248,
+  "fetchedAt": "2026-12-17T21:10:16.525600+00:00",
+  "date": "2026-12-18",
+  "total": 1341,
   "papers": [
     {
       "key": "hurriyet",
@@ -1059,7 +1059,7 @@
     {
       "key": "milliyet",
       "name": "Milliyet",
-      "count": 9,
+      "count": 7,
       "writers": [
         {
           "name": "Tunca Bengin",
@@ -1095,16 +1095,6 @@
           "name": "Çağdaş Ertuna",
           "url": "",
           "photo": "https://image.milimaj.com/i/milliyet/75/120x120/5f5f837355428103b0dcdcf3.jpg"
-        },
-        {
-          "name": "Prof. Dr. Mahmut Özer",
-          "url": "",
-          "photo": "https://image.milimaj.com/i/milliyet/75/120x120/6730e323c72706dec4b3bdd3.jpg"
-        },
-        {
-          "name": "Osman Gençer",
-          "url": "",
-          "photo": "https://image.milimaj.com/i/milliyet/75/120x120/662e6df8400ec10336344b1d.jpg"
         }
       ]
     },
@@ -1164,16 +1154,6 @@
           "photo": ""
         },
         {
-          "name": "MAHMUT ÖVÜR",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
-        },
-        {
-          "name": "SALİH TUNA",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
-        },
-        {
           "name": "OKAN MÜDERRİSOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
@@ -1184,9 +1164,19 @@
           "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
         },
         {
+          "name": "MAHMUT ÖVÜR",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
+        },
+        {
           "name": "YAVUZ DONAT",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
+        },
+        {
+          "name": "SALİH TUNA",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
         }
       ]
     },
@@ -3701,7 +3691,7 @@
     {
       "key": "posta",
       "name": "Posta",
-      "count": 20,
+      "count": 12,
       "writers": [
         {
           "name": "İlke Gürsoy",
@@ -3761,46 +3751,6 @@
         {
           "name": "Erdoğan Arıpınar",
           "url": "https://www.posta.com.tr/yazarlar/erdogan-aripinar/",
-          "photo": ""
-        },
-        {
-          "name": "Hakan Çelik",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Özlem Denizmen",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Şirin Sever",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Ekrem Sarısu",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Tamer Heper",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Filiz Özkol",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Rükzan Sağır",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Doç. Dr. Gökçen Erdoğan",
-          "url": "",
           "photo": ""
         }
       ]
@@ -5090,8 +5040,413 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 48,
+      "count": 151,
       "writers": [
+        {
+          "name": "Adana",
+          "url": "https://www.milligazete.com.tr/adana-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Adıyaman",
+          "url": "https://www.milligazete.com.tr/adiyaman-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Afyonkarahisar",
+          "url": "https://www.milligazete.com.tr/afyonkarahisar-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Ağrı",
+          "url": "https://www.milligazete.com.tr/agri-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Aksaray",
+          "url": "https://www.milligazete.com.tr/aksaray-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Amasya",
+          "url": "https://www.milligazete.com.tr/amasya-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Ankara",
+          "url": "https://www.milligazete.com.tr/ankara-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Antalya",
+          "url": "https://www.milligazete.com.tr/antalya-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Ardahan",
+          "url": "https://www.milligazete.com.tr/ardahan-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Artvin",
+          "url": "https://www.milligazete.com.tr/artvin-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Aydın",
+          "url": "https://www.milligazete.com.tr/aydin-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Balıkesir",
+          "url": "https://www.milligazete.com.tr/balikesir-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Bartın",
+          "url": "https://www.milligazete.com.tr/bartin-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Batman",
+          "url": "https://www.milligazete.com.tr/batman-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Bayburt",
+          "url": "https://www.milligazete.com.tr/bayburt-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Bilecik",
+          "url": "https://www.milligazete.com.tr/bilecik-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Bingöl",
+          "url": "https://www.milligazete.com.tr/bingol-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Bitlis",
+          "url": "https://www.milligazete.com.tr/bitlis-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Bolu",
+          "url": "https://www.milligazete.com.tr/bolu-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Burdur",
+          "url": "https://www.milligazete.com.tr/burdur-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Bursa",
+          "url": "https://www.milligazete.com.tr/bursa-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Çanakkale",
+          "url": "https://www.milligazete.com.tr/canakkale-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Çankırı",
+          "url": "https://www.milligazete.com.tr/cankiri-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Çorum",
+          "url": "https://www.milligazete.com.tr/corum-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Denizli",
+          "url": "https://www.milligazete.com.tr/denizli-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Diyarbakır",
+          "url": "https://www.milligazete.com.tr/diyarbakir-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Düzce",
+          "url": "https://www.milligazete.com.tr/duzce-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Edirne",
+          "url": "https://www.milligazete.com.tr/edirne-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Elazığ",
+          "url": "https://www.milligazete.com.tr/elazig-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Erzincan",
+          "url": "https://www.milligazete.com.tr/erzincan-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Erzurum",
+          "url": "https://www.milligazete.com.tr/erzurum-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Eskişehir",
+          "url": "https://www.milligazete.com.tr/eskisehir-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Gaziantep",
+          "url": "https://www.milligazete.com.tr/gaziantep-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Giresun",
+          "url": "https://www.milligazete.com.tr/giresun-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Gümüşhane",
+          "url": "https://www.milligazete.com.tr/gumushane-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Hakkari",
+          "url": "https://www.milligazete.com.tr/hakkari-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Hatay",
+          "url": "https://www.milligazete.com.tr/hatay-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Iğdır",
+          "url": "https://www.milligazete.com.tr/igdir-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Isparta",
+          "url": "https://www.milligazete.com.tr/isparta-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "İstanbul",
+          "url": "https://www.milligazete.com.tr/istanbul-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "İzmir",
+          "url": "https://www.milligazete.com.tr/izmir-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Kahramanmaraş",
+          "url": "https://www.milligazete.com.tr/kahramanmaras-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Karabük",
+          "url": "https://www.milligazete.com.tr/karabuk-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Karaman",
+          "url": "https://www.milligazete.com.tr/karaman-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Kars",
+          "url": "https://www.milligazete.com.tr/kars-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Kastamonu",
+          "url": "https://www.milligazete.com.tr/kastamonu-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Kayseri",
+          "url": "https://www.milligazete.com.tr/kayseri-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Kırıkkale",
+          "url": "https://www.milligazete.com.tr/kirikkale-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Kırklareli",
+          "url": "https://www.milligazete.com.tr/kirklareli-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Kırşehir",
+          "url": "https://www.milligazete.com.tr/kirsehir-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Kilis",
+          "url": "https://www.milligazete.com.tr/kilis-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Kocaeli",
+          "url": "https://www.milligazete.com.tr/kocaeli-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Konya",
+          "url": "https://www.milligazete.com.tr/konya-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Kütahya",
+          "url": "https://www.milligazete.com.tr/kutahya-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Malatya",
+          "url": "https://www.milligazete.com.tr/malatya-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Manisa",
+          "url": "https://www.milligazete.com.tr/manisa-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Mardin",
+          "url": "https://www.milligazete.com.tr/mardin-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Mersin",
+          "url": "https://www.milligazete.com.tr/mersin-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Muğla",
+          "url": "https://www.milligazete.com.tr/mugla-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Muş",
+          "url": "https://www.milligazete.com.tr/mus-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Nevşehir",
+          "url": "https://www.milligazete.com.tr/nevsehir-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Niğde",
+          "url": "https://www.milligazete.com.tr/nigde-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Ordu",
+          "url": "https://www.milligazete.com.tr/ordu-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Osmaniye",
+          "url": "https://www.milligazete.com.tr/osmaniye-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Rize",
+          "url": "https://www.milligazete.com.tr/rize-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Sakarya",
+          "url": "https://www.milligazete.com.tr/sakarya-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Samsun",
+          "url": "https://www.milligazete.com.tr/samsun-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Siirt",
+          "url": "https://www.milligazete.com.tr/siirt-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Sinop",
+          "url": "https://www.milligazete.com.tr/sinop-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Sivas",
+          "url": "https://www.milligazete.com.tr/sivas-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Şanlıurfa",
+          "url": "https://www.milligazete.com.tr/sanliurfa-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Şırnak",
+          "url": "https://www.milligazete.com.tr/sirnak-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Tekirdağ",
+          "url": "https://www.milligazete.com.tr/tekirdag-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Tokat",
+          "url": "https://www.milligazete.com.tr/tokat-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Trabzon",
+          "url": "https://www.milligazete.com.tr/trabzon-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Tunceli",
+          "url": "https://www.milligazete.com.tr/tunceli-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Uşak",
+          "url": "https://www.milligazete.com.tr/usak-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Van",
+          "url": "https://www.milligazete.com.tr/van-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Yalova",
+          "url": "https://www.milligazete.com.tr/yalova-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Yozgat",
+          "url": "https://www.milligazete.com.tr/yozgat-hava-durumu",
+          "photo": ""
+        },
+        {
+          "name": "Zonguldak",
+          "url": "https://www.milligazete.com.tr/zonguldak-hava-durumu",
+          "photo": ""
+        },
         {
           "name": "Foto Galeri",
           "url": "https://www.milligazete.com.tr/foto-galeri",
@@ -5100,6 +5455,31 @@
         {
           "name": "Video",
           "url": "https://www.milligazete.com.tr/video",
+          "photo": ""
+        },
+        {
+          "name": "Nöbetçi Eczaneler",
+          "url": "https://www.milligazete.com.tr/istanbul-nobetci-eczaneler",
+          "photo": ""
+        },
+        {
+          "name": "İstanbul Namaz Vakitleri",
+          "url": "https://www.milligazete.com.tr/istanbul-namaz-vakitleri",
+          "photo": ""
+        },
+        {
+          "name": "Trafik Durumu",
+          "url": "https://www.milligazete.com.tr/istanbul-trafik-durumu",
+          "photo": ""
+        },
+        {
+          "name": "RSS Bağlantıları",
+          "url": "https://www.milligazete.com.tr/rss-baglantilari",
+          "photo": ""
+        },
+        {
+          "name": "Tüm Manşetler",
+          "url": "https://www.milligazete.com.tr/tum-mansetler",
           "photo": ""
         },
         {
@@ -5238,31 +5618,6 @@
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/69667-avatar.jpg"
         },
         {
-          "name": "Nöbetçi Eczaneler",
-          "url": "https://www.milligazete.com.tr/istanbul-nobetci-eczaneler",
-          "photo": ""
-        },
-        {
-          "name": "Hava Durumu",
-          "url": "https://www.milligazete.com.tr/istanbul-hava-durumu",
-          "photo": ""
-        },
-        {
-          "name": "İstanbul Namaz Vakitleri",
-          "url": "https://www.milligazete.com.tr/istanbul-namaz-vakitleri",
-          "photo": ""
-        },
-        {
-          "name": "Trafik Durumu",
-          "url": "https://www.milligazete.com.tr/istanbul-trafik-durumu",
-          "photo": ""
-        },
-        {
-          "name": "Tüm Manşetler",
-          "url": "https://www.milligazete.com.tr/tum-mansetler",
-          "photo": ""
-        },
-        {
           "name": "Haber Arşivi",
           "url": "https://www.milligazete.com.tr/arsiv",
           "photo": ""
@@ -5318,17 +5673,127 @@
           "photo": ""
         },
         {
-          "name": "Video Galeri",
+          "name": "Adana Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": "https://maps.gstatic.com/weather/v1/clear.png"
+        },
+        {
+          "name": "Adıyaman Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
           "url": "",
           "photo": ""
         },
         {
-          "name": "Almanya ve Suriye arasında yıllar sonra bir ilk!",
+          "name": "Afyonkarahisar Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
           "url": "",
           "photo": ""
         },
         {
-          "name": "Prof. Dr. Yusuf Ziya Kavakçı’nın ardından…",
+          "name": "Ağrı Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Aksaray Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Amasya Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Ankara Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Antalya Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Ardahan Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Artvin Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Aydın Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Balıkesir Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Bartın Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Batman Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Bayburt Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Bilecik Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Bingöl Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Bitlis Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Bolu Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Burdur Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Bursa Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Çanakkale Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Çankırı Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Çorum Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Denizli Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
           "url": "",
           "photo": ""
         }
