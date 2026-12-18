@@ -1,23 +1,13 @@
 {
-  "fetchedAt": "2026-12-18T00:42:23.475353+00:00",
+  "fetchedAt": "2026-12-18T02:11:18.754460+00:00",
   "date": "2026-12-18",
-  "total": 1332,
+  "total": 1326,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
       "count": 200,
       "writers": [
-        {
-          "name": "Emir Topuk",
-          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
-          "photo": ""
-        },
-        {
-          "name": "Serenad Altan",
-          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
-          "photo": ""
-        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -1007,6 +997,16 @@
           "name": "Dr. Ecz. Metin Uyar",
           "url": "https://www.hurriyet.com.tr/yazarlar/dr-ecz-metin-uyar/",
           "photo": ""
+        },
+        {
+          "name": "Dr. Erkan Aydın",
+          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
+          "photo": ""
+        },
+        {
+          "name": "Dr. Gülden Dönmez",
+          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
+          "photo": ""
         }
       ]
     },
@@ -1114,19 +1114,9 @@
           "photo": ""
         },
         {
-          "name": "MAHMUT ÖVÜR",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
-        },
-        {
           "name": "HAŞMET BABAOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
-        },
-        {
-          "name": "OKAN MÜDERRİSOĞLU",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
         },
         {
           "name": "YAVUZ DONAT",
@@ -1134,9 +1124,19 @@
           "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
         },
         {
+          "name": "OKAN MÜDERRİSOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
+        },
+        {
           "name": "SALİH TUNA",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
+        },
+        {
+          "name": "MAHMUT ÖVÜR",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
         }
       ]
     },
@@ -1615,7 +1615,7 @@
     {
       "key": "yenisafak",
       "name": "Yeni Şafak",
-      "count": 211,
+      "count": 206,
       "writers": [
         {
           "name": "Bugün Yazanlar",
@@ -2618,12 +2618,17 @@
           "photo": "https://img.piri.net/mnresize/120/-/resim/imagecrop/2015/06/07/resized_6501c-9e38mufityuksel2.png"
         },
         {
-          "name": "Süleyman Seyfi Öğün",
+          "name": "Yusuf Kaplan",
           "url": "",
           "photo": ""
         },
         {
-          "name": "Ömer Lekesiz",
+          "name": "Yahya Bostan",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Süleyman Seyfi Öğün",
           "url": "",
           "photo": ""
         },
@@ -2639,36 +2644,6 @@
         },
         {
           "name": "Nur Özkan Erbay",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Nedret Ersanel",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Taha Kılınç",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Yasin Aktay",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Yaşar Süngü",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Özgür Bayram Soylu",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Samed Karagöz",
           "url": "",
           "photo": ""
         }
@@ -4995,7 +4970,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 151,
+      "count": 150,
       "writers": [
         {
           "name": "Adana",
@@ -5478,14 +5453,54 @@
           "photo": ""
         },
         {
-          "name": "İsrafil Bayrakçı",
-          "url": "https://www.milligazete.com.tr/israfil-bayrakci",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/621-avatar.jpg"
+          "name": "Nureddin Yıldız",
+          "url": "https://www.milligazete.com.tr/nureddin-yildiz",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/uploads/2025/11/nuredddin-yildiz-foto.png"
+        },
+        {
+          "name": "Nerede yanlış yaptık demedikçe!",
+          "url": "https://www.milligazete.com.tr/nerede-yanlis-yaptik-demedikce-1",
+          "photo": ""
         },
         {
           "name": "Zeki Ceyhan",
           "url": "https://www.milligazete.com.tr/zeki-ceyhan",
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/682-avatar.jpg"
+        },
+        {
+          "name": "Sen de bu dine hizmet edebilirsin-1-",
+          "url": "https://www.milligazete.com.tr/sen-de-bu-dine-hizmet-edebilirsin-1",
+          "photo": ""
+        },
+        {
+          "name": "Ömer Arif",
+          "url": "https://www.milligazete.com.tr/omer-arif",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/uploads/2025/11/omer-arif-1.png"
+        },
+        {
+          "name": "“Kimden gelirse gelsin hakkı kabul et”",
+          "url": "https://www.milligazete.com.tr/kimden-gelirse-gelsin-hakki-kabul-et",
+          "photo": ""
+        },
+        {
+          "name": "Prof. Dr. M. Cevat Akşit",
+          "url": "https://www.milligazete.com.tr/cevat-aksit",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/658-avatar.jpg"
+        },
+        {
+          "name": "Siyami Akyel",
+          "url": "https://www.milligazete.com.tr/siyami-akyel",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/670-avatar.jpg"
+        },
+        {
+          "name": "Adnan Öksüz",
+          "url": "https://www.milligazete.com.tr/adnan-oksuz",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/560-avatar.jpg"
+        },
+        {
+          "name": "İsrafil Bayrakçı",
+          "url": "https://www.milligazete.com.tr/israfil-bayrakci",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/621-avatar.jpg"
         },
         {
           "name": "Reşat Nuri Erol",
@@ -5518,16 +5533,6 @@
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/618-avatar.jpg"
         },
         {
-          "name": "Dikkat! Gazze gündemden düşmemeli...",
-          "url": "https://www.milligazete.com.tr/dikkat-gazze-gundemden-dusmemeli",
-          "photo": ""
-        },
-        {
-          "name": "Adnan Öksüz",
-          "url": "https://www.milligazete.com.tr/adnan-oksuz",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/560-avatar.jpg"
-        },
-        {
           "name": "G20 Zirvesi Üzerine Değerlendirmeler",
           "url": "https://www.milligazete.com.tr/g20-zirvesi-uzerine-degerlendirmeler",
           "photo": ""
@@ -5536,41 +5541,6 @@
           "name": "Prof. Dr. Abdullah Aydın",
           "url": "https://www.milligazete.com.tr/abdullah-aydin",
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/70279-avatar.jpg"
-        },
-        {
-          "name": "Millî Mücadele’de “Fetvalar Savaşı…”",
-          "url": "https://www.milligazete.com.tr/milli-mucadelede-fetvalar-savasi",
-          "photo": ""
-        },
-        {
-          "name": "Fahrettin Gün",
-          "url": "https://www.milligazete.com.tr/fahrettin-gun",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/uploads/2026/10/fahrettin-gun4dsu.png"
-        },
-        {
-          "name": "Şaban Turhal",
-          "url": "https://www.milligazete.com.tr/saban-turhal",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/71410-avatar.jpg"
-        },
-        {
-          "name": "Tekdüzelik ya da sıradanlık",
-          "url": "https://www.milligazete.com.tr/tekduzelik-ya-da-siradanlik",
-          "photo": ""
-        },
-        {
-          "name": "İsmail Kıllıoğlu",
-          "url": "https://www.milligazete.com.tr/ismail-killioglu",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/619-avatar.jpg"
-        },
-        {
-          "name": "Ekonomist soygun",
-          "url": "https://www.milligazete.com.tr/ekonomist-soygun-vurgun-mu-desem-acaba",
-          "photo": ""
-        },
-        {
-          "name": "Atilla Mehdigil",
-          "url": "https://www.milligazete.com.tr/atilla-mehdigil",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/69667-avatar.jpg"
         },
         {
           "name": "Haber Arşivi",
