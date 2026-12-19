@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-19T06:59:00.092755+00:00",
-  "kurallarAlindi": "2026-12-19T06:51:33.025050+00:00",
+  "guncellendi": "2026-12-19T08:29:18.230288+00:00",
+  "kurallarAlindi": "2026-12-19T08:22:02.969582+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -68,7 +68,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 12
+      "yazi": 13
     },
     {
       "key": "birgun",
@@ -84,7 +84,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 4
+      "yazi": 2
     },
     {
       "key": "aksam",
@@ -216,7 +216,7 @@
       "tur": "akis",
       "category": "Ekonomi",
       "aktif": true,
-      "yazi": 2,
+      "yazi": 1,
       "author": "Mahfi Eğilmez"
     },
     {
@@ -234,7 +234,7 @@
       "tur": "akis",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 0,
+      "yazi": 1,
       "author": "Yılmaz Özdil"
     }
   ]
