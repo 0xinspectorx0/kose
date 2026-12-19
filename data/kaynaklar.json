@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-19T12:00:46.719059+00:00",
-  "kurallarAlindi": "2026-12-19T11:53:19.758129+00:00",
+  "guncellendi": "2026-12-19T15:32:31.419410+00:00",
+  "kurallarAlindi": "2026-12-19T15:24:56.921452+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -84,7 +84,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 1
+      "yazi": 3
     },
     {
       "key": "aksam",
@@ -216,7 +216,7 @@
       "tur": "akis",
       "category": "Ekonomi",
       "aktif": true,
-      "yazi": 1,
+      "yazi": 2,
       "author": "Mahfi Eğilmez"
     },
     {
