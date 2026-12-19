@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-19T05:28:07.994149+00:00",
-  "kurallarAlindi": "2026-12-19T05:20:18.167675+00:00",
+  "guncellendi": "2026-12-19T06:59:00.092755+00:00",
+  "kurallarAlindi": "2026-12-19T06:51:33.025050+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -20,7 +20,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 14
+      "yazi": 15
     },
     {
       "key": "sozcu",
@@ -124,7 +124,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 8
+      "yazi": 10
     },
     {
       "key": "turkiye",
