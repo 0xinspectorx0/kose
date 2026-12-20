@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T05:38:57.126561+00:00",
+  "fetchedAt": "2026-12-20T07:09:58.934065+00:00",
   "date": "2026-12-20",
   "total": 1359,
   "papers": [
@@ -1209,16 +1209,6 @@
           "photo": ""
         },
         {
-          "name": "MELİH ALTINOK",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
-        },
-        {
-          "name": "MAHMUT ÖVÜR",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
-        },
-        {
           "name": "HAŞMET BABAOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
@@ -1227,6 +1217,16 @@
           "name": "ERHAN AFYONCU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/24194d/1200/675/0/65/1024/641?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365765075.png"
+        },
+        {
+          "name": "MELİH ALTINOK",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
+        },
+        {
+          "name": "MAHMUT ÖVÜR",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
         },
         {
           "name": "BERCAN TUTAR",
@@ -4050,7 +4050,7 @@
     {
       "key": "star",
       "name": "Star",
-      "count": 147,
+      "count": 146,
       "writers": [
         {
           "name": "Abdelbari ATWAN",
@@ -4756,11 +4756,6 @@
           "name": "Hüseyin GÜLERCE",
           "url": "",
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/163.png?v=1907.99"
-        },
-        {
-          "name": "Yakup KÖSE",
-          "url": "",
-          "photo": "https://www.star.com.tr/_imgs/yazarlar2/161.png?v=1907.99"
         },
         {
           "name": "Coşkun BAŞBUĞ",
@@ -5750,7 +5745,7 @@
         {
           "name": "Adana Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
           "url": "",
-          "photo": "https://maps.gstatic.com/weather/v1/mostly_cloudy_night.png"
+          "photo": "https://maps.gstatic.com/weather/v1/partly_cloudy.png"
         },
         {
           "name": "Adıyaman Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
@@ -6890,8 +6885,13 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 8,
+      "count": 9,
       "writers": [
+        {
+          "name": "Elvan Uysal Bottoni",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2023/11/cropped-20231110-elvan-uysal-bottoni.jpg"
+        },
         {
           "name": "Murat Sevinç",
           "url": "",
