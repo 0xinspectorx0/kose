@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-20T12:05:59.211608+00:00",
+  "fetchedAt": "2026-12-20T15:44:23.306401+00:00",
   "date": "2026-12-20",
-  "total": 1357,
+  "total": 1362,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
-      "count": 207,
+      "count": 208,
       "writers": [
         {
           "name": "Abdulkadir Özbek",
@@ -1042,6 +1042,11 @@
           "name": "Zeynep BİLGEHAN",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/55ea09f7f018fbaf4494249c.jpg"
+        },
+        {
+          "name": "Erdal Fernergiz",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5b9f69cd18c7730244347c25.jpg"
         }
       ]
     },
@@ -1209,14 +1214,14 @@
           "photo": ""
         },
         {
+          "name": "MAHMUT ÖVÜR",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
+        },
+        {
           "name": "ERHAN AFYONCU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/24194d/1200/675/0/65/1024/641?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365765075.png"
-        },
-        {
-          "name": "MELİH ALTINOK",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
         },
         {
           "name": "HAŞMET BABAOĞLU",
@@ -1224,9 +1229,9 @@
           "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
         },
         {
-          "name": "MAHMUT ÖVÜR",
+          "name": "MELİH ALTINOK",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
+          "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
         },
         {
           "name": "BERCAN TUTAR",
@@ -6890,12 +6895,12 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 6,
+      "count": 10,
       "writers": [
         {
           "name": "C. Hakkı Zariç",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-WhatsApp-Image-2025-11-12-at-14.55.58-500x500.jpg"
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-WhatsApp-Image-2025-11-12-at-14.55.58-96x96.jpg"
         },
         {
           "name": "Mehmet Aksel",
@@ -6905,7 +6910,7 @@
         {
           "name": "Psk. Dr. Feyza Bayraktar",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-12-feyza-bayraktar-foto.png"
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-12-feyza-bayraktar-foto-96x96.png"
         },
         {
           "name": "Elvan Uysal Bottoni",
@@ -6913,14 +6918,34 @@
           "photo": "https://www.diken.com.tr/wp-content/uploads/2023/11/cropped-20231110-elvan-uysal-bottoni.jpg"
         },
         {
-          "name": "Murat Sevinç",
+          "name": "Mesude Demir",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2023/10/cropped-Murat-sevinc-renkli.jpg"
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/10/cropped-kelle-mesude-demir-75x75.jpg"
         },
         {
-          "name": "Zehra Çelenk",
+          "name": "Emre Zor",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-11-zehra-celenk-foto.jpeg"
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-20251114-emre-zor-kelle-75x75.jpeg"
+        },
+        {
+          "name": "Cihan Tekin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Bişar Arslan",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Fazlı Gök",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Ayşegül Kasap",
+          "url": "",
+          "photo": ""
         }
       ]
     }
