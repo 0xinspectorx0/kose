@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-21T08:20:45.396466+00:00",
+  "fetchedAt": "2026-12-21T11:52:21.013173+00:00",
   "date": "2026-12-21",
-  "total": 1365,
+  "total": 1362,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
-      "count": 210,
+      "count": 211,
       "writers": [
         {
           "name": "Emir Topuk",
@@ -1057,13 +1057,18 @@
           "name": "Murat Yılmaz",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/65ba4d17925150967e8bbdc3.jpg"
+        },
+        {
+          "name": "Erdal Fernergiz",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5b9f69cd18c7730244347c25.jpg"
         }
       ]
     },
     {
       "key": "sozcu",
       "name": "Sözcü",
-      "count": 6,
+      "count": 7,
       "writers": [
         {
           "name": "İpek Özbey",
@@ -1079,6 +1084,11 @@
           "name": "Sercan C. Güler",
           "url": "",
           "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/4/whatsappimage20260420at092526removebgpreviewpng-pkfAAPP-4k27es32T5Aylg.png"
+        },
+        {
+          "name": "Cenk Çınar",
+          "url": "",
+          "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/2/whatsappimage20260210at115851removebgpreviewpng-VxoB5oTtYk2zoKKrFoMAJw.png"
         },
         {
           "name": "Ozan Kılıç",
@@ -1215,9 +1225,9 @@
           "photo": ""
         },
         {
-          "name": "YAVUZ DONAT",
+          "name": "HAŞMET BABAOĞLU",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
+          "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
         },
         {
           "name": "MELİH ALTINOK",
@@ -1225,9 +1235,9 @@
           "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
         },
         {
-          "name": "HAŞMET BABAOĞLU",
+          "name": "YAVUZ DONAT",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
+          "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
         },
         {
           "name": "ÖZLEM DOĞANER",
@@ -2831,6 +2841,11 @@
           "photo": "https://cdn.karar.com/author/95_s.jpg"
         },
         {
+          "name": "Carl Bildt",
+          "url": "https://www.karar.com/yazarlar/carl-bildt",
+          "photo": "https://cdn.karar.com/author/362_s.jpg"
+        },
+        {
           "name": "Mark Leonard",
           "url": "https://www.karar.com/yazarlar/mark-leonard",
           "photo": "https://cdn.karar.com/author/380_s.jpg"
@@ -3239,11 +3254,6 @@
           "name": "Alberto Alemanno",
           "url": "https://www.karar.com/yazarlar/alberto-alemanno",
           "photo": "https://cdn.karar.com/author/469_s.jpg"
-        },
-        {
-          "name": "Carl Bildt",
-          "url": "https://www.karar.com/yazarlar/carl-bildt",
-          "photo": "https://cdn.karar.com/author/362_s.jpg"
         },
         {
           "name": "Sigmar Gabriel",
@@ -4076,7 +4086,7 @@
     {
       "key": "star",
       "name": "Star",
-      "count": 145,
+      "count": 146,
       "writers": [
         {
           "name": "Abdelbari ATWAN",
@@ -4752,6 +4762,11 @@
           "name": "Halime KÖKCE",
           "url": "",
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/108.png?v=1907.99"
+        },
+        {
+          "name": "Yakup KÖSE",
+          "url": "",
+          "photo": "https://www.star.com.tr/_imgs/yazarlar2/161.png?v=1907.99"
         },
         {
           "name": "M. Yalçın YILMAZ",
@@ -6906,8 +6921,13 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 11,
+      "count": 5,
       "writers": [
+        {
+          "name": "Psk. Dr. Feyza Bayraktar",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-12-feyza-bayraktar-foto.png"
+        },
         {
           "name": "Ayhan Tinin",
           "url": "",
@@ -6924,44 +6944,9 @@
           "photo": "https://www.diken.com.tr/wp-content/uploads/2020/12/cropped-mehmet-aksel-imza-e1619506759155.png"
         },
         {
-          "name": "Psk. Dr. Feyza Bayraktar",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-12-feyza-bayraktar-foto.png"
-        },
-        {
           "name": "Elvan Uysal Bottoni",
           "url": "",
           "photo": "https://www.diken.com.tr/wp-content/uploads/2023/11/cropped-20231110-elvan-uysal-bottoni.jpg"
-        },
-        {
-          "name": "Mesude Demir",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/10/cropped-kelle-mesude-demir-75x75.jpg"
-        },
-        {
-          "name": "Emre Zor",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-20251114-emre-zor-kelle-75x75.jpeg"
-        },
-        {
-          "name": "Cihan Tekin",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Bişar Arslan",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Fazlı Gök",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Ayşegül Kasap",
-          "url": "",
-          "photo": ""
         }
       ]
     }
