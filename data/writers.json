@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-21T18:56:14.197506+00:00",
-  "date": "2026-12-21",
-  "total": 1367,
+  "fetchedAt": "2026-12-21T21:27:20.536658+00:00",
+  "date": "2026-12-22",
+  "total": 1346,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
-      "count": 211,
+      "count": 200,
       "writers": [
         {
           "name": "Emir Topuk",
@@ -1007,61 +1007,6 @@
           "name": "Dr. Ecz. Metin Uyar",
           "url": "https://www.hurriyet.com.tr/yazarlar/dr-ecz-metin-uyar/",
           "photo": ""
-        },
-        {
-          "name": "Fatih ÇEKİRGE",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/562608b967b0a92cf88a2fa3.jpg"
-        },
-        {
-          "name": "Abdulkadir SELVİ",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5701682267b0a90bdc503454.jpg"
-        },
-        {
-          "name": "Nedim ŞENER",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5dfe6f2a2269a2205c12e3b5.jpg"
-        },
-        {
-          "name": "Fuat BOL",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5e0a0c460f25441618c0ac34.jpg"
-        },
-        {
-          "name": "İhsan Yılmaz",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/770x0/6b284751640bbb504c80e54b.jpg"
-        },
-        {
-          "name": "Fulya Soybaş",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/63c4e6bb4e3fe116ec5f319f.jpg"
-        },
-        {
-          "name": "Oya ARMUTÇU",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/55ea09f5f018fbaf449422d4.jpg"
-        },
-        {
-          "name": "Noyan Doğan",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/55ea09f5f018fbaf44942340.jpg"
-        },
-        {
-          "name": "Sayım Çınar",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6343ef5b4e3fe00e149fe8db.jpg"
-        },
-        {
-          "name": "Murat Yılmaz",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/65ba4d17925150967e8bbdc3.jpg"
-        },
-        {
-          "name": "Erdal Fernergiz",
-          "url": "",
-          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5b9f69cd18c7730244347c25.jpg"
         }
       ]
     },
@@ -1115,7 +1060,7 @@
     {
       "key": "milliyet",
       "name": "Milliyet",
-      "count": 11,
+      "count": 10,
       "writers": [
         {
           "name": "Özay Şendir",
@@ -1166,11 +1111,6 @@
           "name": "Emre Ergül",
           "url": "",
           "photo": "https://image.milimaj.com/i/milliyet/75/120x120/69a5d92fc202702b6e290758.jpg"
-        },
-        {
-          "name": "Prof. Dr. Mahmut Özer",
-          "url": "",
-          "photo": "https://image.milimaj.com/i/milliyet/75/120x120/6730e323c72706dec4b3bdd3.jpg"
         }
       ]
     },
@@ -2773,7 +2713,7 @@
     {
       "key": "karar",
       "name": "Karar",
-      "count": 157,
+      "count": 158,
       "writers": [
         {
           "name": "İbrahim Kiras",
@@ -3526,6 +3466,11 @@
           "photo": "https://cdn.karar.com/author/568_s.jpg"
         },
         {
+          "name": "Margaux Day",
+          "url": "https://www.karar.com/yazarlar/margaux-day",
+          "photo": "https://cdn.karar.com/author/574_s.jpg"
+        },
+        {
           "name": "Oğuz Demir",
           "url": "https://www.karar.com/yazarlar/oguz-demir",
           "photo": "https://cdn.karar.com/author/239_s.jpg"
@@ -3752,7 +3697,7 @@
     {
       "key": "posta",
       "name": "Posta",
-      "count": 23,
+      "count": 12,
       "writers": [
         {
           "name": "İlke Gürsoy",
@@ -3812,61 +3757,6 @@
         {
           "name": "Erdoğan Arıpınar",
           "url": "https://www.posta.com.tr/yazarlar/erdogan-aripinar/",
-          "photo": ""
-        },
-        {
-          "name": "Bilal Emin Turan",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Ekrem Sarısu",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Tamer Heper",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Murat Gülderen",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Filiz Özkol",
-          "url": "",
-          "photo": "https://image.posta.com.tr/i/posta/75/75x75/62212a11932151d6b46b1831.jpg"
-        },
-        {
-          "name": "Can Kantar",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Banu Şen",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Sadık Gültekin’Le Doğru Tercih",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Rükzan Sağır",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "A. Yavuz Kocaömer",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Uzman Diyetisyen Yasemin Cantimur",
-          "url": "",
           "photo": ""
         }
       ]
@@ -6926,7 +6816,7 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 9,
+      "count": 10,
       "writers": [
         {
           "name": "Psk. Dr. Feyza Bayraktar",
@@ -6936,17 +6826,17 @@
         {
           "name": "Ayhan Tinin",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-20251114-ayhan-tinin-kelle-500x500.jpeg"
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-20251114-ayhan-tinin-kelle-96x96.jpeg"
         },
         {
           "name": "C. Hakkı Zariç",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-WhatsApp-Image-2025-11-12-at-14.55.58-500x500.jpg"
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-WhatsApp-Image-2025-11-12-at-14.55.58-96x96.jpg"
         },
         {
           "name": "Mehmet Aksel",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2020/12/cropped-mehmet-aksel-imza-e1619506759155.png"
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2020/12/cropped-mehmet-aksel-imza-e1619506759155-96x96.png"
         },
         {
           "name": "Mesude Demir",
@@ -6965,6 +6855,11 @@
         },
         {
           "name": "Cihan Tekin",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Fazlı Gök",
           "url": "",
           "photo": ""
         },
