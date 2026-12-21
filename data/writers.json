@@ -1,13 +1,23 @@
 {
-  "fetchedAt": "2026-12-21T15:25:43.612560+00:00",
+  "fetchedAt": "2026-12-21T18:56:14.197506+00:00",
   "date": "2026-12-21",
-  "total": 1366,
+  "total": 1367,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
       "count": 211,
       "writers": [
+        {
+          "name": "Emir Topuk",
+          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
+          "photo": ""
+        },
+        {
+          "name": "Serenad Altan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
+          "photo": ""
+        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -999,16 +1009,6 @@
           "photo": ""
         },
         {
-          "name": "Dr. Erkan Aydın",
-          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
-          "photo": ""
-        },
-        {
-          "name": "Dr. Gülden Dönmez",
-          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
-          "photo": ""
-        },
-        {
           "name": "Fatih ÇEKİRGE",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/562608b967b0a92cf88a2fa3.jpg"
@@ -1068,12 +1068,17 @@
     {
       "key": "sozcu",
       "name": "Sözcü",
-      "count": 7,
+      "count": 8,
       "writers": [
         {
           "name": "İpek Özbey",
           "url": "",
           "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2025/10/agsrbhnnmjtrewqrfgdegfvdbgpng-Bd9CyYA1Z0eKPL5YM9rDdw.png"
+        },
+        {
+          "name": "Burak Özcan",
+          "url": "",
+          "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/4/whatsappimage20260422at120733removebgpreviewpng-hwgTC_8OnkeDv-Ar_acSuA.png"
         },
         {
           "name": "Sonuç Sürmeli",
@@ -5781,7 +5786,7 @@
         {
           "name": "Adana Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
           "url": "",
-          "photo": "https://maps.gstatic.com/weather/v1/sunny.png"
+          "photo": "https://maps.gstatic.com/weather/v1/clear.png"
         },
         {
           "name": "Adıyaman Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
