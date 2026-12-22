@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-22T07:02:17.609663+00:00",
+  "fetchedAt": "2026-12-22T08:33:18.875315+00:00",
   "date": "2026-12-22",
-  "total": 1366,
+  "total": 1365,
   "papers": [
     {
       "key": "hurriyet",
@@ -1252,13 +1252,13 @@
           "photo": ""
         },
         {
-          "name": "Altan Öymen",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/altan-oymen",
+          "name": "Mine Esen",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/mine-esen",
           "photo": ""
         },
         {
-          "name": "Mine Esen",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/mine-esen",
+          "name": "Altan Öymen",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/altan-oymen",
           "photo": ""
         },
         {
@@ -1352,13 +1352,13 @@
           "photo": ""
         },
         {
-          "name": "Oktay Ekşi",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/oktay-eksi",
+          "name": "Miyase İlknur",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/miyase-ilknur",
           "photo": ""
         },
         {
-          "name": "Miyase İlknur",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/miyase-ilknur",
+          "name": "Oktay Ekşi",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/oktay-eksi",
           "photo": ""
         },
         {
@@ -1372,13 +1372,13 @@
           "photo": ""
         },
         {
-          "name": "Ahmet Saltık",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-saltik",
+          "name": "Örsan K. Öymen",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/orsan-k-oymen",
           "photo": ""
         },
         {
-          "name": "Örsan K. Öymen",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/orsan-k-oymen",
+          "name": "Ahmet Saltık",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-saltik",
           "photo": ""
         },
         {
@@ -1577,18 +1577,13 @@
           "photo": ""
         },
         {
-          "name": "Deniz Tansi",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/deniz-tansi",
+          "name": "Çiğdem Bayraktar Ör",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/cigdem-bayraktar-or",
           "photo": ""
         },
         {
           "name": "Uğur Mumcu",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/ugur-mumcu",
-          "photo": ""
-        },
-        {
-          "name": "Çiğdem Bayraktar Ör",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/cigdem-bayraktar-or",
           "photo": ""
         },
         {
@@ -1604,6 +1599,11 @@
         {
           "name": "Olaylar Ve Görüşler",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler",
+          "photo": ""
+        },
+        {
+          "name": "Deniz Tansi",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/deniz-tansi",
           "photo": ""
         },
         {
@@ -1652,11 +1652,6 @@
           "photo": ""
         },
         {
-          "name": "Orhan Can",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/orhan-can",
-          "photo": ""
-        },
-        {
           "name": "Ahmet Kurt",
           "url": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-kurt",
           "photo": ""
@@ -1672,13 +1667,18 @@
           "photo": ""
         },
         {
-          "name": "Ebru Kılıçoğlu",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/ebru-kilicoglu",
+          "name": "Ceylan Adanalı",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/ceylan-adanali-kabadayioglu",
           "photo": ""
         },
         {
-          "name": "Ceylan Adanalı",
-          "url": "https://www.cumhuriyet.com.tr/yazarlar/ceylan-adanali-kabadayioglu",
+          "name": "Orhan Can",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/orhan-can",
+          "photo": ""
+        },
+        {
+          "name": "Ebru Kılıçoğlu",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/ebru-kilicoglu",
           "photo": ""
         },
         {
@@ -5776,7 +5776,7 @@
         {
           "name": "Adana Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
           "url": "",
-          "photo": "https://maps.gstatic.com/weather/v1/sunny.png"
+          "photo": "https://maps.gstatic.com/weather/v1/mostly_cloudy.png"
         },
         {
           "name": "Adıyaman Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
@@ -6916,7 +6916,7 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 10,
+      "count": 9,
       "writers": [
         {
           "name": "Psk. Dr. Feyza Bayraktar",
@@ -6944,9 +6944,9 @@
           "photo": "https://www.diken.com.tr/wp-content/uploads/2025/10/cropped-kelle-mesude-demir-75x75.jpg"
         },
         {
-          "name": "Emre Zor",
+          "name": "Cihan Tekin",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-20251114-emre-zor-kelle-75x75.jpeg"
+          "photo": ""
         },
         {
           "name": "Bişar Arslan",
@@ -6954,17 +6954,12 @@
           "photo": ""
         },
         {
-          "name": "Cihan Tekin",
+          "name": "Emre Zor",
           "url": "",
           "photo": ""
         },
         {
           "name": "Fazlı Gök",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Ayşegül Kasap",
           "url": "",
           "photo": ""
         }
