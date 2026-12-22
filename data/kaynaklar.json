@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-22T12:05:29.012143+00:00",
-  "kurallarAlindi": "2026-12-22T11:58:04.049503+00:00",
+  "guncellendi": "2026-12-22T15:37:47.794407+00:00",
+  "kurallarAlindi": "2026-12-22T15:30:15.066697+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -225,7 +225,7 @@
       "tur": "akis",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 0,
+      "yazi": 1,
       "author": "Murat Yetkin"
     },
     {
