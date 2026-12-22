@@ -1,13 +1,23 @@
 {
-  "fetchedAt": "2026-12-22T00:58:54.236292+00:00",
+  "fetchedAt": "2026-12-22T02:29:52.030056+00:00",
   "date": "2026-12-22",
-  "total": 1347,
+  "total": 1349,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
       "count": 202,
       "writers": [
+        {
+          "name": "Emir Topuk",
+          "url": "https://www.hurriyet.com.tr/yazarlar/emir-topuk/",
+          "photo": ""
+        },
+        {
+          "name": "Serenad Altan",
+          "url": "https://www.hurriyet.com.tr/yazarlar/serenad-altan/",
+          "photo": ""
+        },
         {
           "name": "Abdulkadir Özbek",
           "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-ozbek/",
@@ -999,16 +1009,6 @@
           "photo": ""
         },
         {
-          "name": "Dr. Erkan Aydın",
-          "url": "https://www.hurriyet.com.tr/yazarlar/dr-erkan-aydin/",
-          "photo": ""
-        },
-        {
-          "name": "Dr. Gülden Dönmez",
-          "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
-          "photo": ""
-        },
-        {
           "name": "Abdulkadir SELVİ",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5701682267b0a90bdc503454.jpg"
@@ -1676,7 +1676,7 @@
     {
       "key": "yenisafak",
       "name": "Yeni Şafak",
-      "count": 208,
+      "count": 209,
       "writers": [
         {
           "name": "Bugün Yazanlar",
@@ -2679,6 +2679,21 @@
           "photo": "https://img.piri.net/mnresize/120/-/resim/imagecrop/2015/06/07/resized_6501c-9e38mufityuksel2.png"
         },
         {
+          "name": "Ömer Lekesiz",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Yusuf Dinç",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Serdar Tuncer",
+          "url": "",
+          "photo": ""
+        },
+        {
           "name": "Yusuf Kaplan",
           "url": "",
           "photo": ""
@@ -2705,16 +2720,6 @@
         },
         {
           "name": "Selçuk Türkyılmaz",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Yaşar Süngü",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Yusuf Dinç",
           "url": "",
           "photo": ""
         }
@@ -5041,7 +5046,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 152,
+      "count": 153,
       "writers": [
         {
           "name": "Adana",
@@ -5524,6 +5529,61 @@
           "photo": ""
         },
         {
+          "name": "Dünya İsrail’e mahkûm mu?",
+          "url": "https://www.milligazete.com.tr/dunya-israile-mahkum-mu",
+          "photo": ""
+        },
+        {
+          "name": "Şakir Tarım",
+          "url": "https://www.milligazete.com.tr/sakir-tarim",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/667-avatar.jpg"
+        },
+        {
+          "name": "Asrın azimeti",
+          "url": "https://www.milligazete.com.tr/asrin-azimeti",
+          "photo": ""
+        },
+        {
+          "name": "İshak Koç",
+          "url": "https://www.milligazete.com.tr/ishak-koc",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/615-avatar.jpg"
+        },
+        {
+          "name": "Adil Düzen’de Genel Hizmetler ve Önemi",
+          "url": "https://www.milligazete.com.tr/adil-duzende-genel-hizmetler-ve-onemi",
+          "photo": ""
+        },
+        {
+          "name": "Reşat Nuri Erol",
+          "url": "https://www.milligazete.com.tr/resat-nuri-erol",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/664-avatar.jpg"
+        },
+        {
+          "name": "Prof. Dr. Vasfi Aşur Ebu Zeyd",
+          "url": "https://www.milligazete.com.tr/vasfi-asur-ebu-zeyd",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/71695-avatar.jpg"
+        },
+        {
+          "name": "Acaba hangisi!",
+          "url": "https://www.milligazete.com.tr/acaba-hangisi",
+          "photo": ""
+        },
+        {
+          "name": "Zeki Ceyhan",
+          "url": "https://www.milligazete.com.tr/zeki-ceyhan",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/682-avatar.jpg"
+        },
+        {
+          "name": "Vatandaş nasıl yaşasın?",
+          "url": "https://www.milligazete.com.tr/vatandas-nasil-yasasin",
+          "photo": ""
+        },
+        {
+          "name": "Burak Kıllıoğlu",
+          "url": "https://www.milligazete.com.tr/burak-killioglu",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/574-avatar.jpg"
+        },
+        {
           "name": "Külli Kâide: 28",
           "url": "https://www.milligazete.com.tr/kulli-kaide-28",
           "photo": ""
@@ -5544,16 +5604,6 @@
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/560-avatar.jpg"
         },
         {
-          "name": "Yasal sıkıntı yokmuş!",
-          "url": "https://www.milligazete.com.tr/yasal-sikinti-yokmus",
-          "photo": ""
-        },
-        {
-          "name": "Zeki Ceyhan",
-          "url": "https://www.milligazete.com.tr/zeki-ceyhan",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/682-avatar.jpg"
-        },
-        {
           "name": "İsmail Müftüoğlu",
           "url": "https://www.milligazete.com.tr/ismail-muftuoglu",
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/51782-avatar.jpg"
@@ -5569,16 +5619,6 @@
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/uploads/2026/10/acun-bulent.png"
         },
         {
-          "name": "Dayanışma",
-          "url": "https://www.milligazete.com.tr/dayanisma-ortak-uretim-ve-adil-paylasim",
-          "photo": ""
-        },
-        {
-          "name": "Reşat Nuri Erol",
-          "url": "https://www.milligazete.com.tr/resat-nuri-erol",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/664-avatar.jpg"
-        },
-        {
           "name": "HEM ÇÜRÜTMÜŞLER HEM YÜRÜTMÜŞLER",
           "url": "https://www.milligazete.com.tr/hem-curutmusler-hem-yurutmusler",
           "photo": ""
@@ -5592,36 +5632,6 @@
           "name": "Siyami Akyel",
           "url": "https://www.milligazete.com.tr/siyami-akyel",
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/670-avatar.jpg"
-        },
-        {
-          "name": "Doç. Dr. Bekir Gündoğmuş",
-          "url": "https://www.milligazete.com.tr/bekir-gundogmus",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/8297-avatar.jpg"
-        },
-        {
-          "name": "Evlerimizdeki Cennet Fırsatları",
-          "url": "https://www.milligazete.com.tr/evlerimizdeki-cennet-firsatlari-4",
-          "photo": ""
-        },
-        {
-          "name": "Dr. Abdülaziz Kıranşal",
-          "url": "https://www.milligazete.com.tr/abdulaziz-kiransal",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/556-avatar.jpg"
-        },
-        {
-          "name": "Mustafa Uzun",
-          "url": "https://www.milligazete.com.tr/mustafa-uzun",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/56386-avatar.jpg"
-        },
-        {
-          "name": "Vahdettin’in halet-i ruhiyesi",
-          "url": "https://www.milligazete.com.tr/vahdettinin-halet-i-ruhiyesi",
-          "photo": ""
-        },
-        {
-          "name": "Mine Alpay Gün",
-          "url": "https://www.milligazete.com.tr/mine-alpay-gun",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/uploads/2025/11/yazar-ikon.jpg"
         },
         {
           "name": "Haber Arşivi",
