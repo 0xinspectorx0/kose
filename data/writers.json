@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-23T11:47:28.810153+00:00",
+  "fetchedAt": "2026-12-23T15:18:58.135874+00:00",
   "date": "2026-12-23",
-  "total": 1351,
+  "total": 1355,
   "papers": [
     {
       "key": "hurriyet",
@@ -1190,9 +1190,9 @@
           "photo": ""
         },
         {
-          "name": "YAVUZ DONAT",
+          "name": "SALİH TUNA",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
+          "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
         },
         {
           "name": "DİLEK GÜNGÖR",
@@ -1200,19 +1200,19 @@
           "photo": "https://iasbh.tmgrup.com.tr/a36193/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364527536.png"
         },
         {
-          "name": "MELİH ALTINOK",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
-        },
-        {
           "name": "HİLAL KAPLAN",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/3904b2/1200/675/0/49/1024/624?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364583069.png"
         },
         {
-          "name": "SALİH TUNA",
+          "name": "MELİH ALTINOK",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
+          "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
+        },
+        {
+          "name": "YAVUZ DONAT",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
         }
       ]
     },
@@ -5639,16 +5639,6 @@
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/619-avatar.jpg"
         },
         {
-          "name": "Gazze 82 ya da 83 olamaz mı abi?",
-          "url": "https://www.milligazete.com.tr/gazze-82-ya-da-83-olamaz-mi-abi",
-          "photo": ""
-        },
-        {
-          "name": "Atilla Mehdigil",
-          "url": "https://www.milligazete.com.tr/atilla-mehdigil",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/69667-avatar.jpg"
-        },
-        {
           "name": "Üretimde Adil Ekonomik Düzen Çözümleri",
           "url": "https://www.milligazete.com.tr/uretimde-adil-ekonomik-duzen-cozumleri",
           "photo": ""
@@ -5692,6 +5682,16 @@
           "name": "İshak Koç",
           "url": "https://www.milligazete.com.tr/ishak-koc",
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/615-avatar.jpg"
+        },
+        {
+          "name": "Vatandaş nasıl yaşasın?",
+          "url": "https://www.milligazete.com.tr/vatandas-nasil-yasasin",
+          "photo": ""
+        },
+        {
+          "name": "Burak Kıllıoğlu",
+          "url": "https://www.milligazete.com.tr/burak-killioglu",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/574-avatar.jpg"
         },
         {
           "name": "Haber Arşivi",
@@ -6891,8 +6891,29 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 0,
-      "writers": []
+      "count": 4,
+      "writers": [
+        {
+          "name": "Murat Sevinç",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2023/10/cropped-Murat-sevinc-renkli.jpg"
+        },
+        {
+          "name": "Mesude Demir",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/10/cropped-kelle-mesude-demir-96x96.jpg"
+        },
+        {
+          "name": "Bişar Arslan",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Cihan Tekin",
+          "url": "",
+          "photo": ""
+        }
+      ]
     }
   ]
 }
