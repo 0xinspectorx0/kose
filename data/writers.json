@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-24T05:26:59.210648+00:00",
+  "fetchedAt": "2026-12-24T06:57:52.518839+00:00",
   "date": "2026-12-24",
-  "total": 1356,
+  "total": 1357,
   "papers": [
     {
       "key": "hurriyet",
@@ -1164,14 +1164,14 @@
           "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
         },
         {
-          "name": "HAŞMET BABAOĞLU",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
-        },
-        {
           "name": "YAVUZ DONAT",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
+        },
+        {
+          "name": "HAŞMET BABAOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
         },
         {
           "name": "OKAN MÜDERRİSOĞLU",
@@ -1665,7 +1665,7 @@
     {
       "key": "yenisafak",
       "name": "Yeni Şafak",
-      "count": 211,
+      "count": 212,
       "writers": [
         {
           "name": "Bugün Yazanlar",
@@ -2714,6 +2714,11 @@
         },
         {
           "name": "Özgür Bayram Soylu",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Ömer Çelikbaşlı",
           "url": "",
           "photo": ""
         },
@@ -5745,7 +5750,7 @@
         {
           "name": "Adana Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
           "url": "",
-          "photo": "https://maps.gstatic.com/weather/v1/partly_clear.png"
+          "photo": "https://maps.gstatic.com/weather/v1/partly_cloudy.png"
         },
         {
           "name": "Adıyaman Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
