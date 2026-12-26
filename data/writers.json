@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T06:51:55.682072+00:00",
+  "fetchedAt": "2026-12-26T08:22:16.329718+00:00",
   "date": "2026-12-26",
   "total": 1344,
   "papers": [
@@ -1174,19 +1174,9 @@
           "photo": ""
         },
         {
-          "name": "HAŞMET BABAOĞLU",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
-        },
-        {
           "name": "OKAN MÜDERRİSOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
-        },
-        {
-          "name": "MAHMUT ÖVÜR",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
         },
         {
           "name": "MELİH ALTINOK",
@@ -1194,9 +1184,19 @@
           "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
         },
         {
+          "name": "MAHMUT ÖVÜR",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
+        },
+        {
           "name": "SALİH TUNA",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
+        },
+        {
+          "name": "HAŞMET BABAOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
         },
         {
           "name": "BERCAN TUTAR",
@@ -5680,7 +5680,7 @@
         {
           "name": "Adana Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
           "url": "",
-          "photo": "https://maps.gstatic.com/weather/v1/mostly_cloudy_night.png"
+          "photo": "https://maps.gstatic.com/weather/v1/mostly_cloudy.png"
         },
         {
           "name": "Adıyaman Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
