@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-27T15:39:25.815905+00:00",
-  "kurallarAlindi": "2026-12-27T15:31:31.632780+00:00",
+  "guncellendi": "2026-12-27T19:10:33.417491+00:00",
+  "kurallarAlindi": "2026-12-27T19:02:46.719494+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -172,7 +172,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 22
+      "yazi": 21
     },
     {
       "key": "altayli",
