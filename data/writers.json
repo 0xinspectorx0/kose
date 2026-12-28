@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-28T06:46:12.610611+00:00",
+  "fetchedAt": "2026-12-28T08:17:38.748071+00:00",
   "date": "2026-12-28",
-  "total": 1356,
+  "total": 1362,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
-      "count": 212,
+      "count": 213,
       "writers": [
         {
           "name": "Emir Topuk",
@@ -1067,14 +1067,40 @@
           "name": "Yasemin SALİH",
           "url": "",
           "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6b0e6e44bb1c24f618127d57.jpg"
+        },
+        {
+          "name": "Salim Uzun",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/66ae57b18d678ec0c61e88ff.jpg"
         }
       ]
     },
     {
       "key": "sozcu",
       "name": "Sözcü",
-      "count": 0,
-      "writers": []
+      "count": 4,
+      "writers": [
+        {
+          "name": "İpek Özbey",
+          "url": "",
+          "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2025/10/agsrbhnnmjtrewqrfgdegfvdbgpng-Bd9CyYA1Z0eKPL5YM9rDdw.png"
+        },
+        {
+          "name": "Sercan C. Güler",
+          "url": "",
+          "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/4/whatsappimage20260420at092526removebgpreviewpng-pkfAAPP-4k27es32T5Aylg.png"
+        },
+        {
+          "name": "Ozan Kılıç",
+          "url": "",
+          "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/3/whatsappimage20260331at110227removebgpreviewpng-T0vwG5pdtkOtly6i81CmFg.png"
+        },
+        {
+          "name": "Oğulcan Çoksayar",
+          "url": "",
+          "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2025/12/nonbgpng-9uJ-z8tAoUCMDKsYU3VExQ.png"
+        }
+      ]
     },
     {
       "key": "milliyet",
@@ -1194,14 +1220,14 @@
           "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
         },
         {
-          "name": "HAŞMET BABAOĞLU",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
-        },
-        {
           "name": "MELİH ALTINOK",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
+        },
+        {
+          "name": "HAŞMET BABAOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
         },
         {
           "name": "ÖZLEM DOĞANER",
@@ -5568,6 +5594,16 @@
           "photo": ""
         },
         {
+          "name": "Külli Kâide: 29",
+          "url": "https://www.milligazete.com.tr/kulli-kaide-29",
+          "photo": ""
+        },
+        {
+          "name": "Doç. Dr. Hacı Murat Kumbasar",
+          "url": "https://www.milligazete.com.tr/haci-murat-kumbasar",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/uploads/2026/06/doc-dr-haci-murat-kumbasar.png"
+        },
+        {
           "name": "Adnan Öksüz",
           "url": "https://www.milligazete.com.tr/adnan-oksuz",
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/560-avatar.jpg"
@@ -5658,16 +5694,6 @@
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/664-avatar.jpg"
         },
         {
-          "name": "Peondan Ücretliye Borç Esareti",
-          "url": "https://www.milligazete.com.tr/peondan-ucretliye-borc-esareti",
-          "photo": ""
-        },
-        {
-          "name": "Muhammet Esiroğlu",
-          "url": "https://www.milligazete.com.tr/muhammet-esiroglu",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/639-avatar.jpg"
-        },
-        {
           "name": "Haber Arşivi",
           "url": "https://www.milligazete.com.tr/arsiv",
           "photo": ""
@@ -5725,7 +5751,7 @@
         {
           "name": "Adana Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
           "url": "",
-          "photo": "https://maps.gstatic.com/weather/v1/showers.png"
+          "photo": "https://maps.gstatic.com/weather/v1/drizzle.png"
         },
         {
           "name": "Adıyaman Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
@@ -6865,7 +6891,7 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 10,
+      "count": 11,
       "writers": [
         {
           "name": "Psk. Dr. Feyza Bayraktar",
@@ -6901,6 +6927,11 @@
           "name": "Mesude Demir",
           "url": "",
           "photo": "https://www.diken.com.tr/wp-content/uploads/2025/10/cropped-kelle-mesude-demir-75x75.jpg"
+        },
+        {
+          "name": "Diken",
+          "url": "",
+          "photo": ""
         },
         {
           "name": "Bişar Arslan",
