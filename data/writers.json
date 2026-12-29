@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-29T06:58:55.344979+00:00",
+  "fetchedAt": "2026-12-29T08:52:37.705675+00:00",
   "date": "2026-12-29",
-  "total": 1364,
+  "total": 1363,
   "papers": [
     {
       "key": "hurriyet",
@@ -1200,14 +1200,14 @@
           "photo": ""
         },
         {
-          "name": "MAHMUT ÖVÜR",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
-        },
-        {
           "name": "HAŞMET BABAOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
+        },
+        {
+          "name": "MAHMUT ÖVÜR",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
         },
         {
           "name": "OKAN MÜDERRİSOĞLU",
@@ -1220,14 +1220,14 @@
           "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
         },
         {
-          "name": "HİLAL KAPLAN",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/3904b2/1200/675/0/49/1024/624?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364583069.png"
-        },
-        {
           "name": "YAVUZ DONAT",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
+        },
+        {
+          "name": "HİLAL KAPLAN",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/3904b2/1200/675/0/49/1024/624?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364583069.png"
         }
       ]
     },
@@ -6906,7 +6906,7 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 10,
+      "count": 9,
       "writers": [
         {
           "name": "Psk. Dr. Feyza Bayraktar",
@@ -6922,11 +6922,6 @@
           "name": "Mehmet Aksel",
           "url": "",
           "photo": "https://www.diken.com.tr/wp-content/uploads/2020/12/cropped-mehmet-aksel-imza-e1619506759155.png"
-        },
-        {
-          "name": "C. Hakkı Zariç",
-          "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-WhatsApp-Image-2025-11-12-at-14.55.58-500x500.jpg"
         },
         {
           "name": "Mesude Demir",
