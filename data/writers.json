@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-30T15:45:37.353870+00:00",
+  "fetchedAt": "2026-12-30T19:17:10.883717+00:00",
   "date": "2026-12-30",
-  "total": 1355,
+  "total": 1354,
   "papers": [
     {
       "key": "hurriyet",
@@ -1179,9 +1179,9 @@
           "photo": ""
         },
         {
-          "name": "MELİH ALTINOK",
+          "name": "SALİH TUNA",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
+          "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
         },
         {
           "name": "HİLAL KAPLAN",
@@ -1194,14 +1194,14 @@
           "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
         },
         {
+          "name": "MELİH ALTINOK",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
+        },
+        {
           "name": "DİLEK GÜNGÖR",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/a36193/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364527536.png"
-        },
-        {
-          "name": "SALİH TUNA",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
         }
       ]
     },
@@ -5105,7 +5105,7 @@
     {
       "key": "milligazete",
       "name": "Milli Gazete",
-      "count": 152,
+      "count": 151,
       "writers": [
         {
           "name": "Adana",
@@ -5588,6 +5588,11 @@
           "photo": ""
         },
         {
+          "name": "Ercan Özcan",
+          "url": "https://www.milligazete.com.tr/ercan-ozcan",
+          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/uploads/2025/11/ercan-ozcan08-1.png"
+        },
+        {
           "name": "Şaban Turhal",
           "url": "https://www.milligazete.com.tr/saban-turhal",
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/71410-avatar.jpg"
@@ -5678,16 +5683,6 @@
           "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/733-avatar.jpg"
         },
         {
-          "name": "Mekke’nin Fethine Giden Yol",
-          "url": "https://www.milligazete.com.tr/mekkenin-fethine-giden-yol",
-          "photo": ""
-        },
-        {
-          "name": "Şakir Tarım",
-          "url": "https://www.milligazete.com.tr/sakir-tarim",
-          "photo": "https://milligazetecomtr.teimg.com/crop/200x200/milligazete-com-tr/authors/667-avatar.jpg"
-        },
-        {
           "name": "Haber Arşivi",
           "url": "https://www.milligazete.com.tr/arsiv",
           "photo": ""
@@ -5745,7 +5740,7 @@
         {
           "name": "Adana Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
           "url": "",
-          "photo": "https://maps.gstatic.com/weather/v1/sunny.png"
+          "photo": "https://maps.gstatic.com/weather/v1/mostly_clear.png"
         },
         {
           "name": "Adıyaman Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
