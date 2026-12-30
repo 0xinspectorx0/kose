@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-30T12:13:09.784482+00:00",
+  "fetchedAt": "2026-12-30T15:45:37.353870+00:00",
   "date": "2026-12-30",
-  "total": 1351,
+  "total": 1355,
   "papers": [
     {
       "key": "hurriyet",
@@ -1083,19 +1083,8 @@
     {
       "key": "sozcu",
       "name": "Sözcü",
-      "count": 2,
-      "writers": [
-        {
-          "name": "Burak Özcan",
-          "url": "",
-          "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/4/whatsappimage20260422at120733removebgpreviewpng-hwgTC_8OnkeDv-Ar_acSuA.png"
-        },
-        {
-          "name": "Hüseyin Şuekinci",
-          "url": "",
-          "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2025/1/huseyinsuekencifotopng-_jBs-_3AZUWc8dAUqBGQXA.png"
-        }
-      ]
+      "count": 0,
+      "writers": []
     },
     {
       "key": "milliyet",
@@ -1190,6 +1179,16 @@
           "photo": ""
         },
         {
+          "name": "MELİH ALTINOK",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
+        },
+        {
+          "name": "HİLAL KAPLAN",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/3904b2/1200/675/0/49/1024/624?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364583069.png"
+        },
+        {
           "name": "YAVUZ DONAT",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
@@ -1203,16 +1202,6 @@
           "name": "SALİH TUNA",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
-        },
-        {
-          "name": "HİLAL KAPLAN",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/3904b2/1200/675/0/49/1024/624?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364583069.png"
-        },
-        {
-          "name": "MELİH ALTINOK",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
         }
       ]
     },
@@ -3568,7 +3557,7 @@
     {
       "key": "aksam",
       "name": "Akşam",
-      "count": 25,
+      "count": 31,
       "writers": [
         {
           "name": "Turgay Güler",
@@ -3606,6 +3595,11 @@
           "photo": ""
         },
         {
+          "name": "Vedat Bilgin",
+          "url": "https://www.aksam.com.tr/yazarlar/vedat-bilgin/",
+          "photo": ""
+        },
+        {
           "name": "Prof. Dr. Cevdet Erdöl",
           "url": "https://www.aksam.com.tr/yazarlar/prof-dr-cevdet-erdol/",
           "photo": ""
@@ -3626,6 +3620,16 @@
           "photo": ""
         },
         {
+          "name": "Markar Esayan",
+          "url": "https://www.aksam.com.tr/yazarlar/markar-esayan/",
+          "photo": ""
+        },
+        {
+          "name": "Ufuk Ulutaş",
+          "url": "https://www.aksam.com.tr/yazarlar/ufuk-ulutas/",
+          "photo": ""
+        },
+        {
           "name": "Okan Güray Bülbül",
           "url": "https://www.aksam.com.tr/yazarlar/okan-guray-bulbul/",
           "photo": ""
@@ -3633,6 +3637,11 @@
         {
           "name": "Barış Kocaoğlu",
           "url": "https://www.aksam.com.tr/yazarlar/baris-kocaoglu/",
+          "photo": ""
+        },
+        {
+          "name": "Aydın Türkmen",
+          "url": "https://www.aksam.com.tr/yazarlar/aydin-turkmen/",
           "photo": ""
         },
         {
@@ -3651,11 +3660,6 @@
           "photo": ""
         },
         {
-          "name": "Aydın Türkmen",
-          "url": "https://www.aksam.com.tr/yazarlar/aydin-turkmen/",
-          "photo": ""
-        },
-        {
           "name": "Engin Verel",
           "url": "https://www.aksam.com.tr/yazarlar/engin-verel/",
           "photo": ""
@@ -3671,8 +3675,23 @@
           "photo": ""
         },
         {
+          "name": "Gürkan Ata",
+          "url": "https://www.aksam.com.tr/yazarlar/gurkan-ata/",
+          "photo": ""
+        },
+        {
+          "name": "Doç. Dr. Özlem Kırandı",
+          "url": "https://www.aksam.com.tr/yazarlar/doc-dr-ozlem-kirandi/",
+          "photo": ""
+        },
+        {
+          "name": "Psikolog Derya Yalçınkaya",
+          "url": "https://www.aksam.com.tr/yazarlar/pskolog-derya-yalcinkaya/",
+          "photo": ""
+        },
+        {
           "name": "Dr. Eray Güçlüer",
-          "url": "https://www.aksam.com.tr/yazarlar/dr-eray-gucluer-gazete/",
+          "url": "https://www.aksam.com.tr/yazarlar/dr-eray-gucluer/",
           "photo": ""
         },
         {
@@ -3683,17 +3702,17 @@
         {
           "name": "Bedir Acar",
           "url": "https://www.aksam.com.tr/yazarlar/bedir-acar/",
-          "photo": ""
+          "photo": "https://img3.aksam.com.tr/fotogaleri/yazar/bedir-acar5.jpg"
         },
         {
           "name": "Burak Çolo",
           "url": "https://www.aksam.com.tr/yazarlar/burak-colo/",
-          "photo": ""
+          "photo": "https://img3.aksam.com.tr/fotogaleri/yazar/burak-colo1.jpeg"
         },
         {
           "name": "Mehmet Garip Tanyıldızı",
           "url": "https://www.aksam.com.tr/yazarlar/mehmet-garip-tanyildizi/",
-          "photo": ""
+          "photo": "https://img3.aksam.com.tr/fotogaleri/yazar/garip.jpg"
         }
       ]
     },
@@ -3705,22 +3724,22 @@
         {
           "name": "BEKİR HAZAR",
           "url": "",
-          "photo": "https://iatkv.tmgrup.com.tr/18724e/1200/675/0/0/1920/1080?u=https%3a%2f%2fitkv.tmgrup.com.tr%2f2026%2f11%2f10%2f1794328345129.jpg"
+          "photo": "https://iatkv.tmgrup.com.tr/18724e/1200/675/0/0/1920/1080?u=https://itkv.tmgrup.com.tr/2026/11/10/1794328345129.jpg"
         },
         {
           "name": "HAKKI YALÇIN",
           "url": "",
-          "photo": "https://iatkv.tmgrup.com.tr/ac1f0f/1200/675/0/0/1672/941?u=https%3a%2f%2fitkv.tmgrup.com.tr%2f2026%2f11%2f10%2f1794327711519.jpg"
+          "photo": "https://iatkv.tmgrup.com.tr/ac1f0f/1200/675/0/0/1672/941?u=https://itkv.tmgrup.com.tr/2026/11/10/1794327711519.jpg"
         },
         {
           "name": "DR. NAFİZ KARAGÖZOĞLU",
           "url": "",
-          "photo": "https://iatkv.tmgrup.com.tr/b402e1/1200/675/0/0/1672/941?u=https%3a%2f%2fitkv.tmgrup.com.tr%2f2026%2f11%2f10%2f1794327529029.jpg"
+          "photo": "https://iatkv.tmgrup.com.tr/b402e1/1200/675/0/0/1672/941?u=https://itkv.tmgrup.com.tr/2026/11/10/1794327529029.jpg"
         },
         {
           "name": "Lütfi Albayrak",
           "url": "",
-          "photo": "https://iatkv.tmgrup.com.tr/850a89/1200/675/0/0/1672/941?u=https%3a%2f%2fitkv.tmgrup.com.tr%2f2026%2f11%2f10%2f1794327751969.jpg"
+          "photo": "https://iatkv.tmgrup.com.tr/850a89/1200/675/0/0/1672/941?u=https://itkv.tmgrup.com.tr/2026/11/10/1794327751969.jpg"
         }
       ]
     },
@@ -6871,7 +6890,7 @@
         {
           "name": "Mesude Demir",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/10/cropped-kelle-mesude-demir-75x75.jpg"
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/10/cropped-kelle-mesude-demir-96x96.jpg"
         },
         {
           "name": "Cihan Tekin",
