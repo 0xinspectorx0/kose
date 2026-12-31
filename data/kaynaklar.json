@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-31T08:24:02.223821+00:00",
-  "kurallarAlindi": "2026-12-31T08:16:56.759226+00:00",
+  "guncellendi": "2026-12-31T11:55:55.706023+00:00",
+  "kurallarAlindi": "2026-12-31T11:48:55.823786+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -172,7 +172,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 0
+      "yazi": 15
     },
     {
       "key": "altayli",
@@ -225,7 +225,7 @@
       "tur": "akis",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 2,
+      "yazi": 1,
       "author": "Murat Yetkin"
     },
     {
