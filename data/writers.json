@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-31T15:27:51.336990+00:00",
+  "fetchedAt": "2026-12-31T18:58:53.371095+00:00",
   "date": "2026-12-31",
-  "total": 1354,
+  "total": 1355,
   "papers": [
     {
       "key": "hurriyet",
@@ -1159,6 +1159,11 @@
           "photo": ""
         },
         {
+          "name": "OKAN MÜDERRİSOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
+        },
+        {
           "name": "YAVUZ DONAT",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
@@ -1167,11 +1172,6 @@
           "name": "SALİH TUNA",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/f0431e/1200/675/0/86/1024/661?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png"
-        },
-        {
-          "name": "OKAN MÜDERRİSOĞLU",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/1de951/1200/675/0/114/1024/690?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366417743.png"
         },
         {
           "name": "MAHMUT ÖVÜR",
@@ -5740,7 +5740,7 @@
         {
           "name": "Adana Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
           "url": "",
-          "photo": "https://maps.gstatic.com/weather/v1/sunny.png"
+          "photo": "https://maps.gstatic.com/weather/v1/clear.png"
         },
         {
           "name": "Adıyaman Hava Durumu: Bugün, Yarın ve 5 Günlük Tahmin",
@@ -6880,17 +6880,27 @@
     {
       "key": "diken",
       "name": "Diken",
-      "count": 5,
+      "count": 6,
       "writers": [
+        {
+          "name": "Zehra Çelenk",
+          "url": "",
+          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/08/cropped-2024-08-11-zehra-celenk-foto.jpeg"
+        },
+        {
+          "name": "Diken",
+          "url": "",
+          "photo": ""
+        },
         {
           "name": "Emre Zor",
           "url": "",
           "photo": "https://www.diken.com.tr/wp-content/uploads/2025/11/cropped-20251114-emre-zor-kelle-75x75.jpeg"
         },
         {
-          "name": "Mesude Demir",
+          "name": "Fazlı Gök",
           "url": "",
-          "photo": "https://www.diken.com.tr/wp-content/uploads/2025/10/cropped-kelle-mesude-demir-96x96.jpg"
+          "photo": ""
         },
         {
           "name": "Cihan Tekin",
@@ -6899,11 +6909,6 @@
         },
         {
           "name": "Bişar Arslan",
-          "url": "",
-          "photo": ""
-        },
-        {
-          "name": "Fazlı Gök",
           "url": "",
           "photo": ""
         }
