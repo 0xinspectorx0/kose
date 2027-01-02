@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2027-01-02T02:38:44.448291+00:00",
+  "fetchedAt": "2027-01-02T04:10:26.308495+00:00",
   "date": "2027-01-02",
-  "total": 1330,
+  "total": 1348,
   "papers": [
     {
       "key": "hurriyet",
       "name": "Hürriyet",
-      "count": 200,
+      "count": 211,
       "writers": [
         {
           "name": "Abdulkadir Özbek",
@@ -1007,6 +1007,61 @@
           "name": "Dr. Gülden Dönmez",
           "url": "https://www.hurriyet.com.tr/yazarlar/gulden-donmez/",
           "photo": ""
+        },
+        {
+          "name": "Fatih ÇEKİRGE",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/562608b967b0a92cf88a2fa3.jpg"
+        },
+        {
+          "name": "Fuat BOL",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5e0a0c460f25441618c0ac34.jpg"
+        },
+        {
+          "name": "Nuran ÇAKMAKÇI",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6542467867b0a91628c60c7f.jpg"
+        },
+        {
+          "name": "Gökçe Aytulu",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/685255091f20a2984e66017c.jpg"
+        },
+        {
+          "name": "Serhat DEMİREL",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5e18697d7af5070b94b9b97b.jpg"
+        },
+        {
+          "name": "Güzin Abla",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/55ea09f3f018fbaf4494213e.jpg"
+        },
+        {
+          "name": "Müge AKGÜN",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5735c1e618c7732e687f966a.jpg"
+        },
+        {
+          "name": "Uğur VARDAN",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/770x0/6b38314a1b607ce7384f0d68.jpg"
+        },
+        {
+          "name": "Dr.Furkan Burak",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/68416c61382339c6a0708f65.jpg"
+        },
+        {
+          "name": "Ebru Erke",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/770x0/6b382b2d1b607ce7384f0d40.jpg"
+        },
+        {
+          "name": "Yasemin SALİH",
+          "url": "",
+          "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6b0e6e44bb1c24f618127d57.jpg"
         }
       ]
     },
@@ -1019,8 +1074,33 @@
     {
       "key": "milliyet",
       "name": "Milliyet",
-      "count": 1,
+      "count": 6,
       "writers": [
+        {
+          "name": "Tunca Bengin",
+          "url": "",
+          "photo": "https://image.milimaj.com/i/milliyet/75/120x120/5f5f850755428103b0dcdd1d.jpg"
+        },
+        {
+          "name": "Melih Aşık",
+          "url": "",
+          "photo": "https://image.milimaj.com/i/milliyet/75/120x120/5f5f849655428103b0dcdd0b.jpg"
+        },
+        {
+          "name": "Ali Eyüboğlu",
+          "url": "",
+          "photo": "https://image.milimaj.com/i/milliyet/75/120x120/5f5f859355428103b0dcdd35.jpg"
+        },
+        {
+          "name": "Deniz Kilislioğlu",
+          "url": "",
+          "photo": "https://image.milimaj.com/i/milliyet/75/120x120/5f2fb5fa55428720cc56ab59.jpg"
+        },
+        {
+          "name": "Sinan Genim",
+          "url": "",
+          "photo": "https://image.milimaj.com/i/milliyet/75/120x120/5fe32b5b5542872ca4ac258f.jpg"
+        },
         {
           "name": "Ege Doğaç Erdoğan",
           "url": "",
@@ -1084,14 +1164,24 @@
           "photo": ""
         },
         {
+          "name": "NİHAT HATİPOĞLU",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/e2efeb/1200/675/0/161/1024/737?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366836457.png"
+        },
+        {
+          "name": "HİLAL KAPLAN",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/3904b2/1200/675/0/49/1024/624?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364583069.png"
+        },
+        {
+          "name": "YAVUZ DONAT",
+          "url": "",
+          "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
+        },
+        {
           "name": "HAŞMET BABAOĞLU",
           "url": "",
           "photo": "https://iasbh.tmgrup.com.tr/f3b04f/1200/675/0/92/1024/667?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365323553.png"
-        },
-        {
-          "name": "MAHMUT ÖVÜR",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
         },
         {
           "name": "DİLEK GÜNGÖR",
@@ -1104,19 +1194,9 @@
           "photo": "https://iasbh.tmgrup.com.tr/7db79c/1200/675/0/98/1024/673?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png"
         },
         {
-          "name": "YAVUZ DONAT",
+          "name": "MAHMUT ÖVÜR",
           "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/078af2/1200/675/0/137/1024/712?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png"
-        },
-        {
-          "name": "NİHAT HATİPOĞLU",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/e2efeb/1200/675/0/161/1024/737?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796366836457.png"
-        },
-        {
-          "name": "HİLAL KAPLAN",
-          "url": "",
-          "photo": "https://iasbh.tmgrup.com.tr/3904b2/1200/675/0/49/1024/624?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364583069.png"
+          "photo": "https://iasbh.tmgrup.com.tr/8d1619/1200/675/0/57/1024/632?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365376064.png"
         }
       ]
     },
@@ -3465,28 +3545,33 @@
       "count": 31,
       "writers": [
         {
-          "name": "Hüseyin Besli",
-          "url": "https://www.aksam.com.tr/yazarlar/huseyin-besli/",
+          "name": "Serkan Fıçıcı",
+          "url": "https://www.aksam.com.tr/yazarlar/serkan-ficici/",
           "photo": ""
         },
         {
-          "name": "Kurtuluş Tayiz",
-          "url": "https://www.aksam.com.tr/yazarlar/kurtulus-tayiz/",
+          "name": "Yusuf Alabarda",
+          "url": "https://www.aksam.com.tr/yazarlar/yusuf-alabarda/",
           "photo": ""
         },
         {
-          "name": "Barış Kocaoğlu",
-          "url": "https://www.aksam.com.tr/yazarlar/baris-kocaoglu/",
+          "name": "Prof. Dr. Yaşar Hacısalihoğlu",
+          "url": "https://www.aksam.com.tr/yazarlar/prof-dr-yasar-hacisalihoglu/",
           "photo": ""
         },
         {
-          "name": "Dr. Eray Güçlüer",
-          "url": "https://www.aksam.com.tr/yazarlar/dr-eray-gucluer/",
+          "name": "Hikmet Genç",
+          "url": "https://www.aksam.com.tr/yazarlar/hikmet-genc/",
           "photo": ""
         },
         {
-          "name": "Tarkan Zengin",
-          "url": "https://www.aksam.com.tr/yazarlar/tarkan-zengin/",
+          "name": "Murat Özer",
+          "url": "https://www.aksam.com.tr/yazarlar/murat-ozer/",
+          "photo": ""
+        },
+        {
+          "name": "Burak Çolo",
+          "url": "https://www.aksam.com.tr/yazarlar/burak-colo/",
           "photo": ""
         },
         {
@@ -3510,16 +3595,6 @@
           "photo": ""
         },
         {
-          "name": "Serkan Fıçıcı",
-          "url": "https://www.aksam.com.tr/yazarlar/serkan-ficici/",
-          "photo": ""
-        },
-        {
-          "name": "Yusuf Alabarda",
-          "url": "https://www.aksam.com.tr/yazarlar/yusuf-alabarda/",
-          "photo": ""
-        },
-        {
           "name": "Vedat Bilgin",
           "url": "https://www.aksam.com.tr/yazarlar/vedat-bilgin/",
           "photo": ""
@@ -3530,18 +3605,18 @@
           "photo": ""
         },
         {
-          "name": "Prof. Dr. Yaşar Hacısalihoğlu",
-          "url": "https://www.aksam.com.tr/yazarlar/prof-dr-yasar-hacisalihoglu/",
-          "photo": ""
-        },
-        {
-          "name": "Hikmet Genç",
-          "url": "https://www.aksam.com.tr/yazarlar/hikmet-genc/",
+          "name": "Hüseyin Besli",
+          "url": "https://www.aksam.com.tr/yazarlar/huseyin-besli/",
           "photo": ""
         },
         {
           "name": "Markar Esayan",
           "url": "https://www.aksam.com.tr/yazarlar/markar-esayan/",
+          "photo": ""
+        },
+        {
+          "name": "Kurtuluş Tayiz",
+          "url": "https://www.aksam.com.tr/yazarlar/kurtulus-tayiz/",
           "photo": ""
         },
         {
@@ -3555,13 +3630,13 @@
           "photo": ""
         },
         {
-          "name": "Aydın Türkmen",
-          "url": "https://www.aksam.com.tr/yazarlar/aydin-turkmen/",
+          "name": "Barış Kocaoğlu",
+          "url": "https://www.aksam.com.tr/yazarlar/baris-kocaoglu/",
           "photo": ""
         },
         {
-          "name": "Murat Özer",
-          "url": "https://www.aksam.com.tr/yazarlar/murat-ozer/",
+          "name": "Aydın Türkmen",
+          "url": "https://www.aksam.com.tr/yazarlar/aydin-turkmen/",
           "photo": ""
         },
         {
@@ -3605,14 +3680,19 @@
           "photo": ""
         },
         {
+          "name": "Dr. Eray Güçlüer",
+          "url": "https://www.aksam.com.tr/yazarlar/dr-eray-gucluer/",
+          "photo": ""
+        },
+        {
+          "name": "Tarkan Zengin",
+          "url": "https://www.aksam.com.tr/yazarlar/tarkan-zengin/",
+          "photo": ""
+        },
+        {
           "name": "Bedir Acar",
           "url": "https://www.aksam.com.tr/yazarlar/bedir-acar/",
           "photo": "https://img3.aksam.com.tr/fotogaleri/yazar/bedir-acar5.jpg"
-        },
-        {
-          "name": "Burak Çolo",
-          "url": "https://www.aksam.com.tr/yazarlar/burak-colo/",
-          "photo": "https://img3.aksam.com.tr/fotogaleri/yazar/burak-colo1.jpeg"
         },
         {
           "name": "Mehmet Garip Tanyıldızı",
@@ -3624,7 +3704,7 @@
     {
       "key": "takvim",
       "name": "Takvim",
-      "count": 5,
+      "count": 2,
       "writers": [
         {
           "name": "BÜLENT ERANDAÇ",
@@ -3632,31 +3712,16 @@
           "photo": "https://iatkv.tmgrup.com.tr/4f2bb9/1200/675/0/0/1672/941?u=https://itkv.tmgrup.com.tr/2026/11/10/1794328412583.jpg"
         },
         {
-          "name": "HAKKI YALÇIN",
-          "url": "",
-          "photo": "https://iatkv.tmgrup.com.tr/ac1f0f/1200/675/0/0/1672/941?u=https://itkv.tmgrup.com.tr/2026/11/10/1794327711519.jpg"
-        },
-        {
-          "name": "Abdullah Ercan",
-          "url": "",
-          "photo": "https://iatkv.tmgrup.com.tr/ab313b/1200/675/0/127/978/678?u=https://itkv.tmgrup.com.tr/2026/08/06/1785986943889.png"
-        },
-        {
           "name": "DR. NAFİZ KARAGÖZOĞLU",
           "url": "",
           "photo": "https://iatkv.tmgrup.com.tr/b402e1/1200/675/0/0/1672/941?u=https://itkv.tmgrup.com.tr/2026/11/10/1794327529029.jpg"
-        },
-        {
-          "name": "Selda Uskan",
-          "url": "",
-          "photo": "https://iatkv.tmgrup.com.tr/ef8100/1200/675/0/0/1672/941?u=https://itkv.tmgrup.com.tr/2026/11/10/1794327895336.jpg"
         }
       ]
     },
     {
       "key": "posta",
       "name": "Posta",
-      "count": 12,
+      "count": 17,
       "writers": [
         {
           "name": "İlke Gürsoy",
@@ -3717,13 +3782,38 @@
           "name": "Erdoğan Arıpınar",
           "url": "https://www.posta.com.tr/yazarlar/erdogan-aripinar/",
           "photo": ""
+        },
+        {
+          "name": "Hakan Çelik",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Ekrem Sarısu",
+          "url": "",
+          "photo": "https://image.posta.com.tr/i/posta/75/75x75/622129d6932151d6b46b1713.jpg"
+        },
+        {
+          "name": "Tamer Heper",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Filiz Özkol",
+          "url": "",
+          "photo": ""
+        },
+        {
+          "name": "Doç. Dr. Gökçen Erdoğan",
+          "url": "",
+          "photo": "https://image.posta.com.tr/i/posta/75/75x75/64d36d18e4bfdd1708e16b23.jpg"
         }
       ]
     },
     {
       "key": "yeniasir",
       "name": "Yeni Asır",
-      "count": 41,
+      "count": 42,
       "writers": [
         {
           "name": "AYSUN METE",
@@ -3929,13 +4019,18 @@
           "name": "ZEKİ HOZER",
           "url": "https://www.yeniasir.com.tr/yazar-tum-yazilar/zeki-hozer",
           "photo": "https://iaysr.tmgrup.com.tr/435464/170/170/0/0/500/499?u=https://iysr.tmgrup.com.tr/2020/01/04/1578146593504.png"
+        },
+        {
+          "name": "Seri yapan kazanır",
+          "url": "",
+          "photo": "https://iaysr.tmgrup.com.tr/e31338/170/170/46/0/499/453?u=https://iysr.tmgrup.com.tr/2021/10/18/1634541379351.png"
         }
       ]
     },
     {
       "key": "star",
       "name": "Star",
-      "count": 146,
+      "count": 145,
       "writers": [
         {
           "name": "Abdelbari ATWAN",
@@ -4608,19 +4703,34 @@
           "photo": ""
         },
         {
-          "name": "Fadime ÖZKAN",
+          "name": "Hüseyin GÜLERCE",
           "url": "",
-          "photo": "https://www.star.com.tr/_imgs/yazarlar2/37.png?v=1907.99"
+          "photo": "https://www.star.com.tr/_imgs/yazarlar2/163.png?v=1907.99"
+        },
+        {
+          "name": "Coşkun BAŞBUĞ",
+          "url": "",
+          "photo": "https://www.star.com.tr/_imgs/yazarlar2/187.png?v=1907.99"
+        },
+        {
+          "name": "Hasan Hüseyin ÖZ",
+          "url": "",
+          "photo": "https://www.star.com.tr/_imgs/yazarlar2/190.png?v=1907.99"
+        },
+        {
+          "name": "Cüneyd Altıparmak",
+          "url": "",
+          "photo": "https://www.star.com.tr/_imgs/yazarlar2/193.png?v=1907.99"
+        },
+        {
+          "name": "Levent Ersin Orallı",
+          "url": "",
+          "photo": "https://www.star.com.tr/_imgs/yazarlar2/198.png?v=1907.99"
         },
         {
           "name": "Selahaddin E. ÇAKIRGİL",
           "url": "",
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/162.png?v=1907.99"
-        },
-        {
-          "name": "Halime KÖKCE",
-          "url": "",
-          "photo": "https://www.star.com.tr/_imgs/yazarlar2/108.png?v=1907.99"
         },
         {
           "name": "Yakup KÖSE",
@@ -4633,34 +4743,14 @@
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/185.png?v=1907.99"
         },
         {
-          "name": "M. Yalçın YILMAZ",
-          "url": "",
-          "photo": "https://www.star.com.tr/_imgs/yazarlar2/186.png?v=1907.99"
-        },
-        {
           "name": "Resul KURT",
           "url": "",
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/38.png?v=1907.99"
         },
         {
-          "name": "Hasan Hüseyin ÖZ",
-          "url": "",
-          "photo": "https://www.star.com.tr/_imgs/yazarlar2/190.png?v=1907.99"
-        },
-        {
-          "name": "İbrahim Güneş",
-          "url": "",
-          "photo": "https://www.star.com.tr/_imgs/yazarlar2/192.png?v=1907.99"
-        },
-        {
           "name": "Filiz Katman",
           "url": "",
           "photo": "https://www.star.com.tr/_imgs/yazarlar2/194.png?v=1907.99"
-        },
-        {
-          "name": "Faik Tanrıkulu",
-          "url": "",
-          "photo": "https://www.star.com.tr/_imgs/yazarlar2/195.png?v=1907.99"
         },
         {
           "name": "Muhammed Ali Uçar",
