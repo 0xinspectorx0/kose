@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2027-01-02T01:07:34.277115+00:00",
-  "kurallarAlindi": "2027-01-02T01:01:14.220667+00:00",
+  "guncellendi": "2027-01-02T02:38:44.454086+00:00",
+  "kurallarAlindi": "2027-01-02T02:32:05.626855+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -234,7 +234,7 @@
       "tur": "akis",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 1,
+      "yazi": 0,
       "author": "Yılmaz Özdil"
     }
   ]
