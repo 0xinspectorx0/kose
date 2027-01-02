@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2027-01-02T07:10:14.318048+00:00",
-  "kurallarAlindi": "2027-01-02T07:03:29.356130+00:00",
+  "guncellendi": "2027-01-02T08:28:47.558886+00:00",
+  "kurallarAlindi": "2027-01-02T08:21:56.419907+00:00",
   "kurallarKaynagi": "api",
   "kurallarSurumu": 0,
   "kurallarNotu": "yönetici kuralları alındı (sürüm 0): 0 pasif kaynak, 0 pasif yazar, 0 eklenen kaynak",
@@ -172,7 +172,7 @@
       "tur": "gazete",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 19
+      "yazi": 18
     },
     {
       "key": "altayli",
@@ -234,7 +234,7 @@
       "tur": "akis",
       "category": "Gündem",
       "aktif": true,
-      "yazi": 0,
+      "yazi": 1,
       "author": "Yılmaz Özdil"
     }
   ]
